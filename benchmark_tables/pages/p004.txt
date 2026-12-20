@@ -1,0 +1,70 @@
+                                                                                                                    
+                                                                                                                    
+                                                                                                                    
+     Contents                                                                                                       
+                                                                                                                    
+      Item                                        Page          Item                                        Page    
+     A.  GENERAL SERVICES                           8              C4. Interbank funds transfers             20     
+                                                                      Payment through Real Time Gross Settlement (RTGS)
+         A1. General services – all accounts        8                 Payment through Faster Payment System (FPS)   
+            Cashier’s order                                                                                         
+            Coins changing/withdrawal/exchange to notes            C5. PayMe from HSBC                       20     
+            Coins paid-in                                             Credit Card/ Bank Account Top-Up              
+            Bulk cash deposit                                         P2P Payment                                   
+            Bulk cheque deposit                                       Bank Account Fund Out                         
+            Renminbi notes deposits/withdrawals                       Payments to Businesses using PayMe for Business
+            Foreign currency notes deposits/withdrawals                                                             
+            Gift cheque                                         D. MORTGAGE SERVICES                         22     
+            Paper statement                                        Application fee                                  
+            Safe deposit boxes                                     Change of Mortgage Plan                          
+            Special clearing arrangement (mark good)               Change of repayment plan                         
+            Request for Banker’s report                            Change of Mortgagor/Guarantor/Mortgage Deed      
+ 4          Request for document copies                            Request for each extra copy of documents         
+            Other services                                         Lease consent letter on charged property         
+            Standing instructions                                  Custody of non-discharged deeds after full loan repayment
+            Special payment requests                               Issuance of redemption statement for existing account
+            Unauthorised overdraft                                 Late charge                                      
+            Emergency encashment services                          General prepayment charge                        
+         A2. General services – overseas services  12                                                               
+            Apply overseas HSBC account online                  E. BUNDLED SERVICES                          24     
+            Assisted overseas HSBC account opening                 HSBC Jade                                        
+                                                                   HSBC Premier                                     
+                                                                   HSBC One                                         
+     B.  DEPOSIT ACCOUNT/SERVICES                  14                                                               
+                                                                   Personal Integrated Account                      
+         Stop payment order                                                                                         
+                                                                   Super Ease                                       
+         Returned cheque                                                                                            
+         Passbook replacement                                                                                       
+         Cheque-book delivery                                   F. LOAN SERVICES – PERSONAL INSTALMENT LOAN/PERSONAL TAX LOAN 26
+         Account closure                                                                                            
+                                                                G. CARDS                                     28    5
+     C.  PAYMENT SERVICES                          16                                                               
+                                                                   G1. Personal credit cards                 28     
+         C1. Payment services – autoPay services   16                 Annual fee                                    
+            To set up or amend each autoPay instruction               Card replacement fee                          
+            Each autoPay instruction returned as a result of insufficient funds Cash advance fee                    
+                                                                      Minimum payment due                           
+                                                                      Duplicate statement                           
+         C2. Payment services – remittances        16                                                               
+                                                                      Finance charge                                
+            Inward payments                                                                                         
+                                                                      Annualised Percentage Rate (APR)              
+             Telegraphic transfer                                                                                   
+                                                                      Late charge                                   
+             Payment of demand draft drawn on HSBC in Hong Kong       Overlimit handling fee                        
+             Payment of demand draft drawn on other local banks       Over-the-counter payment handling fee         
+             Purchase of clean bills (demand draft/ clean cheque) drawn on overseas banks credit to an Foreign cheque clearing fee
+             HSBC account                                             Returned cheque/Rejected autoPay              
+             Payment of clean bills (demand draft/ clean cheque) drawn on overseas Banks sent for Sales slip retrieval
+             collection                                               Card reference letter                         
+             Each Clean bill (demand draft/ clean cheque) returned unpaid for any reason                            
+                                                                   G2. ATM card/Other account cards          30     
+            Outward payments                       18                                                               
+                                                                      Annual fee                                    
+             Telegraphic transfer debited from an account with HSBC                                                 
+                                                                      Overseas ATM cash withdrawal                  
+             Demand draft debited from an account with HSBC                                                         
+                                                                      Local ATM cash withdrawal                     
+                                                                      Card replacement fee                          
+         C3. Global Transfers                      18                                                               

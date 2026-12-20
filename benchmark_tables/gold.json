@@ -1,0 +1,4534 @@
+{
+  "T06": {
+    "page": 6,
+    "name": "General services (1)",
+    "kind": "merged cells across customer columns",
+    "columns": [
+      "Charge / Personal Customer",
+      "Charge / Personal Integrated Account",
+      "Charge / HSBC One",
+      "Charge / HSBC Premier",
+      "Charge / HSBC Jade"
+    ],
+    "rows": [
+      "Cashier’s order > Issue/repurchase a cashier’s order (This charge will be waived if the repurchase of cashier’s order follows the cheque clearing process)",
+      "Cashier’s order > Loss of a cashier’s order",
+      "Cashier’s order > Additional fee for handling instructions not using Bank’s standard form (where accepted by the Bank)",
+      "Coins changing/withdrawal/exchange to notes > Each bag of coins",
+      "Coins paid-in (must be pre-sorted, per customer per day) > Below 500 coins",
+      "Coins paid-in (must be pre-sorted, per customer per day) > 500 coins or more",
+      "Bulk cash deposit - Hong Kong dollar notes (per customer per day) > Up to 200 pieces of notes",
+      "Bulk cash deposit - Hong Kong dollar notes (per customer per day) > Over 200 pieces of notes",
+      "Bulk cheque deposit (per customer per day) > Up to 30 cheques",
+      "Bulk cheque deposit (per customer per day) > Over 30 cheques",
+      "Renminbi notes deposits/withdrawals",
+      "Foreign currency notes deposits/withdrawals",
+      "Gift cheque (per cheque) > Via HSBC branches",
+      "Paper statement > To receive paper statements",
+      "Safe deposit boxes > Annual rental and other charges"
+    ],
+    "cells": [
+      {
+        "row": "Cashier’s order > Issue/repurchase a cashier’s order (This charge will be waived if the repurchase of cashier’s order follows the cheque clearing process)",
+        "column": "Charge / Personal Customer",
+        "value": "HK$75",
+        "reviewed": false
+      },
+      {
+        "row": "Cashier’s order > Issue/repurchase a cashier’s order (This charge will be waived if the repurchase of cashier’s order follows the cheque clearing process)",
+        "column": "Charge / Personal Integrated Account",
+        "value": "HK$75",
+        "reviewed": false
+      },
+      {
+        "row": "Cashier’s order > Issue/repurchase a cashier’s order (This charge will be waived if the repurchase of cashier’s order follows the cheque clearing process)",
+        "column": "Charge / HSBC One",
+        "value": "HK$60",
+        "reviewed": false
+      },
+      {
+        "row": "Cashier’s order > Issue/repurchase a cashier’s order (This charge will be waived if the repurchase of cashier’s order follows the cheque clearing process)",
+        "column": "Charge / HSBC Premier",
+        "value": "HK$40",
+        "reviewed": false
+      },
+      {
+        "row": "Cashier’s order > Issue/repurchase a cashier’s order (This charge will be waived if the repurchase of cashier’s order follows the cheque clearing process)",
+        "column": "Charge / HSBC Jade",
+        "value": "Waived",
+        "reviewed": false
+      },
+      {
+        "row": "Cashier’s order > Loss of a cashier’s order",
+        "column": "Charge / Personal Customer",
+        "value": "HK$60 plus HK$331 collected on behalf of Hong Kong Interbank Clearing Limited on circulars issued",
+        "reviewed": false
+      },
+      {
+        "row": "Cashier’s order > Loss of a cashier’s order",
+        "column": "Charge / Personal Integrated Account",
+        "value": "HK$60 plus HK$331 collected on behalf of Hong Kong Interbank Clearing Limited on circulars issued",
+        "reviewed": false
+      },
+      {
+        "row": "Cashier’s order > Loss of a cashier’s order",
+        "column": "Charge / HSBC One",
+        "value": "HK$60 plus HK$331 collected on behalf of Hong Kong Interbank Clearing Limited on circulars issued",
+        "reviewed": false
+      },
+      {
+        "row": "Cashier’s order > Loss of a cashier’s order",
+        "column": "Charge / HSBC Premier",
+        "value": "HK$60 plus HK$331 collected on behalf of Hong Kong Interbank Clearing Limited on circulars issued",
+        "reviewed": false
+      },
+      {
+        "row": "Cashier’s order > Loss of a cashier’s order",
+        "column": "Charge / HSBC Jade",
+        "value": "HK$60 plus HK$331 collected on behalf of Hong Kong Interbank Clearing Limited on circulars issued",
+        "reviewed": false
+      },
+      {
+        "row": "Cashier’s order > Additional fee for handling instructions not using Bank’s standard form (where accepted by the Bank)",
+        "column": "Charge / Personal Customer",
+        "value": "HK$150",
+        "reviewed": false
+      },
+      {
+        "row": "Cashier’s order > Additional fee for handling instructions not using Bank’s standard form (where accepted by the Bank)",
+        "column": "Charge / Personal Integrated Account",
+        "value": "HK$150",
+        "reviewed": false
+      },
+      {
+        "row": "Cashier’s order > Additional fee for handling instructions not using Bank’s standard form (where accepted by the Bank)",
+        "column": "Charge / HSBC One",
+        "value": "HK$150",
+        "reviewed": false
+      },
+      {
+        "row": "Cashier’s order > Additional fee for handling instructions not using Bank’s standard form (where accepted by the Bank)",
+        "column": "Charge / HSBC Premier",
+        "value": "HK$150",
+        "reviewed": false
+      },
+      {
+        "row": "Cashier’s order > Additional fee for handling instructions not using Bank’s standard form (where accepted by the Bank)",
+        "column": "Charge / HSBC Jade",
+        "value": "HK$150",
+        "reviewed": false
+      },
+      {
+        "row": "Coins changing/withdrawal/exchange to notes > Each bag of coins",
+        "column": "Charge / Personal Customer",
+        "value": "HK$2",
+        "reviewed": false
+      },
+      {
+        "row": "Coins changing/withdrawal/exchange to notes > Each bag of coins",
+        "column": "Charge / Personal Integrated Account",
+        "value": "HK$2",
+        "reviewed": false
+      },
+      {
+        "row": "Coins changing/withdrawal/exchange to notes > Each bag of coins",
+        "column": "Charge / HSBC One",
+        "value": "HK$2",
+        "reviewed": false
+      },
+      {
+        "row": "Coins changing/withdrawal/exchange to notes > Each bag of coins",
+        "column": "Charge / HSBC Premier",
+        "value": "HK$1",
+        "reviewed": false
+      },
+      {
+        "row": "Coins changing/withdrawal/exchange to notes > Each bag of coins",
+        "column": "Charge / HSBC Jade",
+        "value": "Waived",
+        "reviewed": false
+      },
+      {
+        "row": "Coins paid-in (must be pre-sorted, per customer per day) > Below 500 coins",
+        "column": "Charge / Personal Customer",
+        "value": "Waived",
+        "reviewed": false
+      },
+      {
+        "row": "Coins paid-in (must be pre-sorted, per customer per day) > Below 500 coins",
+        "column": "Charge / Personal Integrated Account",
+        "value": "Waived",
+        "reviewed": false
+      },
+      {
+        "row": "Coins paid-in (must be pre-sorted, per customer per day) > Below 500 coins",
+        "column": "Charge / HSBC One",
+        "value": "Waived",
+        "reviewed": false
+      },
+      {
+        "row": "Coins paid-in (must be pre-sorted, per customer per day) > Below 500 coins",
+        "column": "Charge / HSBC Premier",
+        "value": "Waived",
+        "reviewed": false
+      },
+      {
+        "row": "Coins paid-in (must be pre-sorted, per customer per day) > Below 500 coins",
+        "column": "Charge / HSBC Jade",
+        "value": "Waived",
+        "reviewed": false
+      },
+      {
+        "row": "Coins paid-in (must be pre-sorted, per customer per day) > 500 coins or more",
+        "column": "Charge / Personal Customer",
+        "value": "2% of the full amount paid-in (minimum HK$50)",
+        "reviewed": false
+      },
+      {
+        "row": "Coins paid-in (must be pre-sorted, per customer per day) > 500 coins or more",
+        "column": "Charge / Personal Integrated Account",
+        "value": "2% of the full amount paid-in (minimum HK$50)",
+        "reviewed": false
+      },
+      {
+        "row": "Coins paid-in (must be pre-sorted, per customer per day) > 500 coins or more",
+        "column": "Charge / HSBC One",
+        "value": "2% of the full amount paid-in (minimum HK$50)",
+        "reviewed": false
+      },
+      {
+        "row": "Coins paid-in (must be pre-sorted, per customer per day) > 500 coins or more",
+        "column": "Charge / HSBC Premier",
+        "value": "1% of the full amount paid-in (minimum HK$25)",
+        "reviewed": false
+      },
+      {
+        "row": "Coins paid-in (must be pre-sorted, per customer per day) > 500 coins or more",
+        "column": "Charge / HSBC Jade",
+        "value": "Waived",
+        "reviewed": false
+      },
+      {
+        "row": "Bulk cash deposit - Hong Kong dollar notes (per customer per day) > Up to 200 pieces of notes",
+        "column": "Charge / Personal Customer",
+        "value": "Waived",
+        "reviewed": false
+      },
+      {
+        "row": "Bulk cash deposit - Hong Kong dollar notes (per customer per day) > Up to 200 pieces of notes",
+        "column": "Charge / Personal Integrated Account",
+        "value": "Waived",
+        "reviewed": false
+      },
+      {
+        "row": "Bulk cash deposit - Hong Kong dollar notes (per customer per day) > Up to 200 pieces of notes",
+        "column": "Charge / HSBC One",
+        "value": "Waived",
+        "reviewed": false
+      },
+      {
+        "row": "Bulk cash deposit - Hong Kong dollar notes (per customer per day) > Up to 200 pieces of notes",
+        "column": "Charge / HSBC Premier",
+        "value": "Waived",
+        "reviewed": false
+      },
+      {
+        "row": "Bulk cash deposit - Hong Kong dollar notes (per customer per day) > Up to 200 pieces of notes",
+        "column": "Charge / HSBC Jade",
+        "value": "Waived",
+        "reviewed": false
+      },
+      {
+        "row": "Bulk cash deposit - Hong Kong dollar notes (per customer per day) > Over 200 pieces of notes",
+        "column": "Charge / Personal Customer",
+        "value": "0.25% of the full amount deposited (minimum HK$50)",
+        "reviewed": false
+      },
+      {
+        "row": "Bulk cash deposit - Hong Kong dollar notes (per customer per day) > Over 200 pieces of notes",
+        "column": "Charge / Personal Integrated Account",
+        "value": "0.25% of the full amount deposited (minimum HK$50)",
+        "reviewed": false
+      },
+      {
+        "row": "Bulk cash deposit - Hong Kong dollar notes (per customer per day) > Over 200 pieces of notes",
+        "column": "Charge / HSBC One",
+        "value": "0.25% of the full amount deposited (minimum HK$50)",
+        "reviewed": false
+      },
+      {
+        "row": "Bulk cash deposit - Hong Kong dollar notes (per customer per day) > Over 200 pieces of notes",
+        "column": "Charge / HSBC Premier",
+        "value": "0.25% of the full amount deposited (minimum HK$50)",
+        "reviewed": false
+      },
+      {
+        "row": "Bulk cash deposit - Hong Kong dollar notes (per customer per day) > Over 200 pieces of notes",
+        "column": "Charge / HSBC Jade",
+        "value": "0.25% of the full amount deposited (minimum HK$50)",
+        "reviewed": false
+      },
+      {
+        "row": "Bulk cheque deposit (per customer per day) > Up to 30 cheques",
+        "column": "Charge / Personal Customer",
+        "value": "Waived",
+        "reviewed": false
+      },
+      {
+        "row": "Bulk cheque deposit (per customer per day) > Up to 30 cheques",
+        "column": "Charge / Personal Integrated Account",
+        "value": "Waived",
+        "reviewed": false
+      },
+      {
+        "row": "Bulk cheque deposit (per customer per day) > Up to 30 cheques",
+        "column": "Charge / HSBC One",
+        "value": "Waived",
+        "reviewed": false
+      },
+      {
+        "row": "Bulk cheque deposit (per customer per day) > Up to 30 cheques",
+        "column": "Charge / HSBC Premier",
+        "value": "Waived",
+        "reviewed": false
+      },
+      {
+        "row": "Bulk cheque deposit (per customer per day) > Up to 30 cheques",
+        "column": "Charge / HSBC Jade",
+        "value": "Waived",
+        "reviewed": false
+      },
+      {
+        "row": "Bulk cheque deposit (per customer per day) > Over 30 cheques",
+        "column": "Charge / Personal Customer",
+        "value": "HK$1 per additional cheque",
+        "reviewed": false
+      },
+      {
+        "row": "Bulk cheque deposit (per customer per day) > Over 30 cheques",
+        "column": "Charge / Personal Integrated Account",
+        "value": "HK$1 per additional cheque",
+        "reviewed": false
+      },
+      {
+        "row": "Bulk cheque deposit (per customer per day) > Over 30 cheques",
+        "column": "Charge / HSBC One",
+        "value": "HK$1 per additional cheque",
+        "reviewed": false
+      },
+      {
+        "row": "Bulk cheque deposit (per customer per day) > Over 30 cheques",
+        "column": "Charge / HSBC Premier",
+        "value": "HK$1 per additional cheque",
+        "reviewed": false
+      },
+      {
+        "row": "Bulk cheque deposit (per customer per day) > Over 30 cheques",
+        "column": "Charge / HSBC Jade",
+        "value": "HK$1 per additional cheque",
+        "reviewed": false
+      },
+      {
+        "row": "Renminbi notes deposits/withdrawals",
+        "column": "Charge / Personal Customer",
+        "value": "Waived",
+        "reviewed": false
+      },
+      {
+        "row": "Renminbi notes deposits/withdrawals",
+        "column": "Charge / Personal Integrated Account",
+        "value": "Waived",
+        "reviewed": false
+      },
+      {
+        "row": "Renminbi notes deposits/withdrawals",
+        "column": "Charge / HSBC One",
+        "value": "Waived",
+        "reviewed": false
+      },
+      {
+        "row": "Renminbi notes deposits/withdrawals",
+        "column": "Charge / HSBC Premier",
+        "value": "Waived",
+        "reviewed": false
+      },
+      {
+        "row": "Renminbi notes deposits/withdrawals",
+        "column": "Charge / HSBC Jade",
+        "value": "Waived",
+        "reviewed": false
+      },
+      {
+        "row": "Foreign currency notes deposits/withdrawals",
+        "column": "Charge / Personal Customer",
+        "value": "Waived",
+        "reviewed": false
+      },
+      {
+        "row": "Foreign currency notes deposits/withdrawals",
+        "column": "Charge / Personal Integrated Account",
+        "value": "Waived",
+        "reviewed": false
+      },
+      {
+        "row": "Foreign currency notes deposits/withdrawals",
+        "column": "Charge / HSBC One",
+        "value": "Waived",
+        "reviewed": false
+      },
+      {
+        "row": "Foreign currency notes deposits/withdrawals",
+        "column": "Charge / HSBC Premier",
+        "value": "Waived",
+        "reviewed": false
+      },
+      {
+        "row": "Foreign currency notes deposits/withdrawals",
+        "column": "Charge / HSBC Jade",
+        "value": "Waived",
+        "reviewed": false
+      },
+      {
+        "row": "Gift cheque (per cheque) > Via HSBC branches",
+        "column": "Charge / Personal Customer",
+        "value": "HK$10",
+        "reviewed": false
+      },
+      {
+        "row": "Gift cheque (per cheque) > Via HSBC branches",
+        "column": "Charge / Personal Integrated Account",
+        "value": "HK$10",
+        "reviewed": false
+      },
+      {
+        "row": "Gift cheque (per cheque) > Via HSBC branches",
+        "column": "Charge / HSBC One",
+        "value": "HK$8",
+        "reviewed": false
+      },
+      {
+        "row": "Gift cheque (per cheque) > Via HSBC branches",
+        "column": "Charge / HSBC Premier",
+        "value": "Waived",
+        "reviewed": false
+      },
+      {
+        "row": "Gift cheque (per cheque) > Via HSBC branches",
+        "column": "Charge / HSBC Jade",
+        "value": "Waived",
+        "reviewed": false
+      },
+      {
+        "row": "Paper statement > To receive paper statements",
+        "column": "Charge / Personal Customer",
+        "value": "HK$60 per customer p.a",
+        "reviewed": false
+      },
+      {
+        "row": "Paper statement > To receive paper statements",
+        "column": "Charge / Personal Integrated Account",
+        "value": "HK$60 per customer p.a",
+        "reviewed": false
+      },
+      {
+        "row": "Paper statement > To receive paper statements",
+        "column": "Charge / HSBC One",
+        "value": "HK$60 per customer p.a.",
+        "reviewed": false
+      },
+      {
+        "row": "Paper statement > To receive paper statements",
+        "column": "Charge / HSBC Premier",
+        "value": "HK$60 per customer p.a.",
+        "reviewed": false
+      },
+      {
+        "row": "Paper statement > To receive paper statements",
+        "column": "Charge / HSBC Jade",
+        "value": "HK$60 per customer p.a.",
+        "reviewed": false
+      },
+      {
+        "row": "Safe deposit boxes > Annual rental and other charges",
+        "column": "Charge / Personal Customer",
+        "value": "1. Please refer to appropriate branch\n2. Customer has to set up autopay from his/her HSBC account for the annual safe deposit box rental fee.",
+        "reviewed": false
+      },
+      {
+        "row": "Safe deposit boxes > Annual rental and other charges",
+        "column": "Charge / Personal Integrated Account",
+        "value": "1. Please refer to appropriate branch\n2. Customer has to set up autopay from his/her HSBC account for the annual safe deposit box rental fee.",
+        "reviewed": false
+      },
+      {
+        "row": "Safe deposit boxes > Annual rental and other charges",
+        "column": "Charge / HSBC One",
+        "value": "1. Please refer to appropriate branch\n2. Customer has to set up autopay from his/her HSBC Jade, HSBC Premier or HSBC One account for the annual safe deposit box rental fee.",
+        "reviewed": false
+      },
+      {
+        "row": "Safe deposit boxes > Annual rental and other charges",
+        "column": "Charge / HSBC Premier",
+        "value": "1. Please refer to appropriate branch\n2. Customer has to set up autopay from his/her HSBC Jade, HSBC Premier or HSBC One account for the annual safe deposit box rental fee.",
+        "reviewed": false
+      },
+      {
+        "row": "Safe deposit boxes > Annual rental and other charges",
+        "column": "Charge / HSBC Jade",
+        "value": "1. Please refer to appropriate branch\n2. Customer has to set up autopay from his/her HSBC Jade, HSBC Premier or HSBC One account for the annual safe deposit box rental fee.",
+        "reviewed": false
+      }
+    ]
+  },
+  "T08": {
+    "page": 8,
+    "name": "Overseas account opening",
+    "kind": "merged cells, small table",
+    "columns": [
+      "Charge / Personal Customer",
+      "Charge / Personal Integrated Account",
+      "Charge / HSBC One",
+      "Charge / HSBC Premier",
+      "Charge / HSBC Jade"
+    ],
+    "rows": [
+      "Apply overseas HSBC account online",
+      "Assisted overseas HSBC account opening"
+    ],
+    "cells": [
+      {
+        "row": "Apply overseas HSBC account online",
+        "column": "Charge / Personal Customer",
+        "value": "Waived",
+        "reviewed": false
+      },
+      {
+        "row": "Apply overseas HSBC account online",
+        "column": "Charge / Personal Integrated Account",
+        "value": "Waived",
+        "reviewed": false
+      },
+      {
+        "row": "Apply overseas HSBC account online",
+        "column": "Charge / HSBC One",
+        "value": "Waived",
+        "reviewed": false
+      },
+      {
+        "row": "Apply overseas HSBC account online",
+        "column": "Charge / HSBC Premier",
+        "value": "Waived",
+        "reviewed": false
+      },
+      {
+        "row": "Apply overseas HSBC account online",
+        "column": "Charge / HSBC Jade",
+        "value": "Waived",
+        "reviewed": false
+      },
+      {
+        "row": "Assisted overseas HSBC account opening",
+        "column": "Charge / Personal Customer",
+        "value": "HK$1,600",
+        "reviewed": false
+      },
+      {
+        "row": "Assisted overseas HSBC account opening",
+        "column": "Charge / Personal Integrated Account",
+        "value": "HK$1,600",
+        "reviewed": false
+      },
+      {
+        "row": "Assisted overseas HSBC account opening",
+        "column": "Charge / HSBC One",
+        "value": "HK$800",
+        "reviewed": false
+      },
+      {
+        "row": "Assisted overseas HSBC account opening",
+        "column": "Charge / HSBC Premier",
+        "value": "Waived",
+        "reviewed": false
+      },
+      {
+        "row": "Assisted overseas HSBC account opening",
+        "column": "Charge / HSBC Jade",
+        "value": "Waived",
+        "reviewed": false
+      }
+    ]
+  },
+  "T09": {
+    "page": 9,
+    "name": "Deposit account services",
+    "kind": "two-level header, many N/A",
+    "columns": [
+      "Hong Kong dollar / Current",
+      "Hong Kong dollar / Savings",
+      "Hong Kong dollar / Cash Card",
+      "Renminbi / Current",
+      "Renminbi / Savings",
+      "US dollar / Current",
+      "US dollar / Savings",
+      "Other foreign currencies / Current",
+      "Other foreign currencies / Savings",
+      "Wayfoong Passbook Gold"
+    ],
+    "rows": [
+      "Stop payment order > Paper Cheque (each or a series of stop/cancel stop payment)",
+      "Stop payment order > e-Cheque (each stop via HSBC Internet Banking)",
+      "Stop payment order > e-Cheque (each stop via branches)",
+      "Returned cheque > Each cheque returned due to insufficient funds/exceeding RMB cheque limit",
+      "Returned cheque > Each cheque returned for other reasons",
+      "Passbook replacement > Due to damage to passbook or loss of chop",
+      "Cheque-book delivery (per cheque-book) > By ordinary mail",
+      "Cheque-book delivery (per cheque-book) > By registered mail",
+      "Cheque handling fee for insufficient fund (for cheque settlement and payment of cheque handling fee) > Fund transfer from RMB Savings Account to RMB Current Account, either by the Bank or by customers",
+      "Account closure > Lost passbook",
+      "Account closure > Within three months of the date of its opening",
+      "Time deposit early uplift handling fee"
+    ],
+    "cells": [
+      {
+        "row": "Stop payment order > Paper Cheque (each or a series of stop/cancel stop payment)",
+        "column": "Hong Kong dollar / Current",
+        "value": "HK$150",
+        "reviewed": false
+      },
+      {
+        "row": "Stop payment order > Paper Cheque (each or a series of stop/cancel stop payment)",
+        "column": "Hong Kong dollar / Savings",
+        "value": "N/A",
+        "reviewed": false
+      },
+      {
+        "row": "Stop payment order > Paper Cheque (each or a series of stop/cancel stop payment)",
+        "column": "Hong Kong dollar / Cash Card",
+        "value": "N/A",
+        "reviewed": false
+      },
+      {
+        "row": "Stop payment order > Paper Cheque (each or a series of stop/cancel stop payment)",
+        "column": "Renminbi / Current",
+        "value": "HK$150",
+        "reviewed": false
+      },
+      {
+        "row": "Stop payment order > Paper Cheque (each or a series of stop/cancel stop payment)",
+        "column": "Renminbi / Savings",
+        "value": "N/A",
+        "reviewed": false
+      },
+      {
+        "row": "Stop payment order > Paper Cheque (each or a series of stop/cancel stop payment)",
+        "column": "US dollar / Current",
+        "value": "HK$150",
+        "reviewed": false
+      },
+      {
+        "row": "Stop payment order > Paper Cheque (each or a series of stop/cancel stop payment)",
+        "column": "US dollar / Savings",
+        "value": "N/A",
+        "reviewed": false
+      },
+      {
+        "row": "Stop payment order > Paper Cheque (each or a series of stop/cancel stop payment)",
+        "column": "Other foreign currencies / Current",
+        "value": "N/A",
+        "reviewed": false
+      },
+      {
+        "row": "Stop payment order > Paper Cheque (each or a series of stop/cancel stop payment)",
+        "column": "Other foreign currencies / Savings",
+        "value": "N/A",
+        "reviewed": false
+      },
+      {
+        "row": "Stop payment order > Paper Cheque (each or a series of stop/cancel stop payment)",
+        "column": "Wayfoong Passbook Gold",
+        "value": "N/A",
+        "reviewed": false
+      },
+      {
+        "row": "Stop payment order > e-Cheque (each stop via HSBC Internet Banking)",
+        "column": "Hong Kong dollar / Current",
+        "value": "Waived",
+        "reviewed": false
+      },
+      {
+        "row": "Stop payment order > e-Cheque (each stop via HSBC Internet Banking)",
+        "column": "Hong Kong dollar / Savings",
+        "value": "N/A",
+        "reviewed": false
+      },
+      {
+        "row": "Stop payment order > e-Cheque (each stop via HSBC Internet Banking)",
+        "column": "Hong Kong dollar / Cash Card",
+        "value": "N/A",
+        "reviewed": false
+      },
+      {
+        "row": "Stop payment order > e-Cheque (each stop via HSBC Internet Banking)",
+        "column": "Renminbi / Current",
+        "value": "Waived",
+        "reviewed": false
+      },
+      {
+        "row": "Stop payment order > e-Cheque (each stop via HSBC Internet Banking)",
+        "column": "Renminbi / Savings",
+        "value": "N/A",
+        "reviewed": false
+      },
+      {
+        "row": "Stop payment order > e-Cheque (each stop via HSBC Internet Banking)",
+        "column": "US dollar / Current",
+        "value": "Waived",
+        "reviewed": false
+      },
+      {
+        "row": "Stop payment order > e-Cheque (each stop via HSBC Internet Banking)",
+        "column": "US dollar / Savings",
+        "value": "N/A",
+        "reviewed": false
+      },
+      {
+        "row": "Stop payment order > e-Cheque (each stop via HSBC Internet Banking)",
+        "column": "Other foreign currencies / Current",
+        "value": "N/A",
+        "reviewed": false
+      },
+      {
+        "row": "Stop payment order > e-Cheque (each stop via HSBC Internet Banking)",
+        "column": "Other foreign currencies / Savings",
+        "value": "N/A",
+        "reviewed": false
+      },
+      {
+        "row": "Stop payment order > e-Cheque (each stop via HSBC Internet Banking)",
+        "column": "Wayfoong Passbook Gold",
+        "value": "N/A",
+        "reviewed": false
+      },
+      {
+        "row": "Stop payment order > e-Cheque (each stop via branches)",
+        "column": "Hong Kong dollar / Current",
+        "value": "HK$150",
+        "reviewed": false
+      },
+      {
+        "row": "Stop payment order > e-Cheque (each stop via branches)",
+        "column": "Hong Kong dollar / Savings",
+        "value": "N/A",
+        "reviewed": false
+      },
+      {
+        "row": "Stop payment order > e-Cheque (each stop via branches)",
+        "column": "Hong Kong dollar / Cash Card",
+        "value": "N/A",
+        "reviewed": false
+      },
+      {
+        "row": "Stop payment order > e-Cheque (each stop via branches)",
+        "column": "Renminbi / Current",
+        "value": "HK$150",
+        "reviewed": false
+      },
+      {
+        "row": "Stop payment order > e-Cheque (each stop via branches)",
+        "column": "Renminbi / Savings",
+        "value": "N/A",
+        "reviewed": false
+      },
+      {
+        "row": "Stop payment order > e-Cheque (each stop via branches)",
+        "column": "US dollar / Current",
+        "value": "HK$150",
+        "reviewed": false
+      },
+      {
+        "row": "Stop payment order > e-Cheque (each stop via branches)",
+        "column": "US dollar / Savings",
+        "value": "N/A",
+        "reviewed": false
+      },
+      {
+        "row": "Stop payment order > e-Cheque (each stop via branches)",
+        "column": "Other foreign currencies / Current",
+        "value": "N/A",
+        "reviewed": false
+      },
+      {
+        "row": "Stop payment order > e-Cheque (each stop via branches)",
+        "column": "Other foreign currencies / Savings",
+        "value": "N/A",
+        "reviewed": false
+      },
+      {
+        "row": "Stop payment order > e-Cheque (each stop via branches)",
+        "column": "Wayfoong Passbook Gold",
+        "value": "N/A",
+        "reviewed": false
+      },
+      {
+        "row": "Returned cheque > Each cheque returned due to insufficient funds/exceeding RMB cheque limit",
+        "column": "Hong Kong dollar / Current",
+        "value": "HK$150",
+        "reviewed": false
+      },
+      {
+        "row": "Returned cheque > Each cheque returned due to insufficient funds/exceeding RMB cheque limit",
+        "column": "Hong Kong dollar / Savings",
+        "value": "N/A",
+        "reviewed": false
+      },
+      {
+        "row": "Returned cheque > Each cheque returned due to insufficient funds/exceeding RMB cheque limit",
+        "column": "Hong Kong dollar / Cash Card",
+        "value": "N/A",
+        "reviewed": false
+      },
+      {
+        "row": "Returned cheque > Each cheque returned due to insufficient funds/exceeding RMB cheque limit",
+        "column": "Renminbi / Current",
+        "value": "RMB200",
+        "reviewed": false
+      },
+      {
+        "row": "Returned cheque > Each cheque returned due to insufficient funds/exceeding RMB cheque limit",
+        "column": "Renminbi / Savings",
+        "value": "N/A",
+        "reviewed": false
+      },
+      {
+        "row": "Returned cheque > Each cheque returned due to insufficient funds/exceeding RMB cheque limit",
+        "column": "US dollar / Current",
+        "value": "HK$150",
+        "reviewed": false
+      },
+      {
+        "row": "Returned cheque > Each cheque returned due to insufficient funds/exceeding RMB cheque limit",
+        "column": "US dollar / Savings",
+        "value": "N/A",
+        "reviewed": false
+      },
+      {
+        "row": "Returned cheque > Each cheque returned due to insufficient funds/exceeding RMB cheque limit",
+        "column": "Other foreign currencies / Current",
+        "value": "N/A",
+        "reviewed": false
+      },
+      {
+        "row": "Returned cheque > Each cheque returned due to insufficient funds/exceeding RMB cheque limit",
+        "column": "Other foreign currencies / Savings",
+        "value": "N/A",
+        "reviewed": false
+      },
+      {
+        "row": "Returned cheque > Each cheque returned due to insufficient funds/exceeding RMB cheque limit",
+        "column": "Wayfoong Passbook Gold",
+        "value": "N/A",
+        "reviewed": false
+      },
+      {
+        "row": "Returned cheque > Each cheque returned for other reasons",
+        "column": "Hong Kong dollar / Current",
+        "value": "HK$50",
+        "reviewed": false
+      },
+      {
+        "row": "Returned cheque > Each cheque returned for other reasons",
+        "column": "Hong Kong dollar / Savings",
+        "value": "N/A",
+        "reviewed": false
+      },
+      {
+        "row": "Returned cheque > Each cheque returned for other reasons",
+        "column": "Hong Kong dollar / Cash Card",
+        "value": "N/A",
+        "reviewed": false
+      },
+      {
+        "row": "Returned cheque > Each cheque returned for other reasons",
+        "column": "Renminbi / Current",
+        "value": "RMB50",
+        "reviewed": false
+      },
+      {
+        "row": "Returned cheque > Each cheque returned for other reasons",
+        "column": "Renminbi / Savings",
+        "value": "N/A",
+        "reviewed": false
+      },
+      {
+        "row": "Returned cheque > Each cheque returned for other reasons",
+        "column": "US dollar / Current",
+        "value": "HK$50",
+        "reviewed": false
+      },
+      {
+        "row": "Returned cheque > Each cheque returned for other reasons",
+        "column": "US dollar / Savings",
+        "value": "N/A",
+        "reviewed": false
+      },
+      {
+        "row": "Returned cheque > Each cheque returned for other reasons",
+        "column": "Other foreign currencies / Current",
+        "value": "N/A",
+        "reviewed": false
+      },
+      {
+        "row": "Returned cheque > Each cheque returned for other reasons",
+        "column": "Other foreign currencies / Savings",
+        "value": "N/A",
+        "reviewed": false
+      },
+      {
+        "row": "Returned cheque > Each cheque returned for other reasons",
+        "column": "Wayfoong Passbook Gold",
+        "value": "N/A",
+        "reviewed": false
+      },
+      {
+        "row": "Passbook replacement > Due to damage to passbook or loss of chop",
+        "column": "Hong Kong dollar / Current",
+        "value": "N/A",
+        "reviewed": false
+      },
+      {
+        "row": "Passbook replacement > Due to damage to passbook or loss of chop",
+        "column": "Hong Kong dollar / Savings",
+        "value": "Waived",
+        "reviewed": false
+      },
+      {
+        "row": "Passbook replacement > Due to damage to passbook or loss of chop",
+        "column": "Hong Kong dollar / Cash Card",
+        "value": "N/A",
+        "reviewed": false
+      },
+      {
+        "row": "Passbook replacement > Due to damage to passbook or loss of chop",
+        "column": "Renminbi / Current",
+        "value": "N/A",
+        "reviewed": false
+      },
+      {
+        "row": "Passbook replacement > Due to damage to passbook or loss of chop",
+        "column": "Renminbi / Savings",
+        "value": "N/A",
+        "reviewed": false
+      },
+      {
+        "row": "Passbook replacement > Due to damage to passbook or loss of chop",
+        "column": "US dollar / Current",
+        "value": "N/A",
+        "reviewed": false
+      },
+      {
+        "row": "Passbook replacement > Due to damage to passbook or loss of chop",
+        "column": "US dollar / Savings",
+        "value": "Waived",
+        "reviewed": false
+      },
+      {
+        "row": "Passbook replacement > Due to damage to passbook or loss of chop",
+        "column": "Other foreign currencies / Current",
+        "value": "N/A",
+        "reviewed": false
+      },
+      {
+        "row": "Passbook replacement > Due to damage to passbook or loss of chop",
+        "column": "Other foreign currencies / Savings",
+        "value": "Waived",
+        "reviewed": false
+      },
+      {
+        "row": "Passbook replacement > Due to damage to passbook or loss of chop",
+        "column": "Wayfoong Passbook Gold",
+        "value": "Waived",
+        "reviewed": false
+      },
+      {
+        "row": "Cheque-book delivery (per cheque-book) > By ordinary mail",
+        "column": "Hong Kong dollar / Current",
+        "value": "Nil",
+        "reviewed": false
+      },
+      {
+        "row": "Cheque-book delivery (per cheque-book) > By ordinary mail",
+        "column": "Hong Kong dollar / Savings",
+        "value": "N/A",
+        "reviewed": false
+      },
+      {
+        "row": "Cheque-book delivery (per cheque-book) > By ordinary mail",
+        "column": "Hong Kong dollar / Cash Card",
+        "value": "N/A",
+        "reviewed": false
+      },
+      {
+        "row": "Cheque-book delivery (per cheque-book) > By ordinary mail",
+        "column": "Renminbi / Current",
+        "value": "Nil",
+        "reviewed": false
+      },
+      {
+        "row": "Cheque-book delivery (per cheque-book) > By ordinary mail",
+        "column": "Renminbi / Savings",
+        "value": "N/A",
+        "reviewed": false
+      },
+      {
+        "row": "Cheque-book delivery (per cheque-book) > By ordinary mail",
+        "column": "US dollar / Current",
+        "value": "Nil",
+        "reviewed": false
+      },
+      {
+        "row": "Cheque-book delivery (per cheque-book) > By ordinary mail",
+        "column": "US dollar / Savings",
+        "value": "N/A",
+        "reviewed": false
+      },
+      {
+        "row": "Cheque-book delivery (per cheque-book) > By ordinary mail",
+        "column": "Other foreign currencies / Current",
+        "value": "N/A",
+        "reviewed": false
+      },
+      {
+        "row": "Cheque-book delivery (per cheque-book) > By ordinary mail",
+        "column": "Other foreign currencies / Savings",
+        "value": "N/A",
+        "reviewed": false
+      },
+      {
+        "row": "Cheque-book delivery (per cheque-book) > By ordinary mail",
+        "column": "Wayfoong Passbook Gold",
+        "value": "N/A",
+        "reviewed": false
+      },
+      {
+        "row": "Cheque-book delivery (per cheque-book) > By registered mail",
+        "column": "Hong Kong dollar / Current",
+        "value": "HK$25",
+        "reviewed": false
+      },
+      {
+        "row": "Cheque-book delivery (per cheque-book) > By registered mail",
+        "column": "Hong Kong dollar / Savings",
+        "value": "N/A",
+        "reviewed": false
+      },
+      {
+        "row": "Cheque-book delivery (per cheque-book) > By registered mail",
+        "column": "Hong Kong dollar / Cash Card",
+        "value": "N/A",
+        "reviewed": false
+      },
+      {
+        "row": "Cheque-book delivery (per cheque-book) > By registered mail",
+        "column": "Renminbi / Current",
+        "value": "HK$25",
+        "reviewed": false
+      },
+      {
+        "row": "Cheque-book delivery (per cheque-book) > By registered mail",
+        "column": "Renminbi / Savings",
+        "value": "N/A",
+        "reviewed": false
+      },
+      {
+        "row": "Cheque-book delivery (per cheque-book) > By registered mail",
+        "column": "US dollar / Current",
+        "value": "HK$25",
+        "reviewed": false
+      },
+      {
+        "row": "Cheque-book delivery (per cheque-book) > By registered mail",
+        "column": "US dollar / Savings",
+        "value": "N/A",
+        "reviewed": false
+      },
+      {
+        "row": "Cheque-book delivery (per cheque-book) > By registered mail",
+        "column": "Other foreign currencies / Current",
+        "value": "N/A",
+        "reviewed": false
+      },
+      {
+        "row": "Cheque-book delivery (per cheque-book) > By registered mail",
+        "column": "Other foreign currencies / Savings",
+        "value": "N/A",
+        "reviewed": false
+      },
+      {
+        "row": "Cheque-book delivery (per cheque-book) > By registered mail",
+        "column": "Wayfoong Passbook Gold",
+        "value": "N/A",
+        "reviewed": false
+      },
+      {
+        "row": "Cheque handling fee for insufficient fund (for cheque settlement and payment of cheque handling fee) > Fund transfer from RMB Savings Account to RMB Current Account, either by the Bank or by customers",
+        "column": "Hong Kong dollar / Current",
+        "value": "N/A",
+        "reviewed": false
+      },
+      {
+        "row": "Cheque handling fee for insufficient fund (for cheque settlement and payment of cheque handling fee) > Fund transfer from RMB Savings Account to RMB Current Account, either by the Bank or by customers",
+        "column": "Hong Kong dollar / Savings",
+        "value": "N/A",
+        "reviewed": false
+      },
+      {
+        "row": "Cheque handling fee for insufficient fund (for cheque settlement and payment of cheque handling fee) > Fund transfer from RMB Savings Account to RMB Current Account, either by the Bank or by customers",
+        "column": "Hong Kong dollar / Cash Card",
+        "value": "N/A",
+        "reviewed": false
+      },
+      {
+        "row": "Cheque handling fee for insufficient fund (for cheque settlement and payment of cheque handling fee) > Fund transfer from RMB Savings Account to RMB Current Account, either by the Bank or by customers",
+        "column": "Renminbi / Current",
+        "value": "Waived",
+        "reviewed": false
+      },
+      {
+        "row": "Cheque handling fee for insufficient fund (for cheque settlement and payment of cheque handling fee) > Fund transfer from RMB Savings Account to RMB Current Account, either by the Bank or by customers",
+        "column": "Renminbi / Savings",
+        "value": "N/A",
+        "reviewed": false
+      },
+      {
+        "row": "Cheque handling fee for insufficient fund (for cheque settlement and payment of cheque handling fee) > Fund transfer from RMB Savings Account to RMB Current Account, either by the Bank or by customers",
+        "column": "US dollar / Current",
+        "value": "N/A",
+        "reviewed": false
+      },
+      {
+        "row": "Cheque handling fee for insufficient fund (for cheque settlement and payment of cheque handling fee) > Fund transfer from RMB Savings Account to RMB Current Account, either by the Bank or by customers",
+        "column": "US dollar / Savings",
+        "value": "N/A",
+        "reviewed": false
+      },
+      {
+        "row": "Cheque handling fee for insufficient fund (for cheque settlement and payment of cheque handling fee) > Fund transfer from RMB Savings Account to RMB Current Account, either by the Bank or by customers",
+        "column": "Other foreign currencies / Current",
+        "value": "N/A",
+        "reviewed": false
+      },
+      {
+        "row": "Cheque handling fee for insufficient fund (for cheque settlement and payment of cheque handling fee) > Fund transfer from RMB Savings Account to RMB Current Account, either by the Bank or by customers",
+        "column": "Other foreign currencies / Savings",
+        "value": "N/A",
+        "reviewed": false
+      },
+      {
+        "row": "Cheque handling fee for insufficient fund (for cheque settlement and payment of cheque handling fee) > Fund transfer from RMB Savings Account to RMB Current Account, either by the Bank or by customers",
+        "column": "Wayfoong Passbook Gold",
+        "value": "N/A",
+        "reviewed": false
+      },
+      {
+        "row": "Account closure > Lost passbook",
+        "column": "Hong Kong dollar / Current",
+        "value": "N/A",
+        "reviewed": false
+      },
+      {
+        "row": "Account closure > Lost passbook",
+        "column": "Hong Kong dollar / Savings",
+        "value": "Nil",
+        "reviewed": false
+      },
+      {
+        "row": "Account closure > Lost passbook",
+        "column": "Hong Kong dollar / Cash Card",
+        "value": "N/A",
+        "reviewed": false
+      },
+      {
+        "row": "Account closure > Lost passbook",
+        "column": "Renminbi / Current",
+        "value": "N/A",
+        "reviewed": false
+      },
+      {
+        "row": "Account closure > Lost passbook",
+        "column": "Renminbi / Savings",
+        "value": "N/A",
+        "reviewed": false
+      },
+      {
+        "row": "Account closure > Lost passbook",
+        "column": "US dollar / Current",
+        "value": "N/A",
+        "reviewed": false
+      },
+      {
+        "row": "Account closure > Lost passbook",
+        "column": "US dollar / Savings",
+        "value": "Nil",
+        "reviewed": false
+      },
+      {
+        "row": "Account closure > Lost passbook",
+        "column": "Other foreign currencies / Current",
+        "value": "N/A",
+        "reviewed": false
+      },
+      {
+        "row": "Account closure > Lost passbook",
+        "column": "Other foreign currencies / Savings",
+        "value": "Nil",
+        "reviewed": false
+      },
+      {
+        "row": "Account closure > Lost passbook",
+        "column": "Wayfoong Passbook Gold",
+        "value": "Nil",
+        "reviewed": false
+      },
+      {
+        "row": "Account closure > Within three months of the date of its opening",
+        "column": "Hong Kong dollar / Current",
+        "value": "Waived",
+        "reviewed": false
+      },
+      {
+        "row": "Account closure > Within three months of the date of its opening",
+        "column": "Hong Kong dollar / Savings",
+        "value": "Waived",
+        "reviewed": false
+      },
+      {
+        "row": "Account closure > Within three months of the date of its opening",
+        "column": "Hong Kong dollar / Cash Card",
+        "value": "N/A",
+        "reviewed": false
+      },
+      {
+        "row": "Account closure > Within three months of the date of its opening",
+        "column": "Renminbi / Current",
+        "value": "Waived",
+        "reviewed": false
+      },
+      {
+        "row": "Account closure > Within three months of the date of its opening",
+        "column": "Renminbi / Savings",
+        "value": "Waived",
+        "reviewed": false
+      },
+      {
+        "row": "Account closure > Within three months of the date of its opening",
+        "column": "US dollar / Current",
+        "value": "Waived",
+        "reviewed": false
+      },
+      {
+        "row": "Account closure > Within three months of the date of its opening",
+        "column": "US dollar / Savings",
+        "value": "Waived",
+        "reviewed": false
+      },
+      {
+        "row": "Account closure > Within three months of the date of its opening",
+        "column": "Other foreign currencies / Current",
+        "value": "N/A",
+        "reviewed": false
+      },
+      {
+        "row": "Account closure > Within three months of the date of its opening",
+        "column": "Other foreign currencies / Savings",
+        "value": "Waived",
+        "reviewed": false
+      },
+      {
+        "row": "Account closure > Within three months of the date of its opening",
+        "column": "Wayfoong Passbook Gold",
+        "value": "Waived",
+        "reviewed": false
+      }
+    ]
+  },
+  "T10": {
+    "page": 10,
+    "name": "autoPay",
+    "kind": "merged cells + footnotes",
+    "columns": [
+      "Charge / Personal Customer",
+      "Charge / Personal Integrated Account",
+      "Charge / HSBC One",
+      "Charge / HSBC Premier",
+      "Charge / HSBC Jade"
+    ],
+    "rows": [
+      "To set up or amend each autoPay instruction > Via paper form",
+      "To set up or amend each autoPay instruction > Via HSBC Mobile Banking",
+      "Each autoPay instruction returned as a result of insufficient funds"
+    ],
+    "cells": [
+      {
+        "row": "To set up or amend each autoPay instruction > Via paper form",
+        "column": "Charge / Personal Customer",
+        "value": "HK$30",
+        "reviewed": false
+      },
+      {
+        "row": "To set up or amend each autoPay instruction > Via paper form",
+        "column": "Charge / Personal Integrated Account",
+        "value": "HK$30",
+        "reviewed": false
+      },
+      {
+        "row": "To set up or amend each autoPay instruction > Via paper form",
+        "column": "Charge / HSBC One",
+        "value": "HK$30",
+        "reviewed": false
+      },
+      {
+        "row": "To set up or amend each autoPay instruction > Via paper form",
+        "column": "Charge / HSBC Premier",
+        "value": "HK$30",
+        "reviewed": false
+      },
+      {
+        "row": "To set up or amend each autoPay instruction > Via paper form",
+        "column": "Charge / HSBC Jade",
+        "value": "HK$30",
+        "reviewed": false
+      },
+      {
+        "row": "To set up or amend each autoPay instruction > Via HSBC Mobile Banking",
+        "column": "Charge / Personal Customer",
+        "value": "Waived",
+        "reviewed": false
+      },
+      {
+        "row": "To set up or amend each autoPay instruction > Via HSBC Mobile Banking",
+        "column": "Charge / Personal Integrated Account",
+        "value": "Waived",
+        "reviewed": false
+      },
+      {
+        "row": "To set up or amend each autoPay instruction > Via HSBC Mobile Banking",
+        "column": "Charge / HSBC One",
+        "value": "Waived",
+        "reviewed": false
+      },
+      {
+        "row": "To set up or amend each autoPay instruction > Via HSBC Mobile Banking",
+        "column": "Charge / HSBC Premier",
+        "value": "Waived",
+        "reviewed": false
+      },
+      {
+        "row": "To set up or amend each autoPay instruction > Via HSBC Mobile Banking",
+        "column": "Charge / HSBC Jade",
+        "value": "Waived",
+        "reviewed": false
+      },
+      {
+        "row": "Each autoPay instruction returned as a result of insufficient funds",
+        "column": "Charge / Personal Customer",
+        "value": "HK$150",
+        "reviewed": false
+      },
+      {
+        "row": "Each autoPay instruction returned as a result of insufficient funds",
+        "column": "Charge / Personal Integrated Account",
+        "value": "HK$150",
+        "reviewed": false
+      },
+      {
+        "row": "Each autoPay instruction returned as a result of insufficient funds",
+        "column": "Charge / HSBC One",
+        "value": "HK$150",
+        "reviewed": false
+      },
+      {
+        "row": "Each autoPay instruction returned as a result of insufficient funds",
+        "column": "Charge / HSBC Premier",
+        "value": "HK$150",
+        "reviewed": false
+      },
+      {
+        "row": "Each autoPay instruction returned as a result of insufficient funds",
+        "column": "Charge / HSBC Jade",
+        "value": "HK$150",
+        "reviewed": false
+      }
+    ]
+  },
+  "T11": {
+    "page": 11,
+    "name": "Outward remittance",
+    "kind": "long table, merged cells",
+    "columns": [
+      "Charge / Personal Customer",
+      "Charge / Personal Integrated Account",
+      "Charge / HSBC One",
+      "Charge / HSBC Premier",
+      "Charge / HSBC Jade"
+    ],
+    "rows": [
+      "Global payments debited from an account with HSBC > Each transfer > Via HSBC Internet Banking/HSBC Mobile Banking > Renminbi telegraphic transfer to HSBC Group/branches in mainland China",
+      "Global payments debited from an account with HSBC > Each transfer > Via HSBC Internet Banking/HSBC Mobile Banking > Renminbi telegraphic transfer to mainland China through cross-boundary Wealth Management Connect",
+      "Global payments debited from an account with HSBC > Each transfer > Via HSBC Internet Banking/HSBC Mobile Banking > Other telegraphic transfers",
+      "Global payments debited from an account with HSBC > Each transfer > Via HSBC Internet Banking/HSBC Mobile Banking > All others",
+      "Global payments debited from an account with HSBC > Each transfer > Via HSBC branches (telegraphic transfer)",
+      "Global payments debited from an account with HSBC > Each transfer > Additional fee for handling instructions not using Bank’s standard form or instructions submitted by facsimile (where accepted by the Bank)",
+      "Global payments debited from an account with HSBC > Each amendment/enquiry/cancellation/returned (telegraphic transfer)",
+      "Demand draft debited from an account with HSBC > Each demand draft repurchased",
+      "Demand draft debited from an account with HSBC > To report the loss of a demand draft"
+    ],
+    "cells": [
+      {
+        "row": "Global payments debited from an account with HSBC > Each transfer > Via HSBC Internet Banking/HSBC Mobile Banking > Renminbi telegraphic transfer to HSBC Group/branches in mainland China",
+        "column": "Charge / Personal Customer",
+        "value": "Waived",
+        "reviewed": false
+      },
+      {
+        "row": "Global payments debited from an account with HSBC > Each transfer > Via HSBC Internet Banking/HSBC Mobile Banking > Renminbi telegraphic transfer to HSBC Group/branches in mainland China",
+        "column": "Charge / Personal Integrated Account",
+        "value": "Waived",
+        "reviewed": false
+      },
+      {
+        "row": "Global payments debited from an account with HSBC > Each transfer > Via HSBC Internet Banking/HSBC Mobile Banking > Renminbi telegraphic transfer to HSBC Group/branches in mainland China",
+        "column": "Charge / HSBC One",
+        "value": "Waived",
+        "reviewed": false
+      },
+      {
+        "row": "Global payments debited from an account with HSBC > Each transfer > Via HSBC Internet Banking/HSBC Mobile Banking > Renminbi telegraphic transfer to HSBC Group/branches in mainland China",
+        "column": "Charge / HSBC Premier",
+        "value": "Waived",
+        "reviewed": false
+      },
+      {
+        "row": "Global payments debited from an account with HSBC > Each transfer > Via HSBC Internet Banking/HSBC Mobile Banking > Renminbi telegraphic transfer to HSBC Group/branches in mainland China",
+        "column": "Charge / HSBC Jade",
+        "value": "Waived",
+        "reviewed": false
+      },
+      {
+        "row": "Global payments debited from an account with HSBC > Each transfer > Via HSBC Internet Banking/HSBC Mobile Banking > Renminbi telegraphic transfer to mainland China through cross-boundary Wealth Management Connect",
+        "column": "Charge / Personal Customer",
+        "value": "Waived",
+        "reviewed": false
+      },
+      {
+        "row": "Global payments debited from an account with HSBC > Each transfer > Via HSBC Internet Banking/HSBC Mobile Banking > Renminbi telegraphic transfer to mainland China through cross-boundary Wealth Management Connect",
+        "column": "Charge / Personal Integrated Account",
+        "value": "Waived",
+        "reviewed": false
+      },
+      {
+        "row": "Global payments debited from an account with HSBC > Each transfer > Via HSBC Internet Banking/HSBC Mobile Banking > Renminbi telegraphic transfer to mainland China through cross-boundary Wealth Management Connect",
+        "column": "Charge / HSBC One",
+        "value": "Waived",
+        "reviewed": false
+      },
+      {
+        "row": "Global payments debited from an account with HSBC > Each transfer > Via HSBC Internet Banking/HSBC Mobile Banking > Renminbi telegraphic transfer to mainland China through cross-boundary Wealth Management Connect",
+        "column": "Charge / HSBC Premier",
+        "value": "Waived",
+        "reviewed": false
+      },
+      {
+        "row": "Global payments debited from an account with HSBC > Each transfer > Via HSBC Internet Banking/HSBC Mobile Banking > Renminbi telegraphic transfer to mainland China through cross-boundary Wealth Management Connect",
+        "column": "Charge / HSBC Jade",
+        "value": "Waived",
+        "reviewed": false
+      },
+      {
+        "row": "Global payments debited from an account with HSBC > Each transfer > Via HSBC Internet Banking/HSBC Mobile Banking > Other telegraphic transfers",
+        "column": "Charge / Personal Customer",
+        "value": "HK$50",
+        "reviewed": false
+      },
+      {
+        "row": "Global payments debited from an account with HSBC > Each transfer > Via HSBC Internet Banking/HSBC Mobile Banking > Other telegraphic transfers",
+        "column": "Charge / Personal Integrated Account",
+        "value": "HK$50",
+        "reviewed": false
+      },
+      {
+        "row": "Global payments debited from an account with HSBC > Each transfer > Via HSBC Internet Banking/HSBC Mobile Banking > Other telegraphic transfers",
+        "column": "Charge / HSBC One",
+        "value": "HK$50",
+        "reviewed": false
+      },
+      {
+        "row": "Global payments debited from an account with HSBC > Each transfer > Via HSBC Internet Banking/HSBC Mobile Banking > Other telegraphic transfers",
+        "column": "Charge / HSBC Premier",
+        "value": "HK$50",
+        "reviewed": false
+      },
+      {
+        "row": "Global payments debited from an account with HSBC > Each transfer > Via HSBC Internet Banking/HSBC Mobile Banking > Other telegraphic transfers",
+        "column": "Charge / HSBC Jade",
+        "value": "HK$50",
+        "reviewed": false
+      },
+      {
+        "row": "Global payments debited from an account with HSBC > Each transfer > Via HSBC Internet Banking/HSBC Mobile Banking > All others",
+        "column": "Charge / Personal Customer",
+        "value": "Waived",
+        "reviewed": false
+      },
+      {
+        "row": "Global payments debited from an account with HSBC > Each transfer > Via HSBC Internet Banking/HSBC Mobile Banking > All others",
+        "column": "Charge / Personal Integrated Account",
+        "value": "Waived",
+        "reviewed": false
+      },
+      {
+        "row": "Global payments debited from an account with HSBC > Each transfer > Via HSBC Internet Banking/HSBC Mobile Banking > All others",
+        "column": "Charge / HSBC One",
+        "value": "Waived",
+        "reviewed": false
+      },
+      {
+        "row": "Global payments debited from an account with HSBC > Each transfer > Via HSBC Internet Banking/HSBC Mobile Banking > All others",
+        "column": "Charge / HSBC Premier",
+        "value": "Waived",
+        "reviewed": false
+      },
+      {
+        "row": "Global payments debited from an account with HSBC > Each transfer > Via HSBC Internet Banking/HSBC Mobile Banking > All others",
+        "column": "Charge / HSBC Jade",
+        "value": "Waived",
+        "reviewed": false
+      },
+      {
+        "row": "Global payments debited from an account with HSBC > Each transfer > Via HSBC branches (telegraphic transfer)",
+        "column": "Charge / Personal Customer",
+        "value": "HK$240",
+        "reviewed": false
+      },
+      {
+        "row": "Global payments debited from an account with HSBC > Each transfer > Via HSBC branches (telegraphic transfer)",
+        "column": "Charge / Personal Integrated Account",
+        "value": "HK$240",
+        "reviewed": false
+      },
+      {
+        "row": "Global payments debited from an account with HSBC > Each transfer > Via HSBC branches (telegraphic transfer)",
+        "column": "Charge / HSBC One",
+        "value": "HK$220",
+        "reviewed": false
+      },
+      {
+        "row": "Global payments debited from an account with HSBC > Each transfer > Via HSBC branches (telegraphic transfer)",
+        "column": "Charge / HSBC Premier",
+        "value": "HK$200",
+        "reviewed": false
+      },
+      {
+        "row": "Global payments debited from an account with HSBC > Each transfer > Via HSBC branches (telegraphic transfer)",
+        "column": "Charge / HSBC Jade",
+        "value": "HK$120",
+        "reviewed": false
+      },
+      {
+        "row": "Global payments debited from an account with HSBC > Each transfer > Additional fee for handling instructions not using Bank’s standard form or instructions submitted by facsimile (where accepted by the Bank)",
+        "column": "Charge / Personal Customer",
+        "value": "HK$150",
+        "reviewed": false
+      },
+      {
+        "row": "Global payments debited from an account with HSBC > Each transfer > Additional fee for handling instructions not using Bank’s standard form or instructions submitted by facsimile (where accepted by the Bank)",
+        "column": "Charge / Personal Integrated Account",
+        "value": "HK$150",
+        "reviewed": false
+      },
+      {
+        "row": "Global payments debited from an account with HSBC > Each transfer > Additional fee for handling instructions not using Bank’s standard form or instructions submitted by facsimile (where accepted by the Bank)",
+        "column": "Charge / HSBC One",
+        "value": "HK$150",
+        "reviewed": false
+      },
+      {
+        "row": "Global payments debited from an account with HSBC > Each transfer > Additional fee for handling instructions not using Bank’s standard form or instructions submitted by facsimile (where accepted by the Bank)",
+        "column": "Charge / HSBC Premier",
+        "value": "HK$150",
+        "reviewed": false
+      },
+      {
+        "row": "Global payments debited from an account with HSBC > Each transfer > Additional fee for handling instructions not using Bank’s standard form or instructions submitted by facsimile (where accepted by the Bank)",
+        "column": "Charge / HSBC Jade",
+        "value": "HK$150",
+        "reviewed": false
+      },
+      {
+        "row": "Global payments debited from an account with HSBC > Each amendment/enquiry/cancellation/returned (telegraphic transfer)",
+        "column": "Charge / Personal Customer",
+        "value": "HK$250 plus any additional charges levied by the overseas bank",
+        "reviewed": false
+      },
+      {
+        "row": "Global payments debited from an account with HSBC > Each amendment/enquiry/cancellation/returned (telegraphic transfer)",
+        "column": "Charge / Personal Integrated Account",
+        "value": "HK$250 plus any additional charges levied by the overseas bank",
+        "reviewed": false
+      },
+      {
+        "row": "Global payments debited from an account with HSBC > Each amendment/enquiry/cancellation/returned (telegraphic transfer)",
+        "column": "Charge / HSBC One",
+        "value": "HK$250 plus any additional charges levied by the overseas bank",
+        "reviewed": false
+      },
+      {
+        "row": "Global payments debited from an account with HSBC > Each amendment/enquiry/cancellation/returned (telegraphic transfer)",
+        "column": "Charge / HSBC Premier",
+        "value": "HK$250 plus any additional charges levied by the overseas bank",
+        "reviewed": false
+      },
+      {
+        "row": "Global payments debited from an account with HSBC > Each amendment/enquiry/cancellation/returned (telegraphic transfer)",
+        "column": "Charge / HSBC Jade",
+        "value": "HK$250 plus any additional charges levied by the overseas bank",
+        "reviewed": false
+      },
+      {
+        "row": "Demand draft debited from an account with HSBC > Each demand draft repurchased",
+        "column": "Charge / Personal Customer",
+        "value": "HK$150",
+        "reviewed": false
+      },
+      {
+        "row": "Demand draft debited from an account with HSBC > Each demand draft repurchased",
+        "column": "Charge / Personal Integrated Account",
+        "value": "HK$150",
+        "reviewed": false
+      },
+      {
+        "row": "Demand draft debited from an account with HSBC > Each demand draft repurchased",
+        "column": "Charge / HSBC One",
+        "value": "HK$125",
+        "reviewed": false
+      },
+      {
+        "row": "Demand draft debited from an account with HSBC > Each demand draft repurchased",
+        "column": "Charge / HSBC Premier",
+        "value": "HK$100",
+        "reviewed": false
+      },
+      {
+        "row": "Demand draft debited from an account with HSBC > Each demand draft repurchased",
+        "column": "Charge / HSBC Jade",
+        "value": "HK$100",
+        "reviewed": false
+      },
+      {
+        "row": "Demand draft debited from an account with HSBC > To report the loss of a demand draft",
+        "column": "Charge / Personal Customer",
+        "value": "HK$300 plus any additional charges levied by the drawee bank",
+        "reviewed": false
+      },
+      {
+        "row": "Demand draft debited from an account with HSBC > To report the loss of a demand draft",
+        "column": "Charge / Personal Integrated Account",
+        "value": "HK$300 plus any additional charges levied by the drawee bank",
+        "reviewed": false
+      },
+      {
+        "row": "Demand draft debited from an account with HSBC > To report the loss of a demand draft",
+        "column": "Charge / HSBC One",
+        "value": "HK$300 plus any additional charges levied by the drawee bank",
+        "reviewed": false
+      },
+      {
+        "row": "Demand draft debited from an account with HSBC > To report the loss of a demand draft",
+        "column": "Charge / HSBC Premier",
+        "value": "HK$300 plus any additional charges levied by the drawee bank",
+        "reviewed": false
+      },
+      {
+        "row": "Demand draft debited from an account with HSBC > To report the loss of a demand draft",
+        "column": "Charge / HSBC Jade",
+        "value": "HK$300 plus any additional charges levied by the drawee bank",
+        "reviewed": false
+      }
+    ]
+  },
+  "T13": {
+    "page": 13,
+    "name": "Mortgage services",
+    "kind": "internal merged column (PIA+One)",
+    "columns": [
+      "Charge / Personal Customer",
+      "Charge / Personal Integrated Account",
+      "Charge / HSBC One",
+      "Charge / HSBC Premier",
+      "Charge / HSBC Jade"
+    ],
+    "rows": [
+      "Cancellation fee > Each application",
+      "Change of Mortgage Plan",
+      "Change of repayment plan > General change, e.g. instalment amount, loan tenure, repayment option/frequency",
+      "Change of Guarantor / Mortgage Deed",
+      "Request for each extra copy of documents > Statement / confirmation letter",
+      "Request for each extra copy of documents > Repayment schedule / rate change advice / facility letter",
+      "Request for each extra copy of documents > Mortgage/Deed of Assignment/Sale and Purchase Agreement/ Deed of Mutual Covenant",
+      "Request for each extra copy of documents > Confirmation of outstanding balance",
+      "Request for each extra copy of documents > Annual interest statement",
+      "Lease consent letter on charged property",
+      "Custody of non-discharged deeds after full loan repayment",
+      "Issuance of redemption statement for existing account",
+      "Late charge",
+      "General prepayment charge > Full prepayment charge > If within 1st year of drawdown",
+      "General prepayment charge > Full prepayment charge > If within 2nd year of drawdown",
+      "General prepayment charge > Full prepayment charge > If within 3rd year of drawdown",
+      "General prepayment charge > Partial prepayment charge > Within first 2 years from drawdown"
+    ],
+    "cells": [
+      {
+        "row": "Cancellation fee > Each application",
+        "column": "Charge / Personal Customer",
+        "value": "0.15% of the loan amount subject to a minimum of HK$5,000",
+        "reviewed": false
+      },
+      {
+        "row": "Cancellation fee > Each application",
+        "column": "Charge / Personal Integrated Account",
+        "value": "0.15% of the loan amount subject to a minimum of HK$5,000",
+        "reviewed": false
+      },
+      {
+        "row": "Cancellation fee > Each application",
+        "column": "Charge / HSBC One",
+        "value": "0.15% of the loan amount subject to a minimum of HK$5,000",
+        "reviewed": false
+      },
+      {
+        "row": "Cancellation fee > Each application",
+        "column": "Charge / HSBC Premier",
+        "value": "0.15% of the loan amount subject to a minimum of HK$5,000",
+        "reviewed": false
+      },
+      {
+        "row": "Cancellation fee > Each application",
+        "column": "Charge / HSBC Jade",
+        "value": "0.15% of the loan amount subject to a minimum of HK$5,000",
+        "reviewed": false
+      },
+      {
+        "row": "Change of Mortgage Plan",
+        "column": "Charge / Personal Customer",
+        "value": "HK$1,500 per request",
+        "reviewed": false
+      },
+      {
+        "row": "Change of Mortgage Plan",
+        "column": "Charge / Personal Integrated Account",
+        "value": "HK$1,500 per request",
+        "reviewed": false
+      },
+      {
+        "row": "Change of Mortgage Plan",
+        "column": "Charge / HSBC One",
+        "value": "HK$1,500 per request",
+        "reviewed": false
+      },
+      {
+        "row": "Change of Mortgage Plan",
+        "column": "Charge / HSBC Premier",
+        "value": "Waived",
+        "reviewed": false
+      },
+      {
+        "row": "Change of Mortgage Plan",
+        "column": "Charge / HSBC Jade",
+        "value": "Waived",
+        "reviewed": false
+      },
+      {
+        "row": "Change of repayment plan > General change, e.g. instalment amount, loan tenure, repayment option/frequency",
+        "column": "Charge / Personal Customer",
+        "value": "HK$1,000",
+        "reviewed": false
+      },
+      {
+        "row": "Change of repayment plan > General change, e.g. instalment amount, loan tenure, repayment option/frequency",
+        "column": "Charge / Personal Integrated Account",
+        "value": "HK$1,000",
+        "reviewed": false
+      },
+      {
+        "row": "Change of repayment plan > General change, e.g. instalment amount, loan tenure, repayment option/frequency",
+        "column": "Charge / HSBC One",
+        "value": "HK$1,000",
+        "reviewed": false
+      },
+      {
+        "row": "Change of repayment plan > General change, e.g. instalment amount, loan tenure, repayment option/frequency",
+        "column": "Charge / HSBC Premier",
+        "value": "Waived",
+        "reviewed": false
+      },
+      {
+        "row": "Change of repayment plan > General change, e.g. instalment amount, loan tenure, repayment option/frequency",
+        "column": "Charge / HSBC Jade",
+        "value": "Waived",
+        "reviewed": false
+      },
+      {
+        "row": "Change of Guarantor / Mortgage Deed",
+        "column": "Charge / Personal Customer",
+        "value": "HK$1,000 per request",
+        "reviewed": false
+      },
+      {
+        "row": "Change of Guarantor / Mortgage Deed",
+        "column": "Charge / Personal Integrated Account",
+        "value": "HK$1,000 per request",
+        "reviewed": false
+      },
+      {
+        "row": "Change of Guarantor / Mortgage Deed",
+        "column": "Charge / HSBC One",
+        "value": "HK$1,000 per request",
+        "reviewed": false
+      },
+      {
+        "row": "Change of Guarantor / Mortgage Deed",
+        "column": "Charge / HSBC Premier",
+        "value": "HK$1,000 per request",
+        "reviewed": false
+      },
+      {
+        "row": "Change of Guarantor / Mortgage Deed",
+        "column": "Charge / HSBC Jade",
+        "value": "Waived",
+        "reviewed": false
+      },
+      {
+        "row": "Request for each extra copy of documents > Statement / confirmation letter",
+        "column": "Charge / Personal Customer",
+        "value": "HK$100",
+        "reviewed": false
+      },
+      {
+        "row": "Request for each extra copy of documents > Statement / confirmation letter",
+        "column": "Charge / Personal Integrated Account",
+        "value": "HK$50",
+        "reviewed": false
+      },
+      {
+        "row": "Request for each extra copy of documents > Statement / confirmation letter",
+        "column": "Charge / HSBC One",
+        "value": "HK$50",
+        "reviewed": false
+      },
+      {
+        "row": "Request for each extra copy of documents > Statement / confirmation letter",
+        "column": "Charge / HSBC Premier",
+        "value": "Waived",
+        "reviewed": false
+      },
+      {
+        "row": "Request for each extra copy of documents > Statement / confirmation letter",
+        "column": "Charge / HSBC Jade",
+        "value": "Waived",
+        "reviewed": false
+      },
+      {
+        "row": "Request for each extra copy of documents > Repayment schedule / rate change advice / facility letter",
+        "column": "Charge / Personal Customer",
+        "value": "HK$100",
+        "reviewed": false
+      },
+      {
+        "row": "Request for each extra copy of documents > Repayment schedule / rate change advice / facility letter",
+        "column": "Charge / Personal Integrated Account",
+        "value": "HK$50",
+        "reviewed": false
+      },
+      {
+        "row": "Request for each extra copy of documents > Repayment schedule / rate change advice / facility letter",
+        "column": "Charge / HSBC One",
+        "value": "HK$50",
+        "reviewed": false
+      },
+      {
+        "row": "Request for each extra copy of documents > Repayment schedule / rate change advice / facility letter",
+        "column": "Charge / HSBC Premier",
+        "value": "Waived",
+        "reviewed": false
+      },
+      {
+        "row": "Request for each extra copy of documents > Repayment schedule / rate change advice / facility letter",
+        "column": "Charge / HSBC Jade",
+        "value": "Waived",
+        "reviewed": false
+      },
+      {
+        "row": "Request for each extra copy of documents > Mortgage/Deed of Assignment/Sale and Purchase Agreement/ Deed of Mutual Covenant",
+        "column": "Charge / Personal Customer",
+        "value": "HK$200 per set",
+        "reviewed": false
+      },
+      {
+        "row": "Request for each extra copy of documents > Mortgage/Deed of Assignment/Sale and Purchase Agreement/ Deed of Mutual Covenant",
+        "column": "Charge / Personal Integrated Account",
+        "value": "HK$100 per set",
+        "reviewed": false
+      },
+      {
+        "row": "Request for each extra copy of documents > Mortgage/Deed of Assignment/Sale and Purchase Agreement/ Deed of Mutual Covenant",
+        "column": "Charge / HSBC One",
+        "value": "HK$100 per set",
+        "reviewed": false
+      },
+      {
+        "row": "Request for each extra copy of documents > Mortgage/Deed of Assignment/Sale and Purchase Agreement/ Deed of Mutual Covenant",
+        "column": "Charge / HSBC Premier",
+        "value": "Waived",
+        "reviewed": false
+      },
+      {
+        "row": "Request for each extra copy of documents > Mortgage/Deed of Assignment/Sale and Purchase Agreement/ Deed of Mutual Covenant",
+        "column": "Charge / HSBC Jade",
+        "value": "Waived",
+        "reviewed": false
+      },
+      {
+        "row": "Request for each extra copy of documents > Confirmation of outstanding balance",
+        "column": "Charge / Personal Customer",
+        "value": "HK$150",
+        "reviewed": false
+      },
+      {
+        "row": "Request for each extra copy of documents > Confirmation of outstanding balance",
+        "column": "Charge / Personal Integrated Account",
+        "value": "HK$75",
+        "reviewed": false
+      },
+      {
+        "row": "Request for each extra copy of documents > Confirmation of outstanding balance",
+        "column": "Charge / HSBC One",
+        "value": "HK$75",
+        "reviewed": false
+      },
+      {
+        "row": "Request for each extra copy of documents > Confirmation of outstanding balance",
+        "column": "Charge / HSBC Premier",
+        "value": "Waived",
+        "reviewed": false
+      },
+      {
+        "row": "Request for each extra copy of documents > Confirmation of outstanding balance",
+        "column": "Charge / HSBC Jade",
+        "value": "Waived",
+        "reviewed": false
+      },
+      {
+        "row": "Request for each extra copy of documents > Annual interest statement",
+        "column": "Charge / Personal Customer",
+        "value": "HK$100",
+        "reviewed": false
+      },
+      {
+        "row": "Request for each extra copy of documents > Annual interest statement",
+        "column": "Charge / Personal Integrated Account",
+        "value": "HK$50",
+        "reviewed": false
+      },
+      {
+        "row": "Request for each extra copy of documents > Annual interest statement",
+        "column": "Charge / HSBC One",
+        "value": "HK$50",
+        "reviewed": false
+      },
+      {
+        "row": "Request for each extra copy of documents > Annual interest statement",
+        "column": "Charge / HSBC Premier",
+        "value": "Waived",
+        "reviewed": false
+      },
+      {
+        "row": "Request for each extra copy of documents > Annual interest statement",
+        "column": "Charge / HSBC Jade",
+        "value": "Waived",
+        "reviewed": false
+      },
+      {
+        "row": "Lease consent letter on charged property",
+        "column": "Charge / Personal Customer",
+        "value": "HK$1,000 per letter",
+        "reviewed": false
+      },
+      {
+        "row": "Lease consent letter on charged property",
+        "column": "Charge / Personal Integrated Account",
+        "value": "HK$1,000 per letter",
+        "reviewed": false
+      },
+      {
+        "row": "Lease consent letter on charged property",
+        "column": "Charge / HSBC One",
+        "value": "HK$1,000 per letter",
+        "reviewed": false
+      },
+      {
+        "row": "Lease consent letter on charged property",
+        "column": "Charge / HSBC Premier",
+        "value": "HK$1,000 per letter",
+        "reviewed": false
+      },
+      {
+        "row": "Lease consent letter on charged property",
+        "column": "Charge / HSBC Jade",
+        "value": "Waived",
+        "reviewed": false
+      },
+      {
+        "row": "Custody of non-discharged deeds after full loan repayment",
+        "column": "Charge / Personal Customer",
+        "value": "HK$4,000 per year",
+        "reviewed": false
+      },
+      {
+        "row": "Custody of non-discharged deeds after full loan repayment",
+        "column": "Charge / Personal Integrated Account",
+        "value": "HK$4,000 per year",
+        "reviewed": false
+      },
+      {
+        "row": "Custody of non-discharged deeds after full loan repayment",
+        "column": "Charge / HSBC One",
+        "value": "HK$4,000 per year",
+        "reviewed": false
+      },
+      {
+        "row": "Custody of non-discharged deeds after full loan repayment",
+        "column": "Charge / HSBC Premier",
+        "value": "HK$4,000 per year",
+        "reviewed": false
+      },
+      {
+        "row": "Custody of non-discharged deeds after full loan repayment",
+        "column": "Charge / HSBC Jade",
+        "value": "HK$4,000 per year",
+        "reviewed": false
+      },
+      {
+        "row": "Issuance of redemption statement for existing account",
+        "column": "Charge / Personal Customer",
+        "value": "HK$200 per copy",
+        "reviewed": false
+      },
+      {
+        "row": "Issuance of redemption statement for existing account",
+        "column": "Charge / Personal Integrated Account",
+        "value": "HK$200 per copy",
+        "reviewed": false
+      },
+      {
+        "row": "Issuance of redemption statement for existing account",
+        "column": "Charge / HSBC One",
+        "value": "HK$200 per copy",
+        "reviewed": false
+      },
+      {
+        "row": "Issuance of redemption statement for existing account",
+        "column": "Charge / HSBC Premier",
+        "value": "HK$200 per copy",
+        "reviewed": false
+      },
+      {
+        "row": "Issuance of redemption statement for existing account",
+        "column": "Charge / HSBC Jade",
+        "value": "Waived",
+        "reviewed": false
+      },
+      {
+        "row": "Late charge",
+        "column": "Charge / Personal Customer",
+        "value": "HK$380",
+        "reviewed": false
+      },
+      {
+        "row": "Late charge",
+        "column": "Charge / Personal Integrated Account",
+        "value": "HK$380",
+        "reviewed": false
+      },
+      {
+        "row": "Late charge",
+        "column": "Charge / HSBC One",
+        "value": "HK$380",
+        "reviewed": false
+      },
+      {
+        "row": "Late charge",
+        "column": "Charge / HSBC Premier",
+        "value": "HK$380",
+        "reviewed": false
+      },
+      {
+        "row": "Late charge",
+        "column": "Charge / HSBC Jade",
+        "value": "HK$380",
+        "reviewed": false
+      },
+      {
+        "row": "General prepayment charge > Full prepayment charge > If within 1st year of drawdown",
+        "column": "Charge / Personal Customer",
+        "value": "3% of the original loan amount",
+        "reviewed": false
+      },
+      {
+        "row": "General prepayment charge > Full prepayment charge > If within 1st year of drawdown",
+        "column": "Charge / Personal Integrated Account",
+        "value": "3% of the original loan amount",
+        "reviewed": false
+      },
+      {
+        "row": "General prepayment charge > Full prepayment charge > If within 1st year of drawdown",
+        "column": "Charge / HSBC One",
+        "value": "3% of the original loan amount",
+        "reviewed": false
+      },
+      {
+        "row": "General prepayment charge > Full prepayment charge > If within 1st year of drawdown",
+        "column": "Charge / HSBC Premier",
+        "value": "3% of the original loan amount",
+        "reviewed": false
+      },
+      {
+        "row": "General prepayment charge > Full prepayment charge > If within 1st year of drawdown",
+        "column": "Charge / HSBC Jade",
+        "value": "3% of the original loan amount",
+        "reviewed": false
+      },
+      {
+        "row": "General prepayment charge > Full prepayment charge > If within 2nd year of drawdown",
+        "column": "Charge / Personal Customer",
+        "value": "2% of the original loan amount",
+        "reviewed": false
+      },
+      {
+        "row": "General prepayment charge > Full prepayment charge > If within 2nd year of drawdown",
+        "column": "Charge / Personal Integrated Account",
+        "value": "2% of the original loan amount",
+        "reviewed": false
+      },
+      {
+        "row": "General prepayment charge > Full prepayment charge > If within 2nd year of drawdown",
+        "column": "Charge / HSBC One",
+        "value": "2% of the original loan amount",
+        "reviewed": false
+      },
+      {
+        "row": "General prepayment charge > Full prepayment charge > If within 2nd year of drawdown",
+        "column": "Charge / HSBC Premier",
+        "value": "2% of the original loan amount",
+        "reviewed": false
+      },
+      {
+        "row": "General prepayment charge > Full prepayment charge > If within 2nd year of drawdown",
+        "column": "Charge / HSBC Jade",
+        "value": "2% of the original loan amount",
+        "reviewed": false
+      },
+      {
+        "row": "General prepayment charge > Full prepayment charge > If within 3rd year of drawdown",
+        "column": "Charge / Personal Customer",
+        "value": "1% of the original loan amount",
+        "reviewed": false
+      },
+      {
+        "row": "General prepayment charge > Full prepayment charge > If within 3rd year of drawdown",
+        "column": "Charge / Personal Integrated Account",
+        "value": "1% of the original loan amount",
+        "reviewed": false
+      },
+      {
+        "row": "General prepayment charge > Full prepayment charge > If within 3rd year of drawdown",
+        "column": "Charge / HSBC One",
+        "value": "1% of the original loan amount",
+        "reviewed": false
+      },
+      {
+        "row": "General prepayment charge > Full prepayment charge > If within 3rd year of drawdown",
+        "column": "Charge / HSBC Premier",
+        "value": "1% of the original loan amount",
+        "reviewed": false
+      },
+      {
+        "row": "General prepayment charge > Full prepayment charge > If within 3rd year of drawdown",
+        "column": "Charge / HSBC Jade",
+        "value": "1% of the original loan amount",
+        "reviewed": false
+      },
+      {
+        "row": "General prepayment charge > Partial prepayment charge > Within first 2 years from drawdown",
+        "column": "Charge / Personal Customer",
+        "value": "2 months’ interest on partial prepaid amount (minimum HK$50,000)",
+        "reviewed": false
+      },
+      {
+        "row": "General prepayment charge > Partial prepayment charge > Within first 2 years from drawdown",
+        "column": "Charge / Personal Integrated Account",
+        "value": "2 months’ interest on partial prepaid amount (minimum HK$50,000)",
+        "reviewed": false
+      },
+      {
+        "row": "General prepayment charge > Partial prepayment charge > Within first 2 years from drawdown",
+        "column": "Charge / HSBC One",
+        "value": "2 months’ interest on partial prepaid amount (minimum HK$50,000)",
+        "reviewed": false
+      },
+      {
+        "row": "General prepayment charge > Partial prepayment charge > Within first 2 years from drawdown",
+        "column": "Charge / HSBC Premier",
+        "value": "2 months’ interest on partial prepaid amount (minimum HK$50,000)",
+        "reviewed": false
+      },
+      {
+        "row": "General prepayment charge > Partial prepayment charge > Within first 2 years from drawdown",
+        "column": "Charge / HSBC Jade",
+        "value": "2 months’ interest on partial prepaid amount (minimum HK$50,000)",
+        "reviewed": false
+      }
+    ]
+  },
+  "T14": {
+    "page": 14,
+    "name": "Integrated account low balance fee",
+    "kind": "simple two-column (control)",
+    "columns": [
+      "Charge"
+    ],
+    "rows": [
+      "HSBC Jade > For customer with a Total Relationship Balance of > HK$1,000,000 and above",
+      "HSBC Jade > For customer with a Total Relationship Balance of > Below HK$1,000,000",
+      "HSBC Premier > For customer with a Total Relationship Balance of > HK$1,000,000 and above",
+      "HSBC Premier > For customer with a Total Relationship Balance of > Below HK$1,000,000",
+      "HSBC One",
+      "Personal Integrated Account",
+      "Super Ease"
+    ],
+    "cells": [
+      {
+        "row": "HSBC Jade > For customer with a Total Relationship Balance of > HK$1,000,000 and above",
+        "column": "Charge",
+        "value": "Waived",
+        "reviewed": false
+      },
+      {
+        "row": "HSBC Jade > For customer with a Total Relationship Balance of > Below HK$1,000,000",
+        "column": "Charge",
+        "value": "Waived",
+        "reviewed": false
+      },
+      {
+        "row": "HSBC Premier > For customer with a Total Relationship Balance of > HK$1,000,000 and above",
+        "column": "Charge",
+        "value": "Waived",
+        "reviewed": false
+      },
+      {
+        "row": "HSBC Premier > For customer with a Total Relationship Balance of > Below HK$1,000,000",
+        "column": "Charge",
+        "value": "HK$380 per month",
+        "reviewed": false
+      },
+      {
+        "row": "HSBC One",
+        "column": "Charge",
+        "value": "Nil",
+        "reviewed": false
+      },
+      {
+        "row": "Personal Integrated Account",
+        "column": "Charge",
+        "value": "Nil",
+        "reviewed": false
+      },
+      {
+        "row": "Super Ease",
+        "column": "Charge",
+        "value": "Nil",
+        "reviewed": false
+      }
+    ]
+  },
+  "T15": {
+    "page": 15,
+    "name": "Overdraft",
+    "kind": "parent/child header",
+    "columns": [
+      "Personal Overdraft",
+      "HSBC One and Personal Integrated Account / Clean Credit",
+      "HSBC One and Personal Integrated Account / Secured Credit",
+      "HSBC Premier and HSBC Jade / Clean Credit",
+      "HSBC Premier and HSBC Jade / Secured Credit"
+    ],
+    "rows": [
+      "Service Fee",
+      "Late Payment Charge (Minimum Payment)",
+      "Unauthorised Overdraft Interest Rate",
+      "Unauthorised Overdraft Handling Charge",
+      "Overdraft Protection Interest Rate"
+    ],
+    "cells": [
+      {
+        "row": "Service Fee",
+        "column": "Personal Overdraft",
+        "value": "Annual Fee : 1 % of the overdraft limit (Minimum: HK$200, Maximum: HK$700)",
+        "reviewed": false
+      },
+      {
+        "row": "Service Fee",
+        "column": "HSBC One and Personal Integrated Account / Clean Credit",
+        "value": "Monthly Fee: pro-rated on HK$50 based on utilisation % of the credit limit in the previous month, maximum HK$50",
+        "reviewed": false
+      },
+      {
+        "row": "Service Fee",
+        "column": "HSBC One and Personal Integrated Account / Secured Credit",
+        "value": "Not applicable",
+        "reviewed": false
+      },
+      {
+        "row": "Service Fee",
+        "column": "HSBC Premier and HSBC Jade / Clean Credit",
+        "value": "Monthly Fee: pro-rated on HK$50 based on utilisation % of the credit limit in the previous month, maximum HK$50",
+        "reviewed": false
+      },
+      {
+        "row": "Service Fee",
+        "column": "HSBC Premier and HSBC Jade / Secured Credit",
+        "value": "Not applicable",
+        "reviewed": false
+      },
+      {
+        "row": "Late Payment Charge (Minimum Payment)",
+        "column": "Personal Overdraft",
+        "value": "Not applicable",
+        "reviewed": false
+      },
+      {
+        "row": "Late Payment Charge (Minimum Payment)",
+        "column": "HSBC One and Personal Integrated Account / Clean Credit",
+        "value": "HK$80",
+        "reviewed": false
+      },
+      {
+        "row": "Late Payment Charge (Minimum Payment)",
+        "column": "HSBC One and Personal Integrated Account / Secured Credit",
+        "value": "Not applicable",
+        "reviewed": false
+      },
+      {
+        "row": "Late Payment Charge (Minimum Payment)",
+        "column": "HSBC Premier and HSBC Jade / Clean Credit",
+        "value": "Not applicable",
+        "reviewed": false
+      },
+      {
+        "row": "Late Payment Charge (Minimum Payment)",
+        "column": "HSBC Premier and HSBC Jade / Secured Credit",
+        "value": "Not applicable",
+        "reviewed": false
+      },
+      {
+        "row": "Unauthorised Overdraft Interest Rate",
+        "column": "Personal Overdraft",
+        "value": "HSBC Best Lending Rate +8%",
+        "reviewed": false
+      },
+      {
+        "row": "Unauthorised Overdraft Interest Rate",
+        "column": "HSBC One and Personal Integrated Account / Clean Credit",
+        "value": "HSBC Best Lending Rate +8%",
+        "reviewed": false
+      },
+      {
+        "row": "Unauthorised Overdraft Interest Rate",
+        "column": "HSBC One and Personal Integrated Account / Secured Credit",
+        "value": "HSBC Best Lending Rate +8%",
+        "reviewed": false
+      },
+      {
+        "row": "Unauthorised Overdraft Interest Rate",
+        "column": "HSBC Premier and HSBC Jade / Clean Credit",
+        "value": "HSBC Best Lending Rate +8%",
+        "reviewed": false
+      },
+      {
+        "row": "Unauthorised Overdraft Interest Rate",
+        "column": "HSBC Premier and HSBC Jade / Secured Credit",
+        "value": "HSBC Best Lending Rate +8%",
+        "reviewed": false
+      },
+      {
+        "row": "Unauthorised Overdraft Handling Charge",
+        "column": "Personal Overdraft",
+        "value": "HK$120",
+        "reviewed": false
+      },
+      {
+        "row": "Unauthorised Overdraft Handling Charge",
+        "column": "HSBC One and Personal Integrated Account / Clean Credit",
+        "value": "HK$120",
+        "reviewed": false
+      },
+      {
+        "row": "Unauthorised Overdraft Handling Charge",
+        "column": "HSBC One and Personal Integrated Account / Secured Credit",
+        "value": "HK$120",
+        "reviewed": false
+      },
+      {
+        "row": "Unauthorised Overdraft Handling Charge",
+        "column": "HSBC Premier and HSBC Jade / Clean Credit",
+        "value": "HK$100",
+        "reviewed": false
+      },
+      {
+        "row": "Unauthorised Overdraft Handling Charge",
+        "column": "HSBC Premier and HSBC Jade / Secured Credit",
+        "value": "HK$100",
+        "reviewed": false
+      },
+      {
+        "row": "Overdraft Protection Interest Rate",
+        "column": "Personal Overdraft",
+        "value": "Not applicable",
+        "reviewed": false
+      },
+      {
+        "row": "Overdraft Protection Interest Rate",
+        "column": "HSBC One and Personal Integrated Account / Clean Credit",
+        "value": "HSBC Best Lending Rate +5%",
+        "reviewed": false
+      },
+      {
+        "row": "Overdraft Protection Interest Rate",
+        "column": "HSBC One and Personal Integrated Account / Secured Credit",
+        "value": "HSBC Best Lending Rate +5%",
+        "reviewed": false
+      },
+      {
+        "row": "Overdraft Protection Interest Rate",
+        "column": "HSBC Premier and HSBC Jade / Clean Credit",
+        "value": "HSBC Best Lending Rate +4%",
+        "reviewed": false
+      },
+      {
+        "row": "Overdraft Protection Interest Rate",
+        "column": "HSBC Premier and HSBC Jade / Secured Credit",
+        "value": "HSBC Best Lending Rate +4%",
+        "reviewed": false
+      }
+    ]
+  },
+  "T16": {
+    "page": 16,
+    "name": "Credit cards",
+    "kind": "rotated/garbled header text",
+    "columns": [
+      "Charge / HSBC Premier Mastercard Credit Card",
+      "Charge / HSBC Advance Visa Platinum Card",
+      "Charge / HSBC Red Credit Card",
+      "Charge / HSBC Visa Signature Card",
+      "Charge / HSBC EveryMile Credit Card",
+      "Charge / Platinum Card (incl. green credit card)",
+      "Charge / Visa Gold, Gold Mastercard",
+      "Charge / Visa, Mastercard",
+      "Charge / iCAN Card",
+      "Charge / US dollar Visa Gold",
+      "Charge / HSBC Pulse UnionPay Dual Currency Diamond Card",
+      "Charge / UnionPay Dual Currency Card"
+    ],
+    "rows": [
+      "Annual fee > Primary card",
+      "Annual fee > Additional card (separate billing)",
+      "Annual fee > Additional card (combined billing)",
+      "Card replacement fee > Card replacement before renewal",
+      "Card replacement fee > Virtual card account",
+      "Cash advance fee > From ATM (per transaction)",
+      "Cash advance fee > Over-the-counter advances (per transaction)",
+      "Minimum payment due",
+      "Duplicate statement > Each statement",
+      "Finance charge",
+      "Annualised Percentage Rate (APR) > On purchase",
+      "Annualised Percentage Rate (APR) > On cash advance (inclusive of the handling and cash advance fees)",
+      "Annualised Percentage Rate (APR) > On Cash Credit Plan",
+      "Late charge",
+      "Early Repayment Fee of Cash Instalment Plan",
+      "Early Repayment Fee of Spending Instalment Plan",
+      "Overlimit handling fee (applicable if the current balance excluding all the fees and charges currently billed to the card statement exceeds the credit limit for the time being assigned to the card account)",
+      "Over-the-counter payment handling fee > Per transaction",
+      "Foreign cheque clearing fee",
+      "Returned cheque/Rejected autoPay (if drawn on banks other than HSBC)",
+      "Sales slip retrieval > Each photocopy",
+      "Card reference letter",
+      "Paper statement > To receive paper statements",
+      "Fees Relating to Foreign Currency Transaction"
+    ],
+    "cells": [
+      {
+        "row": "Annual fee > Primary card",
+        "column": "Charge / HSBC Premier Mastercard Credit Card",
+        "value": "waived permanently",
+        "reviewed": false
+      },
+      {
+        "row": "Annual fee > Primary card",
+        "column": "Charge / HSBC Advance Visa Platinum Card",
+        "value": "waived permanently",
+        "reviewed": false
+      },
+      {
+        "row": "Annual fee > Primary card",
+        "column": "Charge / HSBC Red Credit Card",
+        "value": "waived permanently",
+        "reviewed": false
+      },
+      {
+        "row": "Annual fee > Primary card",
+        "column": "Charge / HSBC Visa Signature Card",
+        "value": "HK$2,000",
+        "reviewed": false
+      },
+      {
+        "row": "Annual fee > Primary card",
+        "column": "Charge / HSBC EveryMile Credit Card",
+        "value": "HK$2,000",
+        "reviewed": false
+      },
+      {
+        "row": "Annual fee > Primary card",
+        "column": "Charge / Platinum Card (incl. green credit card)",
+        "value": "HK$1,800",
+        "reviewed": false
+      },
+      {
+        "row": "Annual fee > Primary card",
+        "column": "Charge / Visa Gold, Gold Mastercard",
+        "value": "HK$600",
+        "reviewed": false
+      },
+      {
+        "row": "Annual fee > Primary card",
+        "column": "Charge / Visa, Mastercard",
+        "value": "HK$300",
+        "reviewed": false
+      },
+      {
+        "row": "Annual fee > Primary card",
+        "column": "Charge / iCAN Card",
+        "value": "HK$300",
+        "reviewed": false
+      },
+      {
+        "row": "Annual fee > Primary card",
+        "column": "Charge / US dollar Visa Gold",
+        "value": "US$80",
+        "reviewed": false
+      },
+      {
+        "row": "Annual fee > Primary card",
+        "column": "Charge / HSBC Pulse UnionPay Dual Currency Diamond Card",
+        "value": "HK$1,800",
+        "reviewed": false
+      },
+      {
+        "row": "Annual fee > Primary card",
+        "column": "Charge / UnionPay Dual Currency Card",
+        "value": "HK$300",
+        "reviewed": false
+      },
+      {
+        "row": "Annual fee > Additional card (separate billing)",
+        "column": "Charge / HSBC Premier Mastercard Credit Card",
+        "value": "N/A",
+        "reviewed": false
+      },
+      {
+        "row": "Annual fee > Additional card (separate billing)",
+        "column": "Charge / HSBC Advance Visa Platinum Card",
+        "value": "N/A",
+        "reviewed": false
+      },
+      {
+        "row": "Annual fee > Additional card (separate billing)",
+        "column": "Charge / HSBC Red Credit Card",
+        "value": "N/A",
+        "reviewed": false
+      },
+      {
+        "row": "Annual fee > Additional card (separate billing)",
+        "column": "Charge / HSBC Visa Signature Card",
+        "value": "N/A",
+        "reviewed": false
+      },
+      {
+        "row": "Annual fee > Additional card (separate billing)",
+        "column": "Charge / HSBC EveryMile Credit Card",
+        "value": "N/A",
+        "reviewed": false
+      },
+      {
+        "row": "Annual fee > Additional card (separate billing)",
+        "column": "Charge / Platinum Card (incl. green credit card)",
+        "value": "N/A",
+        "reviewed": false
+      },
+      {
+        "row": "Annual fee > Additional card (separate billing)",
+        "column": "Charge / Visa Gold, Gold Mastercard",
+        "value": "HK$600",
+        "reviewed": false
+      },
+      {
+        "row": "Annual fee > Additional card (separate billing)",
+        "column": "Charge / Visa, Mastercard",
+        "value": "HK$300",
+        "reviewed": false
+      },
+      {
+        "row": "Annual fee > Additional card (separate billing)",
+        "column": "Charge / iCAN Card",
+        "value": "N/A",
+        "reviewed": false
+      },
+      {
+        "row": "Annual fee > Additional card (separate billing)",
+        "column": "Charge / US dollar Visa Gold",
+        "value": "US$80",
+        "reviewed": false
+      },
+      {
+        "row": "Annual fee > Additional card (separate billing)",
+        "column": "Charge / HSBC Pulse UnionPay Dual Currency Diamond Card",
+        "value": "N/A",
+        "reviewed": false
+      },
+      {
+        "row": "Annual fee > Additional card (separate billing)",
+        "column": "Charge / UnionPay Dual Currency Card",
+        "value": "N/A",
+        "reviewed": false
+      },
+      {
+        "row": "Annual fee > Additional card (combined billing)",
+        "column": "Charge / HSBC Premier Mastercard Credit Card",
+        "value": "waived permanently",
+        "reviewed": false
+      },
+      {
+        "row": "Annual fee > Additional card (combined billing)",
+        "column": "Charge / HSBC Advance Visa Platinum Card",
+        "value": "waived permanently",
+        "reviewed": false
+      },
+      {
+        "row": "Annual fee > Additional card (combined billing)",
+        "column": "Charge / HSBC Red Credit Card",
+        "value": "waived permanently",
+        "reviewed": false
+      },
+      {
+        "row": "Annual fee > Additional card (combined billing)",
+        "column": "Charge / HSBC Visa Signature Card",
+        "value": "HK$1,000",
+        "reviewed": false
+      },
+      {
+        "row": "Annual fee > Additional card (combined billing)",
+        "column": "Charge / HSBC EveryMile Credit Card",
+        "value": "N/A",
+        "reviewed": false
+      },
+      {
+        "row": "Annual fee > Additional card (combined billing)",
+        "column": "Charge / Platinum Card (incl. green credit card)",
+        "value": "HK$900",
+        "reviewed": false
+      },
+      {
+        "row": "Annual fee > Additional card (combined billing)",
+        "column": "Charge / Visa Gold, Gold Mastercard",
+        "value": "HK$300",
+        "reviewed": false
+      },
+      {
+        "row": "Annual fee > Additional card (combined billing)",
+        "column": "Charge / Visa, Mastercard",
+        "value": "HK$150",
+        "reviewed": false
+      },
+      {
+        "row": "Annual fee > Additional card (combined billing)",
+        "column": "Charge / iCAN Card",
+        "value": "N/A",
+        "reviewed": false
+      },
+      {
+        "row": "Annual fee > Additional card (combined billing)",
+        "column": "Charge / US dollar Visa Gold",
+        "value": "US$40",
+        "reviewed": false
+      },
+      {
+        "row": "Annual fee > Additional card (combined billing)",
+        "column": "Charge / HSBC Pulse UnionPay Dual Currency Diamond Card",
+        "value": "HK$900",
+        "reviewed": false
+      },
+      {
+        "row": "Annual fee > Additional card (combined billing)",
+        "column": "Charge / UnionPay Dual Currency Card",
+        "value": "HK$150",
+        "reviewed": false
+      },
+      {
+        "row": "Card replacement fee > Card replacement before renewal",
+        "column": "Charge / HSBC Premier Mastercard Credit Card",
+        "value": "waived",
+        "reviewed": false
+      },
+      {
+        "row": "Card replacement fee > Card replacement before renewal",
+        "column": "Charge / HSBC Advance Visa Platinum Card",
+        "value": "HK$100",
+        "reviewed": false
+      },
+      {
+        "row": "Card replacement fee > Card replacement before renewal",
+        "column": "Charge / HSBC Red Credit Card",
+        "value": "HK$100",
+        "reviewed": false
+      },
+      {
+        "row": "Card replacement fee > Card replacement before renewal",
+        "column": "Charge / HSBC Visa Signature Card",
+        "value": "HK$100",
+        "reviewed": false
+      },
+      {
+        "row": "Card replacement fee > Card replacement before renewal",
+        "column": "Charge / HSBC EveryMile Credit Card",
+        "value": "HK$100",
+        "reviewed": false
+      },
+      {
+        "row": "Card replacement fee > Card replacement before renewal",
+        "column": "Charge / Platinum Card (incl. green credit card)",
+        "value": "HK$100",
+        "reviewed": false
+      },
+      {
+        "row": "Card replacement fee > Card replacement before renewal",
+        "column": "Charge / Visa Gold, Gold Mastercard",
+        "value": "HK$100",
+        "reviewed": false
+      },
+      {
+        "row": "Card replacement fee > Card replacement before renewal",
+        "column": "Charge / Visa, Mastercard",
+        "value": "HK$100",
+        "reviewed": false
+      },
+      {
+        "row": "Card replacement fee > Card replacement before renewal",
+        "column": "Charge / iCAN Card",
+        "value": "HK$100",
+        "reviewed": false
+      },
+      {
+        "row": "Card replacement fee > Card replacement before renewal",
+        "column": "Charge / US dollar Visa Gold",
+        "value": "US$13",
+        "reviewed": false
+      },
+      {
+        "row": "Card replacement fee > Card replacement before renewal",
+        "column": "Charge / HSBC Pulse UnionPay Dual Currency Diamond Card",
+        "value": "HK$100",
+        "reviewed": false
+      },
+      {
+        "row": "Card replacement fee > Card replacement before renewal",
+        "column": "Charge / UnionPay Dual Currency Card",
+        "value": "HK$100",
+        "reviewed": false
+      },
+      {
+        "row": "Card replacement fee > Virtual card account",
+        "column": "Charge / HSBC Premier Mastercard Credit Card",
+        "value": "N/A",
+        "reviewed": false
+      },
+      {
+        "row": "Card replacement fee > Virtual card account",
+        "column": "Charge / HSBC Advance Visa Platinum Card",
+        "value": "N/A",
+        "reviewed": false
+      },
+      {
+        "row": "Card replacement fee > Virtual card account",
+        "column": "Charge / HSBC Red Credit Card",
+        "value": "N/A",
+        "reviewed": false
+      },
+      {
+        "row": "Card replacement fee > Virtual card account",
+        "column": "Charge / HSBC Visa Signature Card",
+        "value": "N/A",
+        "reviewed": false
+      },
+      {
+        "row": "Card replacement fee > Virtual card account",
+        "column": "Charge / HSBC EveryMile Credit Card",
+        "value": "N/A",
+        "reviewed": false
+      },
+      {
+        "row": "Card replacement fee > Virtual card account",
+        "column": "Charge / Platinum Card (incl. green credit card)",
+        "value": "N/A",
+        "reviewed": false
+      },
+      {
+        "row": "Card replacement fee > Virtual card account",
+        "column": "Charge / Visa Gold, Gold Mastercard",
+        "value": "N/A",
+        "reviewed": false
+      },
+      {
+        "row": "Card replacement fee > Virtual card account",
+        "column": "Charge / Visa, Mastercard",
+        "value": "N/A",
+        "reviewed": false
+      },
+      {
+        "row": "Card replacement fee > Virtual card account",
+        "column": "Charge / iCAN Card",
+        "value": "HK$100",
+        "reviewed": false
+      },
+      {
+        "row": "Card replacement fee > Virtual card account",
+        "column": "Charge / US dollar Visa Gold",
+        "value": "N/A",
+        "reviewed": false
+      },
+      {
+        "row": "Card replacement fee > Virtual card account",
+        "column": "Charge / HSBC Pulse UnionPay Dual Currency Diamond Card",
+        "value": "N/A",
+        "reviewed": false
+      },
+      {
+        "row": "Card replacement fee > Virtual card account",
+        "column": "Charge / UnionPay Dual Currency Card",
+        "value": "N/A",
+        "reviewed": false
+      },
+      {
+        "row": "Cash advance fee > From ATM (per transaction)",
+        "column": "Charge / HSBC Premier Mastercard Credit Card",
+        "value": "Handling fee of 1% on the cash advance amount (minimum HK$100)",
+        "reviewed": false
+      },
+      {
+        "row": "Cash advance fee > From ATM (per transaction)",
+        "column": "Charge / HSBC Advance Visa Platinum Card",
+        "value": "Handling fee of 1% on the cash advance amount (minimum HK$100)",
+        "reviewed": false
+      },
+      {
+        "row": "Cash advance fee > From ATM (per transaction)",
+        "column": "Charge / HSBC Red Credit Card",
+        "value": "Handling fee of 1% on the cash advance amount (minimum HK$100)",
+        "reviewed": false
+      },
+      {
+        "row": "Cash advance fee > From ATM (per transaction)",
+        "column": "Charge / HSBC Visa Signature Card",
+        "value": "Handling fee of 1% on the cash advance amount (minimum HK$100)",
+        "reviewed": false
+      },
+      {
+        "row": "Cash advance fee > From ATM (per transaction)",
+        "column": "Charge / HSBC EveryMile Credit Card",
+        "value": "Handling fee of 1% on the cash advance amount (minimum HK$100)",
+        "reviewed": false
+      },
+      {
+        "row": "Cash advance fee > From ATM (per transaction)",
+        "column": "Charge / Platinum Card (incl. green credit card)",
+        "value": "Handling fee of 1% on the cash advance amount (minimum HK$100)",
+        "reviewed": false
+      },
+      {
+        "row": "Cash advance fee > From ATM (per transaction)",
+        "column": "Charge / Visa Gold, Gold Mastercard",
+        "value": "Handling fee of 1% on the cash advance amount (minimum HK$100)",
+        "reviewed": false
+      },
+      {
+        "row": "Cash advance fee > From ATM (per transaction)",
+        "column": "Charge / Visa, Mastercard",
+        "value": "Handling fee of 1% on the cash advance amount (minimum HK$100)",
+        "reviewed": false
+      },
+      {
+        "row": "Cash advance fee > From ATM (per transaction)",
+        "column": "Charge / iCAN Card",
+        "value": "Handling fee of 1% on the cash advance amount (minimum HK$100)",
+        "reviewed": false
+      },
+      {
+        "row": "Cash advance fee > From ATM (per transaction)",
+        "column": "Charge / US dollar Visa Gold",
+        "value": "Handling fee of 1% on the cash advance amount (minimum US$7)",
+        "reviewed": false
+      },
+      {
+        "row": "Cash advance fee > From ATM (per transaction)",
+        "column": "Charge / HSBC Pulse UnionPay Dual Currency Diamond Card",
+        "value": "Handling fee of 1% on the cash advance amount (minimum HK$100 for HKD sub-account/ minimum RMB100 for RMB sub-account)",
+        "reviewed": false
+      },
+      {
+        "row": "Cash advance fee > From ATM (per transaction)",
+        "column": "Charge / UnionPay Dual Currency Card",
+        "value": "Handling fee of 1% on the cash advance amount (minimum HK$100 for HKD sub-account/ minimum RMB100 for RMB sub-account)",
+        "reviewed": false
+      },
+      {
+        "row": "Cash advance fee > Over-the-counter advances (per transaction)",
+        "column": "Charge / HSBC Premier Mastercard Credit Card",
+        "value": "Handling fee of 1% on the cash advance amount (minimum HK$120)",
+        "reviewed": false
+      },
+      {
+        "row": "Cash advance fee > Over-the-counter advances (per transaction)",
+        "column": "Charge / HSBC Advance Visa Platinum Card",
+        "value": "Handling fee of 1% on the cash advance amount (minimum HK$120)",
+        "reviewed": false
+      },
+      {
+        "row": "Cash advance fee > Over-the-counter advances (per transaction)",
+        "column": "Charge / HSBC Red Credit Card",
+        "value": "Handling fee of 1% on the cash advance amount (minimum HK$120)",
+        "reviewed": false
+      },
+      {
+        "row": "Cash advance fee > Over-the-counter advances (per transaction)",
+        "column": "Charge / HSBC Visa Signature Card",
+        "value": "Handling fee of 1% on the cash advance amount (minimum HK$120)",
+        "reviewed": false
+      },
+      {
+        "row": "Cash advance fee > Over-the-counter advances (per transaction)",
+        "column": "Charge / HSBC EveryMile Credit Card",
+        "value": "Handling fee of 1% on the cash advance amount (minimum HK$120)",
+        "reviewed": false
+      },
+      {
+        "row": "Cash advance fee > Over-the-counter advances (per transaction)",
+        "column": "Charge / Platinum Card (incl. green credit card)",
+        "value": "Handling fee of 1% on the cash advance amount (minimum HK$120)",
+        "reviewed": false
+      },
+      {
+        "row": "Cash advance fee > Over-the-counter advances (per transaction)",
+        "column": "Charge / Visa Gold, Gold Mastercard",
+        "value": "Handling fee of 1% on the cash advance amount (minimum HK$120)",
+        "reviewed": false
+      },
+      {
+        "row": "Cash advance fee > Over-the-counter advances (per transaction)",
+        "column": "Charge / Visa, Mastercard",
+        "value": "Handling fee of 1% on the cash advance amount (minimum HK$120)",
+        "reviewed": false
+      },
+      {
+        "row": "Cash advance fee > Over-the-counter advances (per transaction)",
+        "column": "Charge / iCAN Card",
+        "value": "Handling fee of 1% on the cash advance amount (minimum HK$120)",
+        "reviewed": false
+      },
+      {
+        "row": "Cash advance fee > Over-the-counter advances (per transaction)",
+        "column": "Charge / US dollar Visa Gold",
+        "value": "Handling fee of 1% on the cash advance amount (minimum US$10)",
+        "reviewed": false
+      },
+      {
+        "row": "Cash advance fee > Over-the-counter advances (per transaction)",
+        "column": "Charge / HSBC Pulse UnionPay Dual Currency Diamond Card",
+        "value": "N/A",
+        "reviewed": false
+      },
+      {
+        "row": "Cash advance fee > Over-the-counter advances (per transaction)",
+        "column": "Charge / UnionPay Dual Currency Card",
+        "value": "N/A",
+        "reviewed": false
+      },
+      {
+        "row": "Minimum payment due",
+        "column": "Charge / HSBC Premier Mastercard Credit Card",
+        "value": "Total fees and charges currently billed to the card statement plus 1% of the statement balance (excluding any fees and charges currently billed) as at the statement date (minimum HK$300), plus overdue or overlimit due whichever is higher",
+        "reviewed": false
+      },
+      {
+        "row": "Minimum payment due",
+        "column": "Charge / HSBC Advance Visa Platinum Card",
+        "value": "Total fees and charges currently billed to the card statement plus 1% of the statement balance (excluding any fees and charges currently billed) as at the statement date (minimum HK$300), plus overdue or overlimit due whichever is higher",
+        "reviewed": false
+      },
+      {
+        "row": "Minimum payment due",
+        "column": "Charge / HSBC Red Credit Card",
+        "value": "Total fees and charges currently billed to the card statement plus 1% of the statement balance (excluding any fees and charges currently billed) as at the statement date (minimum HK$300), plus overdue or overlimit due whichever is higher",
+        "reviewed": false
+      },
+      {
+        "row": "Minimum payment due",
+        "column": "Charge / HSBC Visa Signature Card",
+        "value": "Total fees and charges currently billed to the card statement plus 1% of the statement balance (excluding any fees and charges currently billed) as at the statement date (minimum HK$300), plus overdue or overlimit due whichever is higher",
+        "reviewed": false
+      },
+      {
+        "row": "Minimum payment due",
+        "column": "Charge / HSBC EveryMile Credit Card",
+        "value": "Total fees and charges currently billed to the card statement plus 1% of the statement balance (excluding any fees and charges currently billed) as at the statement date (minimum HK$300), plus overdue or overlimit due whichever is higher",
+        "reviewed": false
+      },
+      {
+        "row": "Minimum payment due",
+        "column": "Charge / Platinum Card (incl. green credit card)",
+        "value": "Total fees and charges currently billed to the card statement plus 1% of the statement balance (excluding any fees and charges currently billed) as at the statement date (minimum HK$300), plus overdue or overlimit due whichever is higher",
+        "reviewed": false
+      },
+      {
+        "row": "Minimum payment due",
+        "column": "Charge / Visa Gold, Gold Mastercard",
+        "value": "Total fees and charges currently billed to the card statement plus 1% of the statement balance (excluding any fees and charges currently billed) as at the statement date (minimum HK$300), plus overdue or overlimit due whichever is higher",
+        "reviewed": false
+      },
+      {
+        "row": "Minimum payment due",
+        "column": "Charge / Visa, Mastercard",
+        "value": "Total fees and charges currently billed to the card statement plus 1% of the statement balance (excluding any fees and charges currently billed) as at the statement date (minimum HK$300), plus overdue or overlimit due whichever is higher",
+        "reviewed": false
+      },
+      {
+        "row": "Minimum payment due",
+        "column": "Charge / iCAN Card",
+        "value": "Total fees and charges currently billed to the card statement plus 1% of the statement balance (excluding any fees and charges currently billed) as at the statement date (minimum HK$300), plus overdue or overlimit due whichever is higher",
+        "reviewed": false
+      },
+      {
+        "row": "Minimum payment due",
+        "column": "Charge / US dollar Visa Gold",
+        "value": "Equivalent to the full amount of the statement balance",
+        "reviewed": false
+      },
+      {
+        "row": "Minimum payment due",
+        "column": "Charge / HSBC Pulse UnionPay Dual Currency Diamond Card",
+        "value": "Total fees and charges currently billed to each sub-account statement plus 1% of the statement balance (excluding any fees and charges currently billed) of each sub-account as at the statement date (minimum HK$300 for HKD sub-account/ RMB300 for RMB sub-account), plus the overdue or overlimit due of each sub-account whichever is higher",
+        "reviewed": false
+      },
+      {
+        "row": "Minimum payment due",
+        "column": "Charge / UnionPay Dual Currency Card",
+        "value": "Total fees and charges currently billed to each sub-account statement plus 1% of the statement balance (excluding any fees and charges currently billed) of each sub-account as at the statement date (minimum HK$300 for HKD sub-account/ RMB300 for RMB sub-account), plus the overdue or overlimit due of each sub-account whichever is higher",
+        "reviewed": false
+      },
+      {
+        "row": "Duplicate statement > Each statement",
+        "column": "Charge / HSBC Premier Mastercard Credit Card",
+        "value": "HK$30",
+        "reviewed": false
+      },
+      {
+        "row": "Duplicate statement > Each statement",
+        "column": "Charge / HSBC Advance Visa Platinum Card",
+        "value": "HK$30",
+        "reviewed": false
+      },
+      {
+        "row": "Duplicate statement > Each statement",
+        "column": "Charge / HSBC Red Credit Card",
+        "value": "HK$30",
+        "reviewed": false
+      },
+      {
+        "row": "Duplicate statement > Each statement",
+        "column": "Charge / HSBC Visa Signature Card",
+        "value": "HK$30",
+        "reviewed": false
+      },
+      {
+        "row": "Duplicate statement > Each statement",
+        "column": "Charge / HSBC EveryMile Credit Card",
+        "value": "HK$30",
+        "reviewed": false
+      },
+      {
+        "row": "Duplicate statement > Each statement",
+        "column": "Charge / Platinum Card (incl. green credit card)",
+        "value": "HK$30",
+        "reviewed": false
+      },
+      {
+        "row": "Duplicate statement > Each statement",
+        "column": "Charge / Visa Gold, Gold Mastercard",
+        "value": "HK$30",
+        "reviewed": false
+      },
+      {
+        "row": "Duplicate statement > Each statement",
+        "column": "Charge / Visa, Mastercard",
+        "value": "HK$30",
+        "reviewed": false
+      },
+      {
+        "row": "Duplicate statement > Each statement",
+        "column": "Charge / iCAN Card",
+        "value": "HK$30",
+        "reviewed": false
+      },
+      {
+        "row": "Duplicate statement > Each statement",
+        "column": "Charge / US dollar Visa Gold",
+        "value": "US$4",
+        "reviewed": false
+      },
+      {
+        "row": "Duplicate statement > Each statement",
+        "column": "Charge / HSBC Pulse UnionPay Dual Currency Diamond Card",
+        "value": "HK$30",
+        "reviewed": false
+      },
+      {
+        "row": "Duplicate statement > Each statement",
+        "column": "Charge / UnionPay Dual Currency Card",
+        "value": "HK$30",
+        "reviewed": false
+      },
+      {
+        "row": "Finance charge",
+        "column": "Charge / HSBC Premier Mastercard Credit Card",
+        "value": "If you pay the statement balance in full on or before the payment due date, you will enjoy free interest on the statement balance. If you fail to do so, we may charge, without prior notice, a finance charge which is the interest on (a) the unpaid statement balance from the statement date immediately preceding the said statement due date until payment in full and (b) the amount of each new transaction posted since such statement date until payment in full. The finance charge will accrue daily and be calculated at the interest rate of 2.65% per month (equivalent to the APRs listed below)",
+        "reviewed": false
+      },
+      {
+        "row": "Finance charge",
+        "column": "Charge / HSBC Advance Visa Platinum Card",
+        "value": "If you pay the statement balance in full on or before the payment due date, you will enjoy free interest on the statement balance. If you fail to do so, we may charge, without prior notice, a finance charge which is the interest on (a) the unpaid statement balance from the statement date immediately preceding the said statement due date until payment in full and (b) the amount of each new transaction posted since such statement date until payment in full. The finance charge will accrue daily and be calculated at the interest rate of 2.65% per month (equivalent to the APRs listed below)",
+        "reviewed": false
+      },
+      {
+        "row": "Finance charge",
+        "column": "Charge / HSBC Red Credit Card",
+        "value": "If you pay the statement balance in full on or before the payment due date, you will enjoy free interest on the statement balance. If you fail to do so, we may charge, without prior notice, a finance charge which is the interest on (a) the unpaid statement balance from the statement date immediately preceding the said statement due date until payment in full and (b) the amount of each new transaction posted since such statement date until payment in full. The finance charge will accrue daily and be calculated at the interest rate of 2.65% per month (equivalent to the APRs listed below)",
+        "reviewed": false
+      },
+      {
+        "row": "Finance charge",
+        "column": "Charge / HSBC Visa Signature Card",
+        "value": "If you pay the statement balance in full on or before the payment due date, you will enjoy free interest on the statement balance. If you fail to do so, we may charge, without prior notice, a finance charge which is the interest on (a) the unpaid statement balance from the statement date immediately preceding the said statement due date until payment in full and (b) the amount of each new transaction posted since such statement date until payment in full. The finance charge will accrue daily and be calculated at the interest rate of 2.65% per month (equivalent to the APRs listed below)",
+        "reviewed": false
+      },
+      {
+        "row": "Finance charge",
+        "column": "Charge / HSBC EveryMile Credit Card",
+        "value": "If you pay the statement balance in full on or before the payment due date, you will enjoy free interest on the statement balance. If you fail to do so, we may charge, without prior notice, a finance charge which is the interest on (a) the unpaid statement balance from the statement date immediately preceding the said statement due date until payment in full and (b) the amount of each new transaction posted since such statement date until payment in full. The finance charge will accrue daily and be calculated at the interest rate of 2.65% per month (equivalent to the APRs listed below)",
+        "reviewed": false
+      },
+      {
+        "row": "Finance charge",
+        "column": "Charge / Platinum Card (incl. green credit card)",
+        "value": "If you pay the statement balance in full on or before the payment due date, you will enjoy free interest on the statement balance. If you fail to do so, we may charge, without prior notice, a finance charge which is the interest on (a) the unpaid statement balance from the statement date immediately preceding the said statement due date until payment in full and (b) the amount of each new transaction posted since such statement date until payment in full. The finance charge will accrue daily and be calculated at the interest rate of 2.65% per month (equivalent to the APRs listed below)",
+        "reviewed": false
+      },
+      {
+        "row": "Finance charge",
+        "column": "Charge / Visa Gold, Gold Mastercard",
+        "value": "If you pay the statement balance in full on or before the payment due date, you will enjoy free interest on the statement balance. If you fail to do so, we may charge, without prior notice, a finance charge which is the interest on (a) the unpaid statement balance from the statement date immediately preceding the said statement due date until payment in full and (b) the amount of each new transaction posted since such statement date until payment in full. The finance charge will accrue daily and be calculated at the interest rate of 2.65% per month (equivalent to the APRs listed below)",
+        "reviewed": false
+      },
+      {
+        "row": "Finance charge",
+        "column": "Charge / Visa, Mastercard",
+        "value": "If you pay the statement balance in full on or before the payment due date, you will enjoy free interest on the statement balance. If you fail to do so, we may charge, without prior notice, a finance charge which is the interest on (a) the unpaid statement balance from the statement date immediately preceding the said statement due date until payment in full and (b) the amount of each new transaction posted since such statement date until payment in full. The finance charge will accrue daily and be calculated at the interest rate of 2.65% per month (equivalent to the APRs listed below)",
+        "reviewed": false
+      },
+      {
+        "row": "Finance charge",
+        "column": "Charge / iCAN Card",
+        "value": "If you pay the statement balance in full on or before the payment due date, you will enjoy free interest on the statement balance. If you fail to do so, we may charge, without prior notice, a finance charge which is the interest on (a) the unpaid statement balance from the statement date immediately preceding the said statement due date until payment in full and (b) the amount of each new transaction posted since such statement date until payment in full. The finance charge will accrue daily and be calculated at the interest rate of 2.65% per month (equivalent to the APRs listed below)",
+        "reviewed": false
+      },
+      {
+        "row": "Finance charge",
+        "column": "Charge / US dollar Visa Gold",
+        "value": "If you pay the statement balance in full on or before the payment due date, you will enjoy free interest on the statement balance. If you fail to do so, we may charge, without prior notice, a finance charge which is the interest on (a) the unpaid statement balance from the statement date immediately preceding the said statement due date until payment in full and (b) the amount of each new transaction posted since such statement date until payment in full. The finance charge will accrue daily and be calculated at the interest rate of 2.65% per month (equivalent to the APRs listed below)",
+        "reviewed": false
+      },
+      {
+        "row": "Finance charge",
+        "column": "Charge / HSBC Pulse UnionPay Dual Currency Diamond Card",
+        "value": "If you pay the statement balance in full on or before the payment due date, you will enjoy free interest on the statement balance. If you fail to do so, we may charge, without prior notice, a finance charge which is the interest on (a) the unpaid statement balance from the statement date immediately preceding the said statement due date until payment in full and (b) the amount of each new transaction posted since such statement date until payment in full. The finance charge will accrue daily and be calculated at the interest rate of 2.65% per month (equivalent to the APRs listed below)",
+        "reviewed": false
+      },
+      {
+        "row": "Finance charge",
+        "column": "Charge / UnionPay Dual Currency Card",
+        "value": "If you pay the statement balance in full on or before the payment due date, you will enjoy free interest on the statement balance. If you fail to do so, we may charge, without prior notice, a finance charge which is the interest on (a) the unpaid statement balance from the statement date immediately preceding the said statement due date until payment in full and (b) the amount of each new transaction posted since such statement date until payment in full. The finance charge will accrue daily and be calculated at the interest rate of 2.65% per month (equivalent to the APRs listed below)",
+        "reviewed": false
+      },
+      {
+        "row": "Annualised Percentage Rate (APR) > On purchase",
+        "column": "Charge / HSBC Premier Mastercard Credit Card",
+        "value": "35.42%",
+        "reviewed": false
+      },
+      {
+        "row": "Annualised Percentage Rate (APR) > On purchase",
+        "column": "Charge / HSBC Advance Visa Platinum Card",
+        "value": "35.42%",
+        "reviewed": false
+      },
+      {
+        "row": "Annualised Percentage Rate (APR) > On purchase",
+        "column": "Charge / HSBC Red Credit Card",
+        "value": "35.42%",
+        "reviewed": false
+      },
+      {
+        "row": "Annualised Percentage Rate (APR) > On purchase",
+        "column": "Charge / HSBC Visa Signature Card",
+        "value": "35.42%",
+        "reviewed": false
+      },
+      {
+        "row": "Annualised Percentage Rate (APR) > On purchase",
+        "column": "Charge / HSBC EveryMile Credit Card",
+        "value": "35.42%",
+        "reviewed": false
+      },
+      {
+        "row": "Annualised Percentage Rate (APR) > On purchase",
+        "column": "Charge / Platinum Card (incl. green credit card)",
+        "value": "35.42%",
+        "reviewed": false
+      },
+      {
+        "row": "Annualised Percentage Rate (APR) > On purchase",
+        "column": "Charge / Visa Gold, Gold Mastercard",
+        "value": "35.42%",
+        "reviewed": false
+      },
+      {
+        "row": "Annualised Percentage Rate (APR) > On purchase",
+        "column": "Charge / Visa, Mastercard",
+        "value": "35.42%",
+        "reviewed": false
+      },
+      {
+        "row": "Annualised Percentage Rate (APR) > On purchase",
+        "column": "Charge / iCAN Card",
+        "value": "35.42%",
+        "reviewed": false
+      },
+      {
+        "row": "Annualised Percentage Rate (APR) > On purchase",
+        "column": "Charge / US dollar Visa Gold",
+        "value": "35.42%",
+        "reviewed": false
+      },
+      {
+        "row": "Annualised Percentage Rate (APR) > On purchase",
+        "column": "Charge / HSBC Pulse UnionPay Dual Currency Diamond Card",
+        "value": "35.42%",
+        "reviewed": false
+      },
+      {
+        "row": "Annualised Percentage Rate (APR) > On purchase",
+        "column": "Charge / UnionPay Dual Currency Card",
+        "value": "35.42%",
+        "reviewed": false
+      },
+      {
+        "row": "Annualised Percentage Rate (APR) > On cash advance (inclusive of the handling and cash advance fees)",
+        "column": "Charge / HSBC Premier Mastercard Credit Card",
+        "value": "35.94%",
+        "reviewed": false
+      },
+      {
+        "row": "Annualised Percentage Rate (APR) > On cash advance (inclusive of the handling and cash advance fees)",
+        "column": "Charge / HSBC Advance Visa Platinum Card",
+        "value": "35.94%",
+        "reviewed": false
+      },
+      {
+        "row": "Annualised Percentage Rate (APR) > On cash advance (inclusive of the handling and cash advance fees)",
+        "column": "Charge / HSBC Red Credit Card",
+        "value": "35.94%",
+        "reviewed": false
+      },
+      {
+        "row": "Annualised Percentage Rate (APR) > On cash advance (inclusive of the handling and cash advance fees)",
+        "column": "Charge / HSBC Visa Signature Card",
+        "value": "35.94%",
+        "reviewed": false
+      },
+      {
+        "row": "Annualised Percentage Rate (APR) > On cash advance (inclusive of the handling and cash advance fees)",
+        "column": "Charge / HSBC EveryMile Credit Card",
+        "value": "35.94%",
+        "reviewed": false
+      },
+      {
+        "row": "Annualised Percentage Rate (APR) > On cash advance (inclusive of the handling and cash advance fees)",
+        "column": "Charge / Platinum Card (incl. green credit card)",
+        "value": "35.94%",
+        "reviewed": false
+      },
+      {
+        "row": "Annualised Percentage Rate (APR) > On cash advance (inclusive of the handling and cash advance fees)",
+        "column": "Charge / Visa Gold, Gold Mastercard",
+        "value": "35.94%",
+        "reviewed": false
+      },
+      {
+        "row": "Annualised Percentage Rate (APR) > On cash advance (inclusive of the handling and cash advance fees)",
+        "column": "Charge / Visa, Mastercard",
+        "value": "35.94%",
+        "reviewed": false
+      },
+      {
+        "row": "Annualised Percentage Rate (APR) > On cash advance (inclusive of the handling and cash advance fees)",
+        "column": "Charge / iCAN Card",
+        "value": "35.94%",
+        "reviewed": false
+      },
+      {
+        "row": "Annualised Percentage Rate (APR) > On cash advance (inclusive of the handling and cash advance fees)",
+        "column": "Charge / US dollar Visa Gold",
+        "value": "35.94%",
+        "reviewed": false
+      },
+      {
+        "row": "Annualised Percentage Rate (APR) > On cash advance (inclusive of the handling and cash advance fees)",
+        "column": "Charge / HSBC Pulse UnionPay Dual Currency Diamond Card",
+        "value": "35.94%",
+        "reviewed": false
+      },
+      {
+        "row": "Annualised Percentage Rate (APR) > On cash advance (inclusive of the handling and cash advance fees)",
+        "column": "Charge / UnionPay Dual Currency Card",
+        "value": "35.94%",
+        "reviewed": false
+      },
+      {
+        "row": "Annualised Percentage Rate (APR) > On Cash Credit Plan",
+        "column": "Charge / HSBC Premier Mastercard Credit Card",
+        "value": "34.17%",
+        "reviewed": false
+      },
+      {
+        "row": "Annualised Percentage Rate (APR) > On Cash Credit Plan",
+        "column": "Charge / HSBC Advance Visa Platinum Card",
+        "value": "34.17%",
+        "reviewed": false
+      },
+      {
+        "row": "Annualised Percentage Rate (APR) > On Cash Credit Plan",
+        "column": "Charge / HSBC Red Credit Card",
+        "value": "34.17%",
+        "reviewed": false
+      },
+      {
+        "row": "Annualised Percentage Rate (APR) > On Cash Credit Plan",
+        "column": "Charge / HSBC Visa Signature Card",
+        "value": "34.17%",
+        "reviewed": false
+      },
+      {
+        "row": "Annualised Percentage Rate (APR) > On Cash Credit Plan",
+        "column": "Charge / HSBC EveryMile Credit Card",
+        "value": "34.17%",
+        "reviewed": false
+      },
+      {
+        "row": "Annualised Percentage Rate (APR) > On Cash Credit Plan",
+        "column": "Charge / Platinum Card (incl. green credit card)",
+        "value": "34.17%",
+        "reviewed": false
+      },
+      {
+        "row": "Annualised Percentage Rate (APR) > On Cash Credit Plan",
+        "column": "Charge / Visa Gold, Gold Mastercard",
+        "value": "34.17%",
+        "reviewed": false
+      },
+      {
+        "row": "Annualised Percentage Rate (APR) > On Cash Credit Plan",
+        "column": "Charge / Visa, Mastercard",
+        "value": "34.17%",
+        "reviewed": false
+      },
+      {
+        "row": "Annualised Percentage Rate (APR) > On Cash Credit Plan",
+        "column": "Charge / iCAN Card",
+        "value": "34.17%",
+        "reviewed": false
+      },
+      {
+        "row": "Annualised Percentage Rate (APR) > On Cash Credit Plan",
+        "column": "Charge / US dollar Visa Gold",
+        "value": "34.17%",
+        "reviewed": false
+      },
+      {
+        "row": "Annualised Percentage Rate (APR) > On Cash Credit Plan",
+        "column": "Charge / HSBC Pulse UnionPay Dual Currency Diamond Card",
+        "value": "34.17%",
+        "reviewed": false
+      },
+      {
+        "row": "Annualised Percentage Rate (APR) > On Cash Credit Plan",
+        "column": "Charge / UnionPay Dual Currency Card",
+        "value": "34.17%",
+        "reviewed": false
+      },
+      {
+        "row": "Late charge",
+        "column": "Charge / HSBC Premier Mastercard Credit Card",
+        "value": "The amount of minimum payment due or HK$300, whichever is the lower",
+        "reviewed": false
+      },
+      {
+        "row": "Late charge",
+        "column": "Charge / HSBC Advance Visa Platinum Card",
+        "value": "The amount of minimum payment due or HK$300, whichever is the lower",
+        "reviewed": false
+      },
+      {
+        "row": "Late charge",
+        "column": "Charge / HSBC Red Credit Card",
+        "value": "The amount of minimum payment due or HK$300, whichever is the lower",
+        "reviewed": false
+      },
+      {
+        "row": "Late charge",
+        "column": "Charge / HSBC Visa Signature Card",
+        "value": "The amount of minimum payment due or HK$300, whichever is the lower",
+        "reviewed": false
+      },
+      {
+        "row": "Late charge",
+        "column": "Charge / HSBC EveryMile Credit Card",
+        "value": "The amount of minimum payment due or HK$300, whichever is the lower",
+        "reviewed": false
+      },
+      {
+        "row": "Late charge",
+        "column": "Charge / Platinum Card (incl. green credit card)",
+        "value": "The amount of minimum payment due or HK$300, whichever is the lower",
+        "reviewed": false
+      },
+      {
+        "row": "Late charge",
+        "column": "Charge / Visa Gold, Gold Mastercard",
+        "value": "The amount of minimum payment due or HK$300, whichever is the lower",
+        "reviewed": false
+      },
+      {
+        "row": "Late charge",
+        "column": "Charge / Visa, Mastercard",
+        "value": "The amount of minimum payment due or HK$300, whichever is the lower",
+        "reviewed": false
+      },
+      {
+        "row": "Late charge",
+        "column": "Charge / iCAN Card",
+        "value": "The amount of minimum payment due or HK$300, whichever is the lower",
+        "reviewed": false
+      },
+      {
+        "row": "Late charge",
+        "column": "Charge / US dollar Visa Gold",
+        "value": "N/A",
+        "reviewed": false
+      },
+      {
+        "row": "Late charge",
+        "column": "Charge / HSBC Pulse UnionPay Dual Currency Diamond Card",
+        "value": "For HKD sub-account\nThe amount of minimum payment due or HK$300, whichever is the lower\nFor RMB sub-account\nThe amount of minimum payment due or RMB300, whichever is the lower",
+        "reviewed": false
+      },
+      {
+        "row": "Late charge",
+        "column": "Charge / UnionPay Dual Currency Card",
+        "value": "For HKD sub-account\nThe amount of minimum payment due or HK$300, whichever is the lower\nFor RMB sub-account\nThe amount of minimum payment due or RMB300, whichever is the lower",
+        "reviewed": false
+      },
+      {
+        "row": "Early Repayment Fee of Cash Instalment Plan",
+        "column": "Charge / HSBC Premier Mastercard Credit Card",
+        "value": "2% of outstanding principal",
+        "reviewed": false
+      },
+      {
+        "row": "Early Repayment Fee of Cash Instalment Plan",
+        "column": "Charge / HSBC Advance Visa Platinum Card",
+        "value": "2% of outstanding principal",
+        "reviewed": false
+      },
+      {
+        "row": "Early Repayment Fee of Cash Instalment Plan",
+        "column": "Charge / HSBC Red Credit Card",
+        "value": "2% of outstanding principal",
+        "reviewed": false
+      },
+      {
+        "row": "Early Repayment Fee of Cash Instalment Plan",
+        "column": "Charge / HSBC Visa Signature Card",
+        "value": "2% of outstanding principal",
+        "reviewed": false
+      },
+      {
+        "row": "Early Repayment Fee of Cash Instalment Plan",
+        "column": "Charge / HSBC EveryMile Credit Card",
+        "value": "2% of outstanding principal",
+        "reviewed": false
+      },
+      {
+        "row": "Early Repayment Fee of Cash Instalment Plan",
+        "column": "Charge / Platinum Card (incl. green credit card)",
+        "value": "2% of outstanding principal",
+        "reviewed": false
+      },
+      {
+        "row": "Early Repayment Fee of Cash Instalment Plan",
+        "column": "Charge / Visa Gold, Gold Mastercard",
+        "value": "2% of outstanding principal",
+        "reviewed": false
+      },
+      {
+        "row": "Early Repayment Fee of Cash Instalment Plan",
+        "column": "Charge / Visa, Mastercard",
+        "value": "2% of outstanding principal",
+        "reviewed": false
+      },
+      {
+        "row": "Early Repayment Fee of Cash Instalment Plan",
+        "column": "Charge / iCAN Card",
+        "value": "2% of outstanding principal",
+        "reviewed": false
+      },
+      {
+        "row": "Early Repayment Fee of Cash Instalment Plan",
+        "column": "Charge / US dollar Visa Gold",
+        "value": "N/A",
+        "reviewed": false
+      },
+      {
+        "row": "Early Repayment Fee of Cash Instalment Plan",
+        "column": "Charge / HSBC Pulse UnionPay Dual Currency Diamond Card",
+        "value": "For HKD sub-account\n2% of outstanding principal\nFor RMB sub-account\nN/A",
+        "reviewed": false
+      },
+      {
+        "row": "Early Repayment Fee of Cash Instalment Plan",
+        "column": "Charge / UnionPay Dual Currency Card",
+        "value": "For HKD sub-account\n2% of outstanding principal\nFor RMB sub-account\nN/A",
+        "reviewed": false
+      },
+      {
+        "row": "Early Repayment Fee of Spending Instalment Plan",
+        "column": "Charge / HSBC Premier Mastercard Credit Card",
+        "value": "Total amount of outstanding monthly handling fee for the remaining Instalment Period plus any interest (if applicable) and an administration fee of HKD300.",
+        "reviewed": false
+      },
+      {
+        "row": "Early Repayment Fee of Spending Instalment Plan",
+        "column": "Charge / HSBC Advance Visa Platinum Card",
+        "value": "Total amount of outstanding monthly handling fee for the remaining Instalment Period plus any interest (if applicable) and an administration fee of HKD300.",
+        "reviewed": false
+      },
+      {
+        "row": "Early Repayment Fee of Spending Instalment Plan",
+        "column": "Charge / HSBC Red Credit Card",
+        "value": "Total amount of outstanding monthly handling fee for the remaining Instalment Period plus any interest (if applicable) and an administration fee of HKD300.",
+        "reviewed": false
+      },
+      {
+        "row": "Early Repayment Fee of Spending Instalment Plan",
+        "column": "Charge / HSBC Visa Signature Card",
+        "value": "Total amount of outstanding monthly handling fee for the remaining Instalment Period plus any interest (if applicable) and an administration fee of HKD300.",
+        "reviewed": false
+      },
+      {
+        "row": "Early Repayment Fee of Spending Instalment Plan",
+        "column": "Charge / HSBC EveryMile Credit Card",
+        "value": "Total amount of outstanding monthly handling fee for the remaining Instalment Period plus any interest (if applicable) and an administration fee of HKD300.",
+        "reviewed": false
+      },
+      {
+        "row": "Early Repayment Fee of Spending Instalment Plan",
+        "column": "Charge / Platinum Card (incl. green credit card)",
+        "value": "Total amount of outstanding monthly handling fee for the remaining Instalment Period plus any interest (if applicable) and an administration fee of HKD300.",
+        "reviewed": false
+      },
+      {
+        "row": "Early Repayment Fee of Spending Instalment Plan",
+        "column": "Charge / Visa Gold, Gold Mastercard",
+        "value": "Total amount of outstanding monthly handling fee for the remaining Instalment Period plus any interest (if applicable) and an administration fee of HKD300.",
+        "reviewed": false
+      },
+      {
+        "row": "Early Repayment Fee of Spending Instalment Plan",
+        "column": "Charge / Visa, Mastercard",
+        "value": "Total amount of outstanding monthly handling fee for the remaining Instalment Period plus any interest (if applicable) and an administration fee of HKD300.",
+        "reviewed": false
+      },
+      {
+        "row": "Early Repayment Fee of Spending Instalment Plan",
+        "column": "Charge / iCAN Card",
+        "value": "Total amount of outstanding monthly handling fee for the remaining Instalment Period plus any interest (if applicable) and an administration fee of HKD300.",
+        "reviewed": false
+      },
+      {
+        "row": "Early Repayment Fee of Spending Instalment Plan",
+        "column": "Charge / US dollar Visa Gold",
+        "value": "N/A",
+        "reviewed": false
+      },
+      {
+        "row": "Early Repayment Fee of Spending Instalment Plan",
+        "column": "Charge / HSBC Pulse UnionPay Dual Currency Diamond Card",
+        "value": "For HKD sub-account\nTotal amount of outstanding monthly handling fee for the remaining Instalment Period plus any interest (if applicable) and an administration fee of HKD300.\nFor RMB sub-account\nN/A",
+        "reviewed": false
+      },
+      {
+        "row": "Early Repayment Fee of Spending Instalment Plan",
+        "column": "Charge / UnionPay Dual Currency Card",
+        "value": "For HKD sub-account\nTotal amount of outstanding monthly handling fee for the remaining Instalment Period plus any interest (if applicable) and an administration fee of HKD300.\nFor RMB sub-account\nN/A",
+        "reviewed": false
+      },
+      {
+        "row": "Overlimit handling fee (applicable if the current balance excluding all the fees and charges currently billed to the card statement exceeds the credit limit for the time being assigned to the card account)",
+        "column": "Charge / HSBC Premier Mastercard Credit Card",
+        "value": "HK$90",
+        "reviewed": false
+      },
+      {
+        "row": "Overlimit handling fee (applicable if the current balance excluding all the fees and charges currently billed to the card statement exceeds the credit limit for the time being assigned to the card account)",
+        "column": "Charge / HSBC Advance Visa Platinum Card",
+        "value": "HK$180",
+        "reviewed": false
+      },
+      {
+        "row": "Overlimit handling fee (applicable if the current balance excluding all the fees and charges currently billed to the card statement exceeds the credit limit for the time being assigned to the card account)",
+        "column": "Charge / HSBC Red Credit Card",
+        "value": "HK$180",
+        "reviewed": false
+      },
+      {
+        "row": "Overlimit handling fee (applicable if the current balance excluding all the fees and charges currently billed to the card statement exceeds the credit limit for the time being assigned to the card account)",
+        "column": "Charge / HSBC Visa Signature Card",
+        "value": "HK$180",
+        "reviewed": false
+      },
+      {
+        "row": "Overlimit handling fee (applicable if the current balance excluding all the fees and charges currently billed to the card statement exceeds the credit limit for the time being assigned to the card account)",
+        "column": "Charge / HSBC EveryMile Credit Card",
+        "value": "HK$180",
+        "reviewed": false
+      },
+      {
+        "row": "Overlimit handling fee (applicable if the current balance excluding all the fees and charges currently billed to the card statement exceeds the credit limit for the time being assigned to the card account)",
+        "column": "Charge / Platinum Card (incl. green credit card)",
+        "value": "HK$180",
+        "reviewed": false
+      },
+      {
+        "row": "Overlimit handling fee (applicable if the current balance excluding all the fees and charges currently billed to the card statement exceeds the credit limit for the time being assigned to the card account)",
+        "column": "Charge / Visa Gold, Gold Mastercard",
+        "value": "HK$180",
+        "reviewed": false
+      },
+      {
+        "row": "Overlimit handling fee (applicable if the current balance excluding all the fees and charges currently billed to the card statement exceeds the credit limit for the time being assigned to the card account)",
+        "column": "Charge / Visa, Mastercard",
+        "value": "HK$180",
+        "reviewed": false
+      },
+      {
+        "row": "Overlimit handling fee (applicable if the current balance excluding all the fees and charges currently billed to the card statement exceeds the credit limit for the time being assigned to the card account)",
+        "column": "Charge / iCAN Card",
+        "value": "HK$180",
+        "reviewed": false
+      },
+      {
+        "row": "Overlimit handling fee (applicable if the current balance excluding all the fees and charges currently billed to the card statement exceeds the credit limit for the time being assigned to the card account)",
+        "column": "Charge / US dollar Visa Gold",
+        "value": "US$24",
+        "reviewed": false
+      },
+      {
+        "row": "Overlimit handling fee (applicable if the current balance excluding all the fees and charges currently billed to the card statement exceeds the credit limit for the time being assigned to the card account)",
+        "column": "Charge / HSBC Pulse UnionPay Dual Currency Diamond Card",
+        "value": "HK$180 for HKD sub-account/ RMB180 for RMB sub-account",
+        "reviewed": false
+      },
+      {
+        "row": "Overlimit handling fee (applicable if the current balance excluding all the fees and charges currently billed to the card statement exceeds the credit limit for the time being assigned to the card account)",
+        "column": "Charge / UnionPay Dual Currency Card",
+        "value": "HK$180 for HKD sub-account/ RMB180 for RMB sub-account",
+        "reviewed": false
+      },
+      {
+        "row": "Over-the-counter payment handling fee > Per transaction",
+        "column": "Charge / HSBC Premier Mastercard Credit Card",
+        "value": "HK$20",
+        "reviewed": false
+      },
+      {
+        "row": "Over-the-counter payment handling fee > Per transaction",
+        "column": "Charge / HSBC Advance Visa Platinum Card",
+        "value": "HK$20",
+        "reviewed": false
+      },
+      {
+        "row": "Over-the-counter payment handling fee > Per transaction",
+        "column": "Charge / HSBC Red Credit Card",
+        "value": "HK$20",
+        "reviewed": false
+      },
+      {
+        "row": "Over-the-counter payment handling fee > Per transaction",
+        "column": "Charge / HSBC Visa Signature Card",
+        "value": "HK$20",
+        "reviewed": false
+      },
+      {
+        "row": "Over-the-counter payment handling fee > Per transaction",
+        "column": "Charge / HSBC EveryMile Credit Card",
+        "value": "HK$20",
+        "reviewed": false
+      },
+      {
+        "row": "Over-the-counter payment handling fee > Per transaction",
+        "column": "Charge / Platinum Card (incl. green credit card)",
+        "value": "HK$20",
+        "reviewed": false
+      },
+      {
+        "row": "Over-the-counter payment handling fee > Per transaction",
+        "column": "Charge / Visa Gold, Gold Mastercard",
+        "value": "HK$20",
+        "reviewed": false
+      },
+      {
+        "row": "Over-the-counter payment handling fee > Per transaction",
+        "column": "Charge / Visa, Mastercard",
+        "value": "HK$20",
+        "reviewed": false
+      },
+      {
+        "row": "Over-the-counter payment handling fee > Per transaction",
+        "column": "Charge / iCAN Card",
+        "value": "HK$20",
+        "reviewed": false
+      },
+      {
+        "row": "Over-the-counter payment handling fee > Per transaction",
+        "column": "Charge / US dollar Visa Gold",
+        "value": "HK$20",
+        "reviewed": false
+      },
+      {
+        "row": "Over-the-counter payment handling fee > Per transaction",
+        "column": "Charge / HSBC Pulse UnionPay Dual Currency Diamond Card",
+        "value": "HK$20",
+        "reviewed": false
+      },
+      {
+        "row": "Over-the-counter payment handling fee > Per transaction",
+        "column": "Charge / UnionPay Dual Currency Card",
+        "value": "HK$20",
+        "reviewed": false
+      },
+      {
+        "row": "Foreign cheque clearing fee",
+        "column": "Charge / HSBC Premier Mastercard Credit Card",
+        "value": "HK$100",
+        "reviewed": false
+      },
+      {
+        "row": "Foreign cheque clearing fee",
+        "column": "Charge / HSBC Advance Visa Platinum Card",
+        "value": "HK$100",
+        "reviewed": false
+      },
+      {
+        "row": "Foreign cheque clearing fee",
+        "column": "Charge / HSBC Red Credit Card",
+        "value": "HK$100",
+        "reviewed": false
+      },
+      {
+        "row": "Foreign cheque clearing fee",
+        "column": "Charge / HSBC Visa Signature Card",
+        "value": "HK$100",
+        "reviewed": false
+      },
+      {
+        "row": "Foreign cheque clearing fee",
+        "column": "Charge / HSBC EveryMile Credit Card",
+        "value": "HK$100",
+        "reviewed": false
+      },
+      {
+        "row": "Foreign cheque clearing fee",
+        "column": "Charge / Platinum Card (incl. green credit card)",
+        "value": "HK$100",
+        "reviewed": false
+      },
+      {
+        "row": "Foreign cheque clearing fee",
+        "column": "Charge / Visa Gold, Gold Mastercard",
+        "value": "HK$100",
+        "reviewed": false
+      },
+      {
+        "row": "Foreign cheque clearing fee",
+        "column": "Charge / Visa, Mastercard",
+        "value": "HK$100",
+        "reviewed": false
+      },
+      {
+        "row": "Foreign cheque clearing fee",
+        "column": "Charge / iCAN Card",
+        "value": "HK$100",
+        "reviewed": false
+      },
+      {
+        "row": "Foreign cheque clearing fee",
+        "column": "Charge / US dollar Visa Gold",
+        "value": "US$13",
+        "reviewed": false
+      },
+      {
+        "row": "Foreign cheque clearing fee",
+        "column": "Charge / HSBC Pulse UnionPay Dual Currency Diamond Card",
+        "value": "HK$100 for HKD sub-account/ RMB100 for RMB sub-account",
+        "reviewed": false
+      },
+      {
+        "row": "Foreign cheque clearing fee",
+        "column": "Charge / UnionPay Dual Currency Card",
+        "value": "HK$100 for HKD sub-account/ RMB100 for RMB sub-account",
+        "reviewed": false
+      },
+      {
+        "row": "Returned cheque/Rejected autoPay (if drawn on banks other than HSBC)",
+        "column": "Charge / HSBC Premier Mastercard Credit Card",
+        "value": "HK$100",
+        "reviewed": false
+      },
+      {
+        "row": "Returned cheque/Rejected autoPay (if drawn on banks other than HSBC)",
+        "column": "Charge / HSBC Advance Visa Platinum Card",
+        "value": "HK$100",
+        "reviewed": false
+      },
+      {
+        "row": "Returned cheque/Rejected autoPay (if drawn on banks other than HSBC)",
+        "column": "Charge / HSBC Red Credit Card",
+        "value": "HK$100",
+        "reviewed": false
+      },
+      {
+        "row": "Returned cheque/Rejected autoPay (if drawn on banks other than HSBC)",
+        "column": "Charge / HSBC Visa Signature Card",
+        "value": "HK$100",
+        "reviewed": false
+      },
+      {
+        "row": "Returned cheque/Rejected autoPay (if drawn on banks other than HSBC)",
+        "column": "Charge / HSBC EveryMile Credit Card",
+        "value": "HK$100",
+        "reviewed": false
+      },
+      {
+        "row": "Returned cheque/Rejected autoPay (if drawn on banks other than HSBC)",
+        "column": "Charge / Platinum Card (incl. green credit card)",
+        "value": "HK$100",
+        "reviewed": false
+      },
+      {
+        "row": "Returned cheque/Rejected autoPay (if drawn on banks other than HSBC)",
+        "column": "Charge / Visa Gold, Gold Mastercard",
+        "value": "HK$100",
+        "reviewed": false
+      },
+      {
+        "row": "Returned cheque/Rejected autoPay (if drawn on banks other than HSBC)",
+        "column": "Charge / Visa, Mastercard",
+        "value": "HK$100",
+        "reviewed": false
+      },
+      {
+        "row": "Returned cheque/Rejected autoPay (if drawn on banks other than HSBC)",
+        "column": "Charge / iCAN Card",
+        "value": "HK$100",
+        "reviewed": false
+      },
+      {
+        "row": "Returned cheque/Rejected autoPay (if drawn on banks other than HSBC)",
+        "column": "Charge / US dollar Visa Gold",
+        "value": "US$13",
+        "reviewed": false
+      },
+      {
+        "row": "Returned cheque/Rejected autoPay (if drawn on banks other than HSBC)",
+        "column": "Charge / HSBC Pulse UnionPay Dual Currency Diamond Card",
+        "value": "HK$100 for HKD sub-account/ RMB100 for RMB sub-account",
+        "reviewed": false
+      },
+      {
+        "row": "Returned cheque/Rejected autoPay (if drawn on banks other than HSBC)",
+        "column": "Charge / UnionPay Dual Currency Card",
+        "value": "HK$100 for HKD sub-account/ RMB100 for RMB sub-account",
+        "reviewed": false
+      },
+      {
+        "row": "Sales slip retrieval > Each photocopy",
+        "column": "Charge / HSBC Premier Mastercard Credit Card",
+        "value": "HK$30",
+        "reviewed": false
+      },
+      {
+        "row": "Sales slip retrieval > Each photocopy",
+        "column": "Charge / HSBC Advance Visa Platinum Card",
+        "value": "HK$30",
+        "reviewed": false
+      },
+      {
+        "row": "Sales slip retrieval > Each photocopy",
+        "column": "Charge / HSBC Red Credit Card",
+        "value": "HK$30",
+        "reviewed": false
+      },
+      {
+        "row": "Sales slip retrieval > Each photocopy",
+        "column": "Charge / HSBC Visa Signature Card",
+        "value": "HK$30",
+        "reviewed": false
+      },
+      {
+        "row": "Sales slip retrieval > Each photocopy",
+        "column": "Charge / HSBC EveryMile Credit Card",
+        "value": "HK$30",
+        "reviewed": false
+      },
+      {
+        "row": "Sales slip retrieval > Each photocopy",
+        "column": "Charge / Platinum Card (incl. green credit card)",
+        "value": "HK$30",
+        "reviewed": false
+      },
+      {
+        "row": "Sales slip retrieval > Each photocopy",
+        "column": "Charge / Visa Gold, Gold Mastercard",
+        "value": "HK$30",
+        "reviewed": false
+      },
+      {
+        "row": "Sales slip retrieval > Each photocopy",
+        "column": "Charge / Visa, Mastercard",
+        "value": "HK$30",
+        "reviewed": false
+      },
+      {
+        "row": "Sales slip retrieval > Each photocopy",
+        "column": "Charge / iCAN Card",
+        "value": "HK$30",
+        "reviewed": false
+      },
+      {
+        "row": "Sales slip retrieval > Each photocopy",
+        "column": "Charge / US dollar Visa Gold",
+        "value": "US$4",
+        "reviewed": false
+      },
+      {
+        "row": "Sales slip retrieval > Each photocopy",
+        "column": "Charge / HSBC Pulse UnionPay Dual Currency Diamond Card",
+        "value": "HK$30 for HKD sub-account/ RMB30 for RMB sub-account",
+        "reviewed": false
+      },
+      {
+        "row": "Sales slip retrieval > Each photocopy",
+        "column": "Charge / UnionPay Dual Currency Card",
+        "value": "HK$30 for HKD sub-account/ RMB30 for RMB sub-account",
+        "reviewed": false
+      },
+      {
+        "row": "Card reference letter",
+        "column": "Charge / HSBC Premier Mastercard Credit Card",
+        "value": "HK$150",
+        "reviewed": false
+      },
+      {
+        "row": "Card reference letter",
+        "column": "Charge / HSBC Advance Visa Platinum Card",
+        "value": "HK$150",
+        "reviewed": false
+      },
+      {
+        "row": "Card reference letter",
+        "column": "Charge / HSBC Red Credit Card",
+        "value": "HK$150",
+        "reviewed": false
+      },
+      {
+        "row": "Card reference letter",
+        "column": "Charge / HSBC Visa Signature Card",
+        "value": "HK$150",
+        "reviewed": false
+      },
+      {
+        "row": "Card reference letter",
+        "column": "Charge / HSBC EveryMile Credit Card",
+        "value": "HK$150",
+        "reviewed": false
+      },
+      {
+        "row": "Card reference letter",
+        "column": "Charge / Platinum Card (incl. green credit card)",
+        "value": "HK$150",
+        "reviewed": false
+      },
+      {
+        "row": "Card reference letter",
+        "column": "Charge / Visa Gold, Gold Mastercard",
+        "value": "HK$150",
+        "reviewed": false
+      },
+      {
+        "row": "Card reference letter",
+        "column": "Charge / Visa, Mastercard",
+        "value": "HK$150",
+        "reviewed": false
+      },
+      {
+        "row": "Card reference letter",
+        "column": "Charge / iCAN Card",
+        "value": "HK$150",
+        "reviewed": false
+      },
+      {
+        "row": "Card reference letter",
+        "column": "Charge / US dollar Visa Gold",
+        "value": "US$20",
+        "reviewed": false
+      },
+      {
+        "row": "Card reference letter",
+        "column": "Charge / HSBC Pulse UnionPay Dual Currency Diamond Card",
+        "value": "HK$150",
+        "reviewed": false
+      },
+      {
+        "row": "Card reference letter",
+        "column": "Charge / UnionPay Dual Currency Card",
+        "value": "HK$150",
+        "reviewed": false
+      },
+      {
+        "row": "Paper statement > To receive paper statements",
+        "column": "Charge / HSBC Premier Mastercard Credit Card",
+        "value": "HK$60 per customer p.a.",
+        "reviewed": false
+      },
+      {
+        "row": "Paper statement > To receive paper statements",
+        "column": "Charge / HSBC Advance Visa Platinum Card",
+        "value": "HK$60 per customer p.a.",
+        "reviewed": false
+      },
+      {
+        "row": "Paper statement > To receive paper statements",
+        "column": "Charge / HSBC Red Credit Card",
+        "value": "HK$60 per customer p.a.",
+        "reviewed": false
+      },
+      {
+        "row": "Paper statement > To receive paper statements",
+        "column": "Charge / HSBC Visa Signature Card",
+        "value": "HK$60 per customer p.a.",
+        "reviewed": false
+      },
+      {
+        "row": "Paper statement > To receive paper statements",
+        "column": "Charge / HSBC EveryMile Credit Card",
+        "value": "HK$60 per customer p.a.",
+        "reviewed": false
+      },
+      {
+        "row": "Paper statement > To receive paper statements",
+        "column": "Charge / Platinum Card (incl. green credit card)",
+        "value": "HK$60 per customer p.a.",
+        "reviewed": false
+      },
+      {
+        "row": "Paper statement > To receive paper statements",
+        "column": "Charge / Visa Gold, Gold Mastercard",
+        "value": "HK$60 per customer p.a.",
+        "reviewed": false
+      },
+      {
+        "row": "Paper statement > To receive paper statements",
+        "column": "Charge / Visa, Mastercard",
+        "value": "HK$60 per customer p.a.",
+        "reviewed": false
+      },
+      {
+        "row": "Paper statement > To receive paper statements",
+        "column": "Charge / iCAN Card",
+        "value": "HK$60 per customer p.a.",
+        "reviewed": false
+      },
+      {
+        "row": "Paper statement > To receive paper statements",
+        "column": "Charge / US dollar Visa Gold",
+        "value": "HK$60 per customer p.a.",
+        "reviewed": false
+      },
+      {
+        "row": "Paper statement > To receive paper statements",
+        "column": "Charge / HSBC Pulse UnionPay Dual Currency Diamond Card",
+        "value": "HK$60 per customer p.a.",
+        "reviewed": false
+      },
+      {
+        "row": "Paper statement > To receive paper statements",
+        "column": "Charge / UnionPay Dual Currency Card",
+        "value": "HK$60 per customer p.a.",
+        "reviewed": false
+      },
+      {
+        "row": "Fees Relating to Foreign Currency Transaction",
+        "column": "Charge / HSBC Premier Mastercard Credit Card",
+        "value": "1.95% of every card transaction which is effected in currencies other than Hong Kong dollars (for HK dollar personal credit cards) / US dollars (for USD Visa Gold Card)\nThe fee relating to foreign currency transactions applicable for HK dollar personal credit cards and USD Visa Gold Card is inclusive of the transaction fee of 1% charged by Visa/Mastercard to the Bank.If you want to use Hong Kong Dollars to settle foreign currency transaction(s) overseas, please ask the merchant to provide the exchange rate and handling fee for reference before the transaction(s) as this arrangement may involve a cost higher than that required to settle the transaction(s) in the foreign currency.",
+        "reviewed": false
+      },
+      {
+        "row": "Fees Relating to Foreign Currency Transaction",
+        "column": "Charge / HSBC Advance Visa Platinum Card",
+        "value": "1.95% of every card transaction which is effected in currencies other than Hong Kong dollars (for HK dollar personal credit cards) / US dollars (for USD Visa Gold Card)\nThe fee relating to foreign currency transactions applicable for HK dollar personal credit cards and USD Visa Gold Card is inclusive of the transaction fee of 1% charged by Visa/Mastercard to the Bank.If you want to use Hong Kong Dollars to settle foreign currency transaction(s) overseas, please ask the merchant to provide the exchange rate and handling fee for reference before the transaction(s) as this arrangement may involve a cost higher than that required to settle the transaction(s) in the foreign currency.",
+        "reviewed": false
+      },
+      {
+        "row": "Fees Relating to Foreign Currency Transaction",
+        "column": "Charge / HSBC Red Credit Card",
+        "value": "1.95% of every card transaction which is effected in currencies other than Hong Kong dollars (for HK dollar personal credit cards) / US dollars (for USD Visa Gold Card)\nThe fee relating to foreign currency transactions applicable for HK dollar personal credit cards and USD Visa Gold Card is inclusive of the transaction fee of 1% charged by Visa/Mastercard to the Bank.If you want to use Hong Kong Dollars to settle foreign currency transaction(s) overseas, please ask the merchant to provide the exchange rate and handling fee for reference before the transaction(s) as this arrangement may involve a cost higher than that required to settle the transaction(s) in the foreign currency.",
+        "reviewed": false
+      },
+      {
+        "row": "Fees Relating to Foreign Currency Transaction",
+        "column": "Charge / HSBC Visa Signature Card",
+        "value": "1.95% of every card transaction which is effected in currencies other than Hong Kong dollars (for HK dollar personal credit cards) / US dollars (for USD Visa Gold Card)\nThe fee relating to foreign currency transactions applicable for HK dollar personal credit cards and USD Visa Gold Card is inclusive of the transaction fee of 1% charged by Visa/Mastercard to the Bank.If you want to use Hong Kong Dollars to settle foreign currency transaction(s) overseas, please ask the merchant to provide the exchange rate and handling fee for reference before the transaction(s) as this arrangement may involve a cost higher than that required to settle the transaction(s) in the foreign currency.",
+        "reviewed": false
+      },
+      {
+        "row": "Fees Relating to Foreign Currency Transaction",
+        "column": "Charge / HSBC EveryMile Credit Card",
+        "value": "1.95% of every card transaction which is effected in currencies other than Hong Kong dollars (for HK dollar personal credit cards) / US dollars (for USD Visa Gold Card)\nThe fee relating to foreign currency transactions applicable for HK dollar personal credit cards and USD Visa Gold Card is inclusive of the transaction fee of 1% charged by Visa/Mastercard to the Bank.If you want to use Hong Kong Dollars to settle foreign currency transaction(s) overseas, please ask the merchant to provide the exchange rate and handling fee for reference before the transaction(s) as this arrangement may involve a cost higher than that required to settle the transaction(s) in the foreign currency.",
+        "reviewed": false
+      },
+      {
+        "row": "Fees Relating to Foreign Currency Transaction",
+        "column": "Charge / Platinum Card (incl. green credit card)",
+        "value": "1.95% of every card transaction which is effected in currencies other than Hong Kong dollars (for HK dollar personal credit cards) / US dollars (for USD Visa Gold Card)\nThe fee relating to foreign currency transactions applicable for HK dollar personal credit cards and USD Visa Gold Card is inclusive of the transaction fee of 1% charged by Visa/Mastercard to the Bank.If you want to use Hong Kong Dollars to settle foreign currency transaction(s) overseas, please ask the merchant to provide the exchange rate and handling fee for reference before the transaction(s) as this arrangement may involve a cost higher than that required to settle the transaction(s) in the foreign currency.",
+        "reviewed": false
+      },
+      {
+        "row": "Fees Relating to Foreign Currency Transaction",
+        "column": "Charge / Visa Gold, Gold Mastercard",
+        "value": "1.95% of every card transaction which is effected in currencies other than Hong Kong dollars (for HK dollar personal credit cards) / US dollars (for USD Visa Gold Card)\nThe fee relating to foreign currency transactions applicable for HK dollar personal credit cards and USD Visa Gold Card is inclusive of the transaction fee of 1% charged by Visa/Mastercard to the Bank.If you want to use Hong Kong Dollars to settle foreign currency transaction(s) overseas, please ask the merchant to provide the exchange rate and handling fee for reference before the transaction(s) as this arrangement may involve a cost higher than that required to settle the transaction(s) in the foreign currency.",
+        "reviewed": false
+      },
+      {
+        "row": "Fees Relating to Foreign Currency Transaction",
+        "column": "Charge / Visa, Mastercard",
+        "value": "1.95% of every card transaction which is effected in currencies other than Hong Kong dollars (for HK dollar personal credit cards) / US dollars (for USD Visa Gold Card)\nThe fee relating to foreign currency transactions applicable for HK dollar personal credit cards and USD Visa Gold Card is inclusive of the transaction fee of 1% charged by Visa/Mastercard to the Bank.If you want to use Hong Kong Dollars to settle foreign currency transaction(s) overseas, please ask the merchant to provide the exchange rate and handling fee for reference before the transaction(s) as this arrangement may involve a cost higher than that required to settle the transaction(s) in the foreign currency.",
+        "reviewed": false
+      },
+      {
+        "row": "Fees Relating to Foreign Currency Transaction",
+        "column": "Charge / iCAN Card",
+        "value": "1.95% of every card transaction which is effected in currencies other than Hong Kong dollars (for HK dollar personal credit cards) / US dollars (for USD Visa Gold Card)\nThe fee relating to foreign currency transactions applicable for HK dollar personal credit cards and USD Visa Gold Card is inclusive of the transaction fee of 1% charged by Visa/Mastercard to the Bank.If you want to use Hong Kong Dollars to settle foreign currency transaction(s) overseas, please ask the merchant to provide the exchange rate and handling fee for reference before the transaction(s) as this arrangement may involve a cost higher than that required to settle the transaction(s) in the foreign currency.",
+        "reviewed": false
+      },
+      {
+        "row": "Fees Relating to Foreign Currency Transaction",
+        "column": "Charge / US dollar Visa Gold",
+        "value": "1.95% of every card transaction which is effected in currencies other than Hong Kong dollars (for HK dollar personal credit cards) / US dollars (for USD Visa Gold Card)\nThe fee relating to foreign currency transactions applicable for HK dollar personal credit cards and USD Visa Gold Card is inclusive of the transaction fee of 1% charged by Visa/Mastercard to the Bank.If you want to use Hong Kong Dollars to settle foreign currency transaction(s) overseas, please ask the merchant to provide the exchange rate and handling fee for reference before the transaction(s) as this arrangement may involve a cost higher than that required to settle the transaction(s) in the foreign currency.",
+        "reviewed": false
+      },
+      {
+        "row": "Fees Relating to Foreign Currency Transaction",
+        "column": "Charge / HSBC Pulse UnionPay Dual Currency Diamond Card",
+        "value": "1% of every card transaction which is effected in currencies other than Renminbi, HK dollar and Macau Pataca",
+        "reviewed": false
+      },
+      {
+        "row": "Fees Relating to Foreign Currency Transaction",
+        "column": "Charge / UnionPay Dual Currency Card",
+        "value": "1% of every card transaction which is effected in currencies other than Renminbi and HK dollar",
+        "reviewed": false
+      }
+    ]
+  },
+  "T17": {
+    "page": 17,
+    "name": "ATM cards",
+    "kind": "merged cells",
+    "columns": [
+      "Charge / Personal Customer",
+      "Charge / Personal Integrated Account",
+      "Charge / HSBC One",
+      "Charge / HSBC Premier",
+      "Charge / HSBC Jade"
+    ],
+    "rows": [
+      "Annual fee",
+      "Overseas ATM cash withdrawal > From the HSBC Group’s ATM network outside of HK",
+      "Overseas ATM cash withdrawal > For overseas networks/sites (BancNet in the Philippines)",
+      "Overseas ATM cash withdrawal > From Visa/Plus network",
+      "Overseas ATM cash withdrawal > From Mastercard/Cirrus network",
+      "Overseas ATM cash withdrawal > From UnionPay network",
+      "Local ATM cash withdrawal > From HSBC Group’s ATM network in HK",
+      "Local ATM cash withdrawal > From non-HSBC Group’s ATM network in HK (Visa/Plus or Mastercard/Cirrus network)",
+      "Local ATM cash withdrawal > From non-HSBC Group’s ATM network in HK (UnionPay network)",
+      "Card replacement fee (excluding credit cards)"
+    ],
+    "cells": [
+      {
+        "row": "Annual fee",
+        "column": "Charge / Personal Customer",
+        "value": "Waived",
+        "reviewed": false
+      },
+      {
+        "row": "Annual fee",
+        "column": "Charge / Personal Integrated Account",
+        "value": "Waived",
+        "reviewed": false
+      },
+      {
+        "row": "Annual fee",
+        "column": "Charge / HSBC One",
+        "value": "Waived",
+        "reviewed": false
+      },
+      {
+        "row": "Annual fee",
+        "column": "Charge / HSBC Premier",
+        "value": "Waived",
+        "reviewed": false
+      },
+      {
+        "row": "Annual fee",
+        "column": "Charge / HSBC Jade",
+        "value": "Waived",
+        "reviewed": false
+      },
+      {
+        "row": "Overseas ATM cash withdrawal > From the HSBC Group’s ATM network outside of HK",
+        "column": "Charge / Personal Customer",
+        "value": "HK$20 per transaction",
+        "reviewed": false
+      },
+      {
+        "row": "Overseas ATM cash withdrawal > From the HSBC Group’s ATM network outside of HK",
+        "column": "Charge / Personal Integrated Account",
+        "value": "HK$20 per transaction",
+        "reviewed": false
+      },
+      {
+        "row": "Overseas ATM cash withdrawal > From the HSBC Group’s ATM network outside of HK",
+        "column": "Charge / HSBC One",
+        "value": "HK$20 per transaction",
+        "reviewed": false
+      },
+      {
+        "row": "Overseas ATM cash withdrawal > From the HSBC Group’s ATM network outside of HK",
+        "column": "Charge / HSBC Premier",
+        "value": "Waived",
+        "reviewed": false
+      },
+      {
+        "row": "Overseas ATM cash withdrawal > From the HSBC Group’s ATM network outside of HK",
+        "column": "Charge / HSBC Jade",
+        "value": "Waived",
+        "reviewed": false
+      },
+      {
+        "row": "Overseas ATM cash withdrawal > For overseas networks/sites (BancNet in the Philippines)",
+        "column": "Charge / Personal Customer",
+        "value": "HK$20 per transaction",
+        "reviewed": false
+      },
+      {
+        "row": "Overseas ATM cash withdrawal > For overseas networks/sites (BancNet in the Philippines)",
+        "column": "Charge / Personal Integrated Account",
+        "value": "HK$20 per transaction",
+        "reviewed": false
+      },
+      {
+        "row": "Overseas ATM cash withdrawal > For overseas networks/sites (BancNet in the Philippines)",
+        "column": "Charge / HSBC One",
+        "value": "HK$20 per transaction",
+        "reviewed": false
+      },
+      {
+        "row": "Overseas ATM cash withdrawal > For overseas networks/sites (BancNet in the Philippines)",
+        "column": "Charge / HSBC Premier",
+        "value": "HK$20 per transaction",
+        "reviewed": false
+      },
+      {
+        "row": "Overseas ATM cash withdrawal > For overseas networks/sites (BancNet in the Philippines)",
+        "column": "Charge / HSBC Jade",
+        "value": "HK$20 per transaction",
+        "reviewed": false
+      },
+      {
+        "row": "Overseas ATM cash withdrawal > From Visa/Plus network",
+        "column": "Charge / Personal Customer",
+        "value": "HK$40 per transaction (including for secondary account(s) using a Visa card)",
+        "reviewed": false
+      },
+      {
+        "row": "Overseas ATM cash withdrawal > From Visa/Plus network",
+        "column": "Charge / Personal Integrated Account",
+        "value": "HK$40 per transaction (including for secondary account(s) using a Visa card)",
+        "reviewed": false
+      },
+      {
+        "row": "Overseas ATM cash withdrawal > From Visa/Plus network",
+        "column": "Charge / HSBC One",
+        "value": "HK$40 per transaction (including for secondary account(s) using a Visa card)",
+        "reviewed": false
+      },
+      {
+        "row": "Overseas ATM cash withdrawal > From Visa/Plus network",
+        "column": "Charge / HSBC Premier",
+        "value": "HK$40 per transaction (including for secondary account(s) using a Visa card)",
+        "reviewed": false
+      },
+      {
+        "row": "Overseas ATM cash withdrawal > From Visa/Plus network",
+        "column": "Charge / HSBC Jade",
+        "value": "HK$40 per transaction (including for secondary account(s) using a Visa card)",
+        "reviewed": false
+      },
+      {
+        "row": "Overseas ATM cash withdrawal > From Mastercard/Cirrus network",
+        "column": "Charge / Personal Customer",
+        "value": "HK$40 per transaction (including for secondary account(s) using a Mastercard card)",
+        "reviewed": false
+      },
+      {
+        "row": "Overseas ATM cash withdrawal > From Mastercard/Cirrus network",
+        "column": "Charge / Personal Integrated Account",
+        "value": "HK$40 per transaction (including for secondary account(s) using a Mastercard card)",
+        "reviewed": false
+      },
+      {
+        "row": "Overseas ATM cash withdrawal > From Mastercard/Cirrus network",
+        "column": "Charge / HSBC One",
+        "value": "HK$40 per transaction (including for secondary account(s) using a Mastercard card)",
+        "reviewed": false
+      },
+      {
+        "row": "Overseas ATM cash withdrawal > From Mastercard/Cirrus network",
+        "column": "Charge / HSBC Premier",
+        "value": "HK$40 per transaction (including for secondary account(s) using a Mastercard card)",
+        "reviewed": false
+      },
+      {
+        "row": "Overseas ATM cash withdrawal > From Mastercard/Cirrus network",
+        "column": "Charge / HSBC Jade",
+        "value": "HK$40 per transaction (including for secondary account(s) using a Mastercard card)",
+        "reviewed": false
+      },
+      {
+        "row": "Overseas ATM cash withdrawal > From UnionPay network",
+        "column": "Charge / Personal Customer",
+        "value": "HK$50 per transaction (including for secondary account(s) using a UnionPay card or “Mobile Cash Withdrawal” on the HSBC HK Mobile Banking app)",
+        "reviewed": false
+      },
+      {
+        "row": "Overseas ATM cash withdrawal > From UnionPay network",
+        "column": "Charge / Personal Integrated Account",
+        "value": "HK$50 per transaction (including for secondary account(s) using a UnionPay card or “Mobile Cash Withdrawal” on the HSBC HK Mobile Banking app)",
+        "reviewed": false
+      },
+      {
+        "row": "Overseas ATM cash withdrawal > From UnionPay network",
+        "column": "Charge / HSBC One",
+        "value": "HK$50 per transaction (including for secondary account(s) using a UnionPay card or “Mobile Cash Withdrawal” on the HSBC HK Mobile Banking app)",
+        "reviewed": false
+      },
+      {
+        "row": "Overseas ATM cash withdrawal > From UnionPay network",
+        "column": "Charge / HSBC Premier",
+        "value": "HK$50 per transaction (including for secondary account(s) using a UnionPay card or “Mobile Cash Withdrawal” on the HSBC HK Mobile Banking app)",
+        "reviewed": false
+      },
+      {
+        "row": "Overseas ATM cash withdrawal > From UnionPay network",
+        "column": "Charge / HSBC Jade",
+        "value": "HK$50 per transaction (including for secondary account(s) using a UnionPay card or “Mobile Cash Withdrawal” on the HSBC HK Mobile Banking app)",
+        "reviewed": false
+      },
+      {
+        "row": "Local ATM cash withdrawal > From HSBC Group’s ATM network in HK",
+        "column": "Charge / Personal Customer",
+        "value": "No charge",
+        "reviewed": false
+      },
+      {
+        "row": "Local ATM cash withdrawal > From HSBC Group’s ATM network in HK",
+        "column": "Charge / Personal Integrated Account",
+        "value": "No charge",
+        "reviewed": false
+      },
+      {
+        "row": "Local ATM cash withdrawal > From HSBC Group’s ATM network in HK",
+        "column": "Charge / HSBC One",
+        "value": "No charge",
+        "reviewed": false
+      },
+      {
+        "row": "Local ATM cash withdrawal > From HSBC Group’s ATM network in HK",
+        "column": "Charge / HSBC Premier",
+        "value": "No charge",
+        "reviewed": false
+      },
+      {
+        "row": "Local ATM cash withdrawal > From HSBC Group’s ATM network in HK",
+        "column": "Charge / HSBC Jade",
+        "value": "No charge",
+        "reviewed": false
+      },
+      {
+        "row": "Local ATM cash withdrawal > From non-HSBC Group’s ATM network in HK (Visa/Plus or Mastercard/Cirrus network)",
+        "column": "Charge / Personal Customer",
+        "value": "HK$25 per transaction (including for secondary account(s) using a Visa or Mastercard card)",
+        "reviewed": false
+      },
+      {
+        "row": "Local ATM cash withdrawal > From non-HSBC Group’s ATM network in HK (Visa/Plus or Mastercard/Cirrus network)",
+        "column": "Charge / Personal Integrated Account",
+        "value": "HK$25 per transaction (including for secondary account(s) using a Visa or Mastercard card)",
+        "reviewed": false
+      },
+      {
+        "row": "Local ATM cash withdrawal > From non-HSBC Group’s ATM network in HK (Visa/Plus or Mastercard/Cirrus network)",
+        "column": "Charge / HSBC One",
+        "value": "HK$25 per transaction (including for secondary account(s) using a Visa or Mastercard card)",
+        "reviewed": false
+      },
+      {
+        "row": "Local ATM cash withdrawal > From non-HSBC Group’s ATM network in HK (Visa/Plus or Mastercard/Cirrus network)",
+        "column": "Charge / HSBC Premier",
+        "value": "HK$25 per transaction (including for secondary account(s) using a Visa or Mastercard card)",
+        "reviewed": false
+      },
+      {
+        "row": "Local ATM cash withdrawal > From non-HSBC Group’s ATM network in HK (Visa/Plus or Mastercard/Cirrus network)",
+        "column": "Charge / HSBC Jade",
+        "value": "HK$25 per transaction (including for secondary account(s) using a Visa or Mastercard card)",
+        "reviewed": false
+      },
+      {
+        "row": "Local ATM cash withdrawal > From non-HSBC Group’s ATM network in HK (UnionPay network)",
+        "column": "Charge / Personal Customer",
+        "value": "HK$15 per transaction (including for secondary account(s) using a UnionPay card or “Mobile Cash Withdrawal” on the HSBC HK Mobile Banking app)",
+        "reviewed": false
+      },
+      {
+        "row": "Local ATM cash withdrawal > From non-HSBC Group’s ATM network in HK (UnionPay network)",
+        "column": "Charge / Personal Integrated Account",
+        "value": "HK$15 per transaction (including for secondary account(s) using a UnionPay card or “Mobile Cash Withdrawal” on the HSBC HK Mobile Banking app)",
+        "reviewed": false
+      },
+      {
+        "row": "Local ATM cash withdrawal > From non-HSBC Group’s ATM network in HK (UnionPay network)",
+        "column": "Charge / HSBC One",
+        "value": "HK$15 per transaction (including for secondary account(s) using a UnionPay card or “Mobile Cash Withdrawal” on the HSBC HK Mobile Banking app)",
+        "reviewed": false
+      },
+      {
+        "row": "Local ATM cash withdrawal > From non-HSBC Group’s ATM network in HK (UnionPay network)",
+        "column": "Charge / HSBC Premier",
+        "value": "HK$15 per transaction (including for secondary account(s) using a UnionPay card or “Mobile Cash Withdrawal” on the HSBC HK Mobile Banking app)",
+        "reviewed": false
+      },
+      {
+        "row": "Local ATM cash withdrawal > From non-HSBC Group’s ATM network in HK (UnionPay network)",
+        "column": "Charge / HSBC Jade",
+        "value": "HK$15 per transaction (including for secondary account(s) using a UnionPay card or “Mobile Cash Withdrawal” on the HSBC HK Mobile Banking app)",
+        "reviewed": false
+      },
+      {
+        "row": "Card replacement fee (excluding credit cards)",
+        "column": "Charge / Personal Customer",
+        "value": "HK$50 (for replacement of a lost or damaged card that has been held by the customer for more than three months but less than two years)",
+        "reviewed": false
+      },
+      {
+        "row": "Card replacement fee (excluding credit cards)",
+        "column": "Charge / Personal Integrated Account",
+        "value": "HK$50 (for replacement of a lost or damaged card that has been held by the customer for more than three months but less than two years)",
+        "reviewed": false
+      },
+      {
+        "row": "Card replacement fee (excluding credit cards)",
+        "column": "Charge / HSBC One",
+        "value": "HK$50 (for replacement of a lost or damaged card that has been held by the customer for more than three months but less than two years)",
+        "reviewed": false
+      },
+      {
+        "row": "Card replacement fee (excluding credit cards)",
+        "column": "Charge / HSBC Premier",
+        "value": "HK$50 (for replacement of a lost or damaged card that has been held by the customer for more than three months but less than two years)",
+        "reviewed": false
+      },
+      {
+        "row": "Card replacement fee (excluding credit cards)",
+        "column": "Charge / HSBC Jade",
+        "value": "HK$50 (for replacement of a lost or damaged card that has been held by the customer for more than three months but less than two years)",
+        "reviewed": false
+      }
+    ]
+  }
+}

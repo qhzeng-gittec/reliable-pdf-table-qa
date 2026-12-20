@@ -1,0 +1,17 @@
+# Virtual environments & IDE settings
+.venv*/
+.claude/
+benchmark_tables/.claude/
+__pycache__/
+*.pyc
+
+# Local execution logs & bulky raw LLM run traces (aggregated JSON/MD reports are tracked)
+benchmark_tables/logs/
+benchmark_tables/exp4_runs/
+benchmark_tables/exp4_vlm_runs/
+benchmark_tables/exp5_gemini_runs/
+benchmark_tables/exp5_out/cells.json
+
+# Private course meeting minutes & email attachment staging
+minutes/
+submission/

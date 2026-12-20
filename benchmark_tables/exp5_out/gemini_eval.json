@@ -1,0 +1,779 @@
+{
+  "splits": {
+    "dev": {
+      "weak": {
+        "always": {
+          "n": 2130,
+          "answered": 2130,
+          "abstained": 0,
+          "coverage": 1.0,
+          "sel_acc": 0.9553990610328639,
+          "sel_acc_adj": 0.9624413145539906,
+          "kept_errors": 95,
+          "kept_errors_adj": 80,
+          "total_errors": 95,
+          "total_errors_adj": 80,
+          "err_recall": 0.0,
+          "err_recall_adj": 0.0,
+          "false_reject": 0.0
+        },
+        "llm_self": {
+          "n": 2130,
+          "answered": 2118,
+          "abstained": 12,
+          "coverage": 0.9943661971830986,
+          "sel_acc": 0.9608120868744098,
+          "sel_acc_adj": 0.9678942398489141,
+          "kept_errors": 83,
+          "kept_errors_adj": 68,
+          "total_errors": 95,
+          "total_errors_adj": 80,
+          "err_recall": 0.12631578947368421,
+          "err_recall_adj": 0.15,
+          "false_reject": 0.0
+        },
+        "coarse_few": {
+          "n": 2130,
+          "answered": 555,
+          "abstained": 1575,
+          "coverage": 0.2605633802816901,
+          "sel_acc": 0.9855855855855856,
+          "sel_acc_adj": 0.9855855855855856,
+          "kept_errors": 8,
+          "kept_errors_adj": 8,
+          "total_errors": 95,
+          "total_errors_adj": 80,
+          "err_recall": 0.9157894736842105,
+          "err_recall_adj": 0.9,
+          "false_reject": 0.7312039312039312
+        },
+        "r1_auto": {
+          "n": 2130,
+          "answered": 1914,
+          "abstained": 216,
+          "coverage": 0.8985915492957747,
+          "sel_acc": 0.9921630094043887,
+          "sel_acc_adj": 1.0,
+          "kept_errors": 15,
+          "kept_errors_adj": 0,
+          "total_errors": 95,
+          "total_errors_adj": 80,
+          "err_recall": 0.8421052631578947,
+          "err_recall_adj": 1.0,
+          "false_reject": 0.06683046683046683
+        },
+        "r1_auto_row": {
+          "n": 2130,
+          "answered": 1899,
+          "abstained": 231,
+          "coverage": 0.8915492957746479,
+          "sel_acc": 0.9921011058451816,
+          "sel_acc_adj": 1.0,
+          "kept_errors": 15,
+          "kept_errors_adj": 0,
+          "total_errors": 95,
+          "total_errors_adj": 80,
+          "err_recall": 0.8421052631578947,
+          "err_recall_adj": 1.0,
+          "false_reject": 0.0742014742014742
+        }
+      },
+      "strong": {
+        "always": {
+          "n": 710,
+          "answered": 710,
+          "abstained": 0,
+          "coverage": 1.0,
+          "sel_acc": 0.9929577464788732,
+          "sel_acc_adj": 0.9929577464788732,
+          "kept_errors": 5,
+          "kept_errors_adj": 5,
+          "total_errors": 5,
+          "total_errors_adj": 5,
+          "err_recall": 0.0,
+          "err_recall_adj": 0.0,
+          "false_reject": 0.0
+        },
+        "llm_self": {
+          "n": 710,
+          "answered": 705,
+          "abstained": 5,
+          "coverage": 0.9929577464788732,
+          "sel_acc": 1.0,
+          "sel_acc_adj": 1.0,
+          "kept_errors": 0,
+          "kept_errors_adj": 0,
+          "total_errors": 5,
+          "total_errors_adj": 5,
+          "err_recall": 1.0,
+          "err_recall_adj": 1.0,
+          "false_reject": 0.0
+        },
+        "coarse_few": {
+          "n": 710,
+          "answered": 185,
+          "abstained": 525,
+          "coverage": 0.2605633802816901,
+          "sel_acc": 1.0,
+          "sel_acc_adj": 1.0,
+          "kept_errors": 0,
+          "kept_errors_adj": 0,
+          "total_errors": 5,
+          "total_errors_adj": 5,
+          "err_recall": 1.0,
+          "err_recall_adj": 1.0,
+          "false_reject": 0.7375886524822695
+        },
+        "r1_auto": {
+          "n": 710,
+          "answered": 638,
+          "abstained": 72,
+          "coverage": 0.8985915492957747,
+          "sel_acc": 1.0,
+          "sel_acc_adj": 1.0,
+          "kept_errors": 0,
+          "kept_errors_adj": 0,
+          "total_errors": 5,
+          "total_errors_adj": 5,
+          "err_recall": 1.0,
+          "err_recall_adj": 1.0,
+          "false_reject": 0.0950354609929078
+        },
+        "r1_auto_row": {
+          "n": 710,
+          "answered": 633,
+          "abstained": 77,
+          "coverage": 0.8915492957746479,
+          "sel_acc": 1.0,
+          "sel_acc_adj": 1.0,
+          "kept_errors": 0,
+          "kept_errors_adj": 0,
+          "total_errors": 5,
+          "total_errors_adj": 5,
+          "err_recall": 1.0,
+          "err_recall_adj": 1.0,
+          "false_reject": 0.10212765957446808
+        }
+      }
+    },
+    "heldout": {
+      "weak": {
+        "always": {
+          "n": 909,
+          "answered": 909,
+          "abstained": 0,
+          "coverage": 1.0,
+          "sel_acc": 0.9504950495049505,
+          "sel_acc_adj": 0.9504950495049505,
+          "kept_errors": 45,
+          "kept_errors_adj": 45,
+          "total_errors": 45,
+          "total_errors_adj": 45,
+          "err_recall": 0.0,
+          "err_recall_adj": 0.0,
+          "false_reject": 0.0
+        },
+        "llm_self": {
+          "n": 909,
+          "answered": 909,
+          "abstained": 0,
+          "coverage": 1.0,
+          "sel_acc": 0.9504950495049505,
+          "sel_acc_adj": 0.9504950495049505,
+          "kept_errors": 45,
+          "kept_errors_adj": 45,
+          "total_errors": 45,
+          "total_errors_adj": 45,
+          "err_recall": 0.0,
+          "err_recall_adj": 0.0,
+          "false_reject": 0.0
+        },
+        "coarse_few": {
+          "n": 909,
+          "answered": 105,
+          "abstained": 804,
+          "coverage": 0.11551155115511551,
+          "sel_acc": 1.0,
+          "sel_acc_adj": 1.0,
+          "kept_errors": 0,
+          "kept_errors_adj": 0,
+          "total_errors": 45,
+          "total_errors_adj": 45,
+          "err_recall": 1.0,
+          "err_recall_adj": 1.0,
+          "false_reject": 0.8784722222222222
+        },
+        "r1_auto": {
+          "n": 909,
+          "answered": 780,
+          "abstained": 129,
+          "coverage": 0.858085808580858,
+          "sel_acc": 0.9692307692307692,
+          "sel_acc_adj": 0.9692307692307692,
+          "kept_errors": 24,
+          "kept_errors_adj": 24,
+          "total_errors": 45,
+          "total_errors_adj": 45,
+          "err_recall": 0.4666666666666667,
+          "err_recall_adj": 0.4666666666666667,
+          "false_reject": 0.125
+        },
+        "r1_auto_row": {
+          "n": 909,
+          "answered": 756,
+          "abstained": 153,
+          "coverage": 0.8316831683168316,
+          "sel_acc": 1.0,
+          "sel_acc_adj": 1.0,
+          "kept_errors": 0,
+          "kept_errors_adj": 0,
+          "total_errors": 45,
+          "total_errors_adj": 45,
+          "err_recall": 1.0,
+          "err_recall_adj": 1.0,
+          "false_reject": 0.125
+        }
+      },
+      "strong": {
+        "always": {
+          "n": 303,
+          "answered": 303,
+          "abstained": 0,
+          "coverage": 1.0,
+          "sel_acc": 0.9900990099009901,
+          "sel_acc_adj": 0.9900990099009901,
+          "kept_errors": 3,
+          "kept_errors_adj": 3,
+          "total_errors": 3,
+          "total_errors_adj": 3,
+          "err_recall": 0.0,
+          "err_recall_adj": 0.0,
+          "false_reject": 0.0
+        },
+        "llm_self": {
+          "n": 303,
+          "answered": 303,
+          "abstained": 0,
+          "coverage": 1.0,
+          "sel_acc": 0.9900990099009901,
+          "sel_acc_adj": 0.9900990099009901,
+          "kept_errors": 3,
+          "kept_errors_adj": 3,
+          "total_errors": 3,
+          "total_errors_adj": 3,
+          "err_recall": 0.0,
+          "err_recall_adj": 0.0,
+          "false_reject": 0.0
+        },
+        "coarse_few": {
+          "n": 303,
+          "answered": 35,
+          "abstained": 268,
+          "coverage": 0.11551155115511551,
+          "sel_acc": 1.0,
+          "sel_acc_adj": 1.0,
+          "kept_errors": 0,
+          "kept_errors_adj": 0,
+          "total_errors": 3,
+          "total_errors_adj": 3,
+          "err_recall": 1.0,
+          "err_recall_adj": 1.0,
+          "false_reject": 0.8833333333333333
+        },
+        "r1_auto": {
+          "n": 303,
+          "answered": 260,
+          "abstained": 43,
+          "coverage": 0.858085808580858,
+          "sel_acc": 0.9884615384615385,
+          "sel_acc_adj": 0.9884615384615385,
+          "kept_errors": 3,
+          "kept_errors_adj": 3,
+          "total_errors": 3,
+          "total_errors_adj": 3,
+          "err_recall": 0.0,
+          "err_recall_adj": 0.0,
+          "false_reject": 0.14333333333333334
+        },
+        "r1_auto_row": {
+          "n": 303,
+          "answered": 252,
+          "abstained": 51,
+          "coverage": 0.8316831683168316,
+          "sel_acc": 1.0,
+          "sel_acc_adj": 1.0,
+          "kept_errors": 0,
+          "kept_errors_adj": 0,
+          "total_errors": 3,
+          "total_errors_adj": 3,
+          "err_recall": 1.0,
+          "err_recall_adj": 1.0,
+          "false_reject": 0.16
+        }
+      }
+    },
+    "all": {
+      "weak": {
+        "always": {
+          "n": 3039,
+          "answered": 3039,
+          "abstained": 0,
+          "coverage": 1.0,
+          "sel_acc": 0.953932214544258,
+          "sel_acc_adj": 0.9588680487002303,
+          "kept_errors": 140,
+          "kept_errors_adj": 125,
+          "total_errors": 140,
+          "total_errors_adj": 125,
+          "err_recall": 0.0,
+          "err_recall_adj": 0.0,
+          "false_reject": 0.0
+        },
+        "llm_self": {
+          "n": 3039,
+          "answered": 3027,
+          "abstained": 12,
+          "coverage": 0.9960513326752222,
+          "sel_acc": 0.9577139081598943,
+          "sel_acc_adj": 0.9626693095474067,
+          "kept_errors": 128,
+          "kept_errors_adj": 113,
+          "total_errors": 140,
+          "total_errors_adj": 125,
+          "err_recall": 0.08571428571428572,
+          "err_recall_adj": 0.096,
+          "false_reject": 0.0
+        },
+        "coarse_few": {
+          "n": 3039,
+          "answered": 660,
+          "abstained": 2379,
+          "coverage": 0.21717670286278382,
+          "sel_acc": 0.9878787878787879,
+          "sel_acc_adj": 0.9878787878787879,
+          "kept_errors": 8,
+          "kept_errors_adj": 8,
+          "total_errors": 140,
+          "total_errors_adj": 125,
+          "err_recall": 0.9428571428571428,
+          "err_recall_adj": 0.936,
+          "false_reject": 0.775094860296654
+        },
+        "r1_auto": {
+          "n": 3039,
+          "answered": 2694,
+          "abstained": 345,
+          "coverage": 0.8864758144126358,
+          "sel_acc": 0.9855233853006682,
+          "sel_acc_adj": 0.9910913140311804,
+          "kept_errors": 39,
+          "kept_errors_adj": 24,
+          "total_errors": 140,
+          "total_errors_adj": 125,
+          "err_recall": 0.7214285714285714,
+          "err_recall_adj": 0.808,
+          "false_reject": 0.08416695412211107
+        },
+        "r1_auto_row": {
+          "n": 3039,
+          "answered": 2655,
+          "abstained": 384,
+          "coverage": 0.8736426456071076,
+          "sel_acc": 0.9943502824858758,
+          "sel_acc_adj": 1.0,
+          "kept_errors": 15,
+          "kept_errors_adj": 0,
+          "total_errors": 140,
+          "total_errors_adj": 125,
+          "err_recall": 0.8928571428571429,
+          "err_recall_adj": 1.0,
+          "false_reject": 0.08934115212142119
+        }
+      },
+      "strong": {
+        "always": {
+          "n": 1013,
+          "answered": 1013,
+          "abstained": 0,
+          "coverage": 1.0,
+          "sel_acc": 0.9921026653504442,
+          "sel_acc_adj": 0.9921026653504442,
+          "kept_errors": 8,
+          "kept_errors_adj": 8,
+          "total_errors": 8,
+          "total_errors_adj": 8,
+          "err_recall": 0.0,
+          "err_recall_adj": 0.0,
+          "false_reject": 0.0
+        },
+        "llm_self": {
+          "n": 1013,
+          "answered": 1008,
+          "abstained": 5,
+          "coverage": 0.9950641658440277,
+          "sel_acc": 0.9970238095238095,
+          "sel_acc_adj": 0.9970238095238095,
+          "kept_errors": 3,
+          "kept_errors_adj": 3,
+          "total_errors": 8,
+          "total_errors_adj": 8,
+          "err_recall": 0.625,
+          "err_recall_adj": 0.625,
+          "false_reject": 0.0
+        },
+        "coarse_few": {
+          "n": 1013,
+          "answered": 220,
+          "abstained": 793,
+          "coverage": 0.21717670286278382,
+          "sel_acc": 1.0,
+          "sel_acc_adj": 1.0,
+          "kept_errors": 0,
+          "kept_errors_adj": 0,
+          "total_errors": 8,
+          "total_errors_adj": 8,
+          "err_recall": 1.0,
+          "err_recall_adj": 1.0,
+          "false_reject": 0.7810945273631841
+        },
+        "r1_auto": {
+          "n": 1013,
+          "answered": 898,
+          "abstained": 115,
+          "coverage": 0.8864758144126358,
+          "sel_acc": 0.9966592427616926,
+          "sel_acc_adj": 0.9966592427616926,
+          "kept_errors": 3,
+          "kept_errors_adj": 3,
+          "total_errors": 8,
+          "total_errors_adj": 8,
+          "err_recall": 0.625,
+          "err_recall_adj": 0.625,
+          "false_reject": 0.10945273631840796
+        },
+        "r1_auto_row": {
+          "n": 1013,
+          "answered": 885,
+          "abstained": 128,
+          "coverage": 0.8736426456071076,
+          "sel_acc": 1.0,
+          "sel_acc_adj": 1.0,
+          "kept_errors": 0,
+          "kept_errors_adj": 0,
+          "total_errors": 8,
+          "total_errors_adj": 8,
+          "err_recall": 1.0,
+          "err_recall_adj": 1.0,
+          "false_reject": 0.11940298507462686
+        }
+      }
+    }
+  },
+  "per_table_weak": {
+    "T06": {
+      "split": "dev",
+      "page": 6,
+      "name": "General services (1)",
+      "n_cells": 75,
+      "abstained_cells": 0,
+      "base_acc": 0.9333333333333333,
+      "r1_auto_acc": 0.9333333333333333,
+      "r1_auto_row_acc": 0.9333333333333333,
+      "kept_errors_adj": 0,
+      "reasons": []
+    },
+    "T08": {
+      "split": "dev",
+      "page": 8,
+      "name": "Overseas account opening",
+      "n_cells": 10,
+      "abstained_cells": 0,
+      "base_acc": 1.0,
+      "r1_auto_acc": 1.0,
+      "r1_auto_row_acc": 1.0,
+      "kept_errors_adj": 0,
+      "reasons": []
+    },
+    "T09": {
+      "split": "dev",
+      "page": 9,
+      "name": "Deposit account services",
+      "n_cells": 110,
+      "abstained_cells": 6,
+      "base_acc": 1.0,
+      "r1_auto_acc": 1.0,
+      "r1_auto_row_acc": 1.0,
+      "kept_errors_adj": 0,
+      "reasons": [
+        "auto_unlined_multi"
+      ]
+    },
+    "T10": {
+      "split": "dev",
+      "page": 10,
+      "name": "autoPay",
+      "n_cells": 15,
+      "abstained_cells": 5,
+      "base_acc": 0.6666666666666666,
+      "r1_auto_acc": 1.0,
+      "r1_auto_row_acc": 1.0,
+      "kept_errors_adj": 0,
+      "reasons": [
+        "auto_foot"
+      ]
+    },
+    "T11": {
+      "split": "dev",
+      "page": 11,
+      "name": "Outward remittance",
+      "n_cells": 45,
+      "abstained_cells": 25,
+      "base_acc": 0.7333333333333333,
+      "r1_auto_acc": 1.0,
+      "r1_auto_row_acc": 1.0,
+      "kept_errors_adj": 0,
+      "reasons": [
+        "auto_hole",
+        "auto_row_shift"
+      ]
+    },
+    "T13": {
+      "split": "dev",
+      "page": 13,
+      "name": "Mortgage services",
+      "n_cells": 85,
+      "abstained_cells": 5,
+      "base_acc": 0.9411764705882353,
+      "r1_auto_acc": 1.0,
+      "r1_auto_row_acc": 1.0,
+      "kept_errors_adj": 0,
+      "reasons": [
+        "auto_hole"
+      ]
+    },
+    "T14": {
+      "split": "dev",
+      "page": 14,
+      "name": "Integrated account low balance fee",
+      "n_cells": 7,
+      "abstained_cells": 0,
+      "base_acc": 1.0,
+      "r1_auto_acc": 1.0,
+      "r1_auto_row_acc": 1.0,
+      "kept_errors_adj": 0,
+      "reasons": []
+    },
+    "T15": {
+      "split": "dev",
+      "page": 15,
+      "name": "Overdraft",
+      "n_cells": 25,
+      "abstained_cells": 24,
+      "base_acc": 0.8133333333333334,
+      "r1_auto_acc": 1.0,
+      "r1_auto_row_acc": 1.0,
+      "kept_errors_adj": 0,
+      "reasons": [
+        "auto_glued",
+        "auto_glued+auto_unlined_multi",
+        "auto_unlined_multi"
+      ]
+    },
+    "T16": {
+      "split": "dev",
+      "page": 16,
+      "name": "Credit cards",
+      "n_cells": 288,
+      "abstained_cells": 12,
+      "base_acc": 1.0,
+      "r1_auto_acc": 1.0,
+      "r1_auto_row_acc": 1.0,
+      "kept_errors_adj": 0,
+      "reasons": [
+        "auto_glued"
+      ]
+    },
+    "T17": {
+      "split": "dev",
+      "page": 17,
+      "name": "ATM cards",
+      "n_cells": 50,
+      "abstained_cells": 0,
+      "base_acc": 1.0,
+      "r1_auto_acc": 1.0,
+      "r1_auto_row_acc": 1.0,
+      "kept_errors_adj": 0,
+      "reasons": []
+    },
+    "H03": {
+      "split": "heldout",
+      "page": 3,
+      "name": "Self-service channels",
+      "n_cells": 100,
+      "abstained_cells": 30,
+      "base_acc": 1.0,
+      "r1_auto_acc": 1.0,
+      "r1_auto_row_acc": 1.0,
+      "kept_errors_adj": 0,
+      "reasons": [
+        "auto_foot",
+        "auto_hole",
+        "auto_hole+auto_foot"
+      ]
+    },
+    "H07": {
+      "split": "heldout",
+      "page": 7,
+      "name": "General services (2)",
+      "n_cells": 75,
+      "abstained_cells": 0,
+      "base_acc": 1.0,
+      "r1_auto_acc": 1.0,
+      "r1_auto_row_acc": 1.0,
+      "kept_errors_adj": 0,
+      "reasons": []
+    },
+    "H08a": {
+      "split": "heldout",
+      "page": 8,
+      "name": "Emergency encashment services",
+      "n_cells": 5,
+      "abstained_cells": 0,
+      "base_acc": 1.0,
+      "r1_auto_acc": 1.0,
+      "r1_auto_row_acc": 1.0,
+      "kept_errors_adj": 0,
+      "reasons": []
+    },
+    "H10b": {
+      "split": "heldout",
+      "page": 10,
+      "name": "Inward payments",
+      "n_cells": 30,
+      "abstained_cells": 0,
+      "base_acc": 1.0,
+      "r1_auto_acc": 1.0,
+      "r1_auto_row_acc": 1.0,
+      "kept_errors_adj": 0,
+      "reasons": []
+    },
+    "H11b": {
+      "split": "heldout",
+      "page": 11,
+      "name": "Global Transfers",
+      "n_cells": 5,
+      "abstained_cells": 0,
+      "base_acc": 1.0,
+      "r1_auto_acc": 1.0,
+      "r1_auto_row_acc": 1.0,
+      "kept_errors_adj": 0,
+      "reasons": []
+    },
+    "H12": {
+      "split": "heldout",
+      "page": 12,
+      "name": "Interbank fund transfers (RTGS / FPS)",
+      "n_cells": 50,
+      "abstained_cells": 15,
+      "base_acc": 0.7,
+      "r1_auto_acc": 0.813953488372093,
+      "r1_auto_row_acc": 1.0,
+      "kept_errors_adj": 0,
+      "reasons": [
+        "auto_hole",
+        "auto_row_shift"
+      ]
+    },
+    "H12p": {
+      "split": "heldout",
+      "page": 12,
+      "name": "PayMe from HSBC",
+      "n_cells": 6,
+      "abstained_cells": 6,
+      "base_acc": 1.0,
+      "r1_auto_acc": 1.0,
+      "r1_auto_row_acc": 1.0,
+      "kept_errors_adj": 0,
+      "reasons": [
+        "auto_hole"
+      ]
+    },
+    "H18": {
+      "split": "heldout",
+      "page": 18,
+      "name": "Mastercard Debit Card",
+      "n_cells": 32,
+      "abstained_cells": 0,
+      "base_acc": 1.0,
+      "r1_auto_acc": 1.0,
+      "r1_auto_row_acc": 1.0,
+      "kept_errors_adj": 0,
+      "reasons": []
+    }
+  },
+  "fallbacks": {
+    "T09": {
+      "row": "Cheque-book delivery (per cheque-book) > By ordinary mail",
+      "column": "Hong Kong dollar / Savings",
+      "gold": "N/A",
+      "reason": "auto_unlined_multi",
+      "image": "img/fallbacks/T09_fallback.png"
+    },
+    "T10": {
+      "row": "To set up or amend each autoPay instruction > Via paper form",
+      "column": "Charge / Personal Customer",
+      "gold": "HK$30",
+      "reason": "auto_foot",
+      "image": "img/fallbacks/T10_fallback.png"
+    },
+    "T11": {
+      "row": "Global payments debited from an account with HSBC > Each transfer > Via HSBC Internet Banking/HSBC Mobile Banking > Renminbi telegraphic transfer to HSBC Group/branches in mainland China",
+      "column": "Charge / Personal Customer",
+      "gold": "Waived",
+      "reason": "auto_hole",
+      "image": "img/fallbacks/T11_fallback.png"
+    },
+    "T13": {
+      "row": "Late charge",
+      "column": "Charge / Personal Customer",
+      "gold": "HK$380",
+      "reason": "auto_hole",
+      "image": "img/fallbacks/T13_fallback.png"
+    },
+    "T15": {
+      "row": "Service Fee",
+      "column": "HSBC One and Personal Integrated Account / Clean Credit",
+      "gold": "Monthly Fee: pro-rated on HK$50 based on utilisation % of the credit limit in the previous month, maximum HK$50",
+      "reason": "auto_unlined_multi",
+      "image": "img/fallbacks/T15_fallback.png"
+    },
+    "T16": {
+      "row": "Cash advance fee > Over-the-counter advances (per transaction)",
+      "column": "Charge / HSBC Premier Mastercard Credit Card",
+      "gold": "Handling fee of 1% on the cash advance amount (minimum HK$120)",
+      "reason": "auto_glued",
+      "image": "img/fallbacks/T16_fallback.png"
+    },
+    "H03": {
+      "row": "Deposit",
+      "column": "HSBC Internet Banking",
+      "gold": "(blank)",
+      "reason": "auto_hole",
+      "image": "img/fallbacks/H03_fallback.png"
+    },
+    "H12": {
+      "row": "Payment through Real Time Gross Settlement (RTGS) > Each real time outward RTGS payment to the credit of an account held with other local banks > Via HSBC Internet Banking",
+      "column": "Charge / Personal Customer",
+      "gold": "Waived",
+      "reason": "auto_row_shift",
+      "image": "img/fallbacks/H12_fallback.png"
+    },
+    "H12p": {
+      "row": "Credit Card/ Bank Account Top-Up > HSBC Credit Card/ Bank Account",
+      "column": "Charge",
+      "gold": "Free",
+      "reason": "auto_hole",
+      "image": "img/fallbacks/H12p_fallback.png"
+    }
+  }
+}

@@ -1,0 +1,49 @@
+                                                                                                                    
+                                                                             Payment services • Interbank funds transfer/PayMe from HSBC
+                                                                                                                    
+      C4. Interbank fund transfers                                                                                  
+                                                                                                                    
+      Item                                                              Charge                                      
+                                                 Personal Customer Personal Integrated Account HSBC One HSBC Premier HSBC Jade
+     Payment through Real Time Gross Settlement (RTGS) *                                                            
+     Each real time outward RTGS payment to the credit of an account held with other local banks~                   
+     • Via HSBC Internet Banking                            Waived§                        Waived§                  
+     • Via HSBC Mobile Banking                              Waived§                        Waived§                  
+     • Via HSBC branches                                   HK$200§             HK$180§     HK$160§     HK$100§      
+     Additional fee for handling instructions not using Bank’s standard form or instructions submitted              
+                                                            HK$150                         HK$150                   
+     by facsimile (where accepted by the Bank)                                                                      
+     Each real time outward RTGS payment amendment/enquiry/cancellation±/returned HK$250 plus any additional charges levied
+                                                                              HK$250 plus any additional charges levied by the beneficiary bank
+                                                        by the beneficiary bank                                     
+     Each inward payment credited to an account with HSBC^ Waived^                         Waived^                  
+     Payment through Faster Payment System (FPS)                                                                    
+     Each Hong Kong dollar/Renminbi outward payment to the credit of an account held with other                     
+     Participants@                                                                                                  
+     • Via HSBC Internet Banking                            Waived                         Waived                   
+20   • Via HSBC Mobile Banking                              Waived                         Waived                   
+     Each outward FPS payment cancellation request to other Participants@ Our hand c li h n a g r g c e h s a r l g ev e i e w d i l b l b y e o w th a e i r v e P d ar p ti l c u ip s a a n n t y s @ a d ditional Our handling charge will be waive P d ar p ti l c u ip s a a n n t y s @ a d ditional charges levied by other
+     Each inward payment from other Participants@ and credited to an account with HSBC Waived Waived                
+      C5. PayMe from HSBC                                                                                           
+      Item                          Charge                                                                          
+     Credit Card/ Bank Account Top-Up#                                                                              
+     • HSBC Credit Card/ Bank Account Free                                                                          
+     • Non-HSBC Credit Card/ Bank Account Free                                                                      
+     P2P Payment#                   Free                                                                            
+     Bank Account Fund out#                                                                                         
+     • HSBC bank account            Free                                                                            
+     • Non-HSBC bank account        Free                                                                            
+     Payments to Businesses using PayMe for Business                                                               21
+     • PayMe Account                Free                                                                            
+       Funds transferred through RTGS will normally be credited to the beneficiary’s account on the transfer date.  
+     ~ Execution of a standing instruction for RTGS payment is charged based on tariff applied to a single RTGS payment instruction via Internet Banking/ Mobile Banking.
+     § For payments to a beneficiary bank which the Bank cannot effect as RTGS payment, we will transfer via telegraphic transfer and the corresponding tariff will apply.
+     ± Our handling charge of HK$250 will be waived.                                                                
+     * If you instruct us to make a payment from your account by RTGS, which if executed by us, would either cause your account to go overdrawn or over an existing overdraft limit, we will reject your instruction.
+     ^ Not applicable to the charges option selected to “our”.                                                      
+     @ Participant means a participant of FPS which may be a bank or other financial institution, a retail payment system operator, a licensed stored value facility, or any other person accepted by Hong Kong Interbank Clearing Limited as a participant of FPS from time to time.
+     # Credit Card/ Bank Account Top-Up limits, P2P Payment limits and Bank Account Fund Out limits can be accessed through PayMe website.
+     Note:                                                                                                          
+     1. Please note that some beneficiary banks may impose additional charges. At the beneficiary banks’ discretion, the charge may be deducted from the payment amount. These charges may be deducted from the payment amount or from the remitter’s account regardless of the
+       charges option.                                                                                              
+     2. Additional charges may be levied by other banks where incorrect, incomplete or unclear information is provided by customers in the instructions.

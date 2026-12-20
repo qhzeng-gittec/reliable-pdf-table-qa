@@ -1,0 +1,3768 @@
+{
+  "strong": {
+    "camelot_stream": {
+      "tables": {
+        "T06": {
+          "mean": 73.0,
+          "min": 73,
+          "max": 73,
+          "total": 75,
+          "n": 1
+        },
+        "T08": {
+          "mean": 8.0,
+          "min": 8,
+          "max": 8,
+          "total": 10,
+          "n": 1
+        },
+        "T09": {
+          "mean": 110.0,
+          "min": 110,
+          "max": 110,
+          "total": 110,
+          "n": 1
+        },
+        "T10": {
+          "mean": 15.0,
+          "min": 15,
+          "max": 15,
+          "total": 15,
+          "n": 1
+        },
+        "T11": {
+          "mean": 39.0,
+          "min": 39,
+          "max": 39,
+          "total": 45,
+          "n": 1
+        },
+        "T13": {
+          "mean": 80.0,
+          "min": 80,
+          "max": 80,
+          "total": 85,
+          "n": 1
+        },
+        "T14": {
+          "mean": 7.0,
+          "min": 7,
+          "max": 7,
+          "total": 7,
+          "n": 1
+        },
+        "T15": {
+          "mean": 25.0,
+          "min": 25,
+          "max": 25,
+          "total": 25,
+          "n": 1
+        },
+        "T16": {
+          "mean": 276.0,
+          "min": 276,
+          "max": 276,
+          "total": 288,
+          "n": 1
+        },
+        "T17": {
+          "mean": 45.0,
+          "min": 45,
+          "max": 45,
+          "total": 50,
+          "n": 1
+        }
+      },
+      "reps": 1,
+      "complete_reps": 1,
+      "total_mean": 678.0,
+      "total_cells": 710,
+      "total_min": 678,
+      "total_max": 678,
+      "errors_per_rep": {
+        "row_shift": 2.0,
+        "col_shift": 7.0,
+        "unknown": 23.0
+      },
+      "input_tokens_per_rep": 167598.0
+    },
+    "docling_html": {
+      "tables": {
+        "T06": {
+          "mean": 72.0,
+          "min": 72,
+          "max": 72,
+          "total": 75,
+          "n": 1
+        },
+        "T08": {
+          "mean": 6.0,
+          "min": 6,
+          "max": 6,
+          "total": 10,
+          "n": 1
+        },
+        "T09": {
+          "mean": 110.0,
+          "min": 110,
+          "max": 110,
+          "total": 110,
+          "n": 1
+        },
+        "T10": {
+          "mean": 6.0,
+          "min": 6,
+          "max": 6,
+          "total": 15,
+          "n": 1
+        },
+        "T11": {
+          "mean": 45.0,
+          "min": 45,
+          "max": 45,
+          "total": 45,
+          "n": 1
+        },
+        "T13": {
+          "mean": 51.0,
+          "min": 51,
+          "max": 51,
+          "total": 85,
+          "n": 1
+        },
+        "T14": {
+          "mean": 7.0,
+          "min": 7,
+          "max": 7,
+          "total": 7,
+          "n": 1
+        },
+        "T15": {
+          "mean": 25.0,
+          "min": 25,
+          "max": 25,
+          "total": 25,
+          "n": 1
+        },
+        "T16": {
+          "mean": 288.0,
+          "min": 288,
+          "max": 288,
+          "total": 288,
+          "n": 1
+        },
+        "T17": {
+          "mean": 50.0,
+          "min": 50,
+          "max": 50,
+          "total": 50,
+          "n": 1
+        }
+      },
+      "reps": 1,
+      "complete_reps": 1,
+      "total_mean": 660.0,
+      "total_cells": 710,
+      "total_min": 660,
+      "total_max": 660,
+      "errors_per_rep": {
+        "unknown": 48.0,
+        "wrong": 2.0
+      },
+      "input_tokens_per_rep": 171140.0
+    },
+    "docling_html__md_expanded": {
+      "tables": {
+        "T06": {
+          "mean": 56.0,
+          "min": 56,
+          "max": 56,
+          "total": 75,
+          "n": 1
+        },
+        "T08": {
+          "mean": 10.0,
+          "min": 10,
+          "max": 10,
+          "total": 10,
+          "n": 1
+        },
+        "T09": {
+          "mean": 110.0,
+          "min": 110,
+          "max": 110,
+          "total": 110,
+          "n": 1
+        },
+        "T10": {
+          "mean": 15.0,
+          "min": 15,
+          "max": 15,
+          "total": 15,
+          "n": 1
+        },
+        "T11": {
+          "mean": 45.0,
+          "min": 45,
+          "max": 45,
+          "total": 45,
+          "n": 1
+        },
+        "T13": {
+          "mean": 51.0,
+          "min": 51,
+          "max": 51,
+          "total": 85,
+          "n": 1
+        },
+        "T14": {
+          "mean": 7.0,
+          "min": 7,
+          "max": 7,
+          "total": 7,
+          "n": 1
+        },
+        "T15": {
+          "mean": 25.0,
+          "min": 25,
+          "max": 25,
+          "total": 25,
+          "n": 1
+        },
+        "T16": {
+          "mean": 288.0,
+          "min": 288,
+          "max": 288,
+          "total": 288,
+          "n": 1
+        },
+        "T17": {
+          "mean": 50.0,
+          "min": 50,
+          "max": 50,
+          "total": 50,
+          "n": 1
+        }
+      },
+      "reps": 1,
+      "complete_reps": 1,
+      "total_mean": 657.0,
+      "total_cells": 710,
+      "total_min": 657,
+      "total_max": 657,
+      "errors_per_rep": {
+        "unknown": 52.0,
+        "wrong": 1.0
+      },
+      "input_tokens_per_rep": 171362.0
+    },
+    "docling_html__md_first": {
+      "tables": {
+        "T06": {
+          "mean": 73.0,
+          "min": 73,
+          "max": 73,
+          "total": 75,
+          "n": 1
+        },
+        "T08": {
+          "mean": 10.0,
+          "min": 10,
+          "max": 10,
+          "total": 10,
+          "n": 1
+        },
+        "T09": {
+          "mean": 110.0,
+          "min": 110,
+          "max": 110,
+          "total": 110,
+          "n": 1
+        },
+        "T10": {
+          "mean": 15.0,
+          "min": 15,
+          "max": 15,
+          "total": 15,
+          "n": 1
+        },
+        "T11": {
+          "mean": 45.0,
+          "min": 45,
+          "max": 45,
+          "total": 45,
+          "n": 1
+        },
+        "T13": {
+          "mean": 85.0,
+          "min": 85,
+          "max": 85,
+          "total": 85,
+          "n": 1
+        },
+        "T14": {
+          "mean": 7.0,
+          "min": 7,
+          "max": 7,
+          "total": 7,
+          "n": 1
+        },
+        "T15": {
+          "mean": 25.0,
+          "min": 25,
+          "max": 25,
+          "total": 25,
+          "n": 1
+        },
+        "T16": {
+          "mean": 288.0,
+          "min": 288,
+          "max": 288,
+          "total": 288,
+          "n": 1
+        },
+        "T17": {
+          "mean": 50.0,
+          "min": 50,
+          "max": 50,
+          "total": 50,
+          "n": 1
+        }
+      },
+      "reps": 1,
+      "complete_reps": 1,
+      "total_mean": 708.0,
+      "total_cells": 710,
+      "total_min": 708,
+      "total_max": 708,
+      "errors_per_rep": {
+        "wrong": 2.0
+      },
+      "input_tokens_per_rep": 167514.0
+    },
+    "docling_md": {
+      "tables": {
+        "T06": {
+          "mean": 56.0,
+          "min": 56,
+          "max": 56,
+          "total": 75,
+          "n": 1
+        },
+        "T08": {
+          "mean": 10.0,
+          "min": 10,
+          "max": 10,
+          "total": 10,
+          "n": 1
+        },
+        "T09": {
+          "mean": 110.0,
+          "min": 110,
+          "max": 110,
+          "total": 110,
+          "n": 1
+        },
+        "T10": {
+          "mean": 6.0,
+          "min": 6,
+          "max": 6,
+          "total": 15,
+          "n": 1
+        },
+        "T11": {
+          "mean": 45.0,
+          "min": 45,
+          "max": 45,
+          "total": 45,
+          "n": 1
+        },
+        "T13": {
+          "mean": 85.0,
+          "min": 85,
+          "max": 85,
+          "total": 85,
+          "n": 1
+        },
+        "T14": {
+          "mean": 7.0,
+          "min": 7,
+          "max": 7,
+          "total": 7,
+          "n": 1
+        },
+        "T15": {
+          "mean": 25.0,
+          "min": 25,
+          "max": 25,
+          "total": 25,
+          "n": 1
+        },
+        "T16": {
+          "mean": 288.0,
+          "min": 288,
+          "max": 288,
+          "total": 288,
+          "n": 1
+        },
+        "T17": {
+          "mean": 50.0,
+          "min": 50,
+          "max": 50,
+          "total": 50,
+          "n": 1
+        }
+      },
+      "reps": 1,
+      "complete_reps": 1,
+      "total_mean": 682.0,
+      "total_cells": 710,
+      "total_min": 682,
+      "total_max": 682,
+      "errors_per_rep": {
+        "unknown": 27.0,
+        "wrong": 1.0
+      },
+      "input_tokens_per_rep": 170404.0
+    },
+    "marker_md": {
+      "tables": {
+        "T06": {
+          "mean": 70.0,
+          "min": 70,
+          "max": 70,
+          "total": 75,
+          "n": 1
+        },
+        "T08": {
+          "mean": 10.0,
+          "min": 10,
+          "max": 10,
+          "total": 10,
+          "n": 1
+        },
+        "T09": {
+          "mean": 110.0,
+          "min": 110,
+          "max": 110,
+          "total": 110,
+          "n": 1
+        },
+        "T10": {
+          "mean": 15.0,
+          "min": 15,
+          "max": 15,
+          "total": 15,
+          "n": 1
+        },
+        "T11": {
+          "mean": 42.0,
+          "min": 42,
+          "max": 42,
+          "total": 45,
+          "n": 1
+        },
+        "T13": {
+          "mean": 80.0,
+          "min": 80,
+          "max": 80,
+          "total": 85,
+          "n": 1
+        },
+        "T14": {
+          "mean": 7.0,
+          "min": 7,
+          "max": 7,
+          "total": 7,
+          "n": 1
+        },
+        "T15": {
+          "mean": 25.0,
+          "min": 25,
+          "max": 25,
+          "total": 25,
+          "n": 1
+        },
+        "T16": {
+          "mean": 287.0,
+          "min": 287,
+          "max": 287,
+          "total": 288,
+          "n": 1
+        },
+        "T17": {
+          "mean": 50.0,
+          "min": 50,
+          "max": 50,
+          "total": 50,
+          "n": 1
+        }
+      },
+      "reps": 1,
+      "complete_reps": 1,
+      "total_mean": 696.0,
+      "total_cells": 710,
+      "total_min": 696,
+      "total_max": 696,
+      "errors_per_rep": {
+        "unknown": 5.0,
+        "col_shift": 8.0,
+        "row_shift": 1.0
+      },
+      "input_tokens_per_rep": 166607.0
+    },
+    "mineru_flash": {
+      "tables": {
+        "T06": {
+          "mean": 59.0,
+          "min": 59,
+          "max": 59,
+          "total": 75,
+          "n": 1
+        },
+        "T08": {
+          "mean": 10.0,
+          "min": 10,
+          "max": 10,
+          "total": 10,
+          "n": 1
+        },
+        "T09": {
+          "mean": 110.0,
+          "min": 110,
+          "max": 110,
+          "total": 110,
+          "n": 1
+        },
+        "T10": {
+          "mean": 15.0,
+          "min": 15,
+          "max": 15,
+          "total": 15,
+          "n": 1
+        },
+        "T11": {
+          "mean": 39.0,
+          "min": 39,
+          "max": 39,
+          "total": 45,
+          "n": 1
+        },
+        "T13": {
+          "mean": 80.0,
+          "min": 80,
+          "max": 80,
+          "total": 85,
+          "n": 1
+        },
+        "T14": {
+          "mean": 7.0,
+          "min": 7,
+          "max": 7,
+          "total": 7,
+          "n": 1
+        },
+        "T15": {
+          "mean": 22.0,
+          "min": 22,
+          "max": 22,
+          "total": 25,
+          "n": 1
+        },
+        "T16": {
+          "mean": 288.0,
+          "min": 288,
+          "max": 288,
+          "total": 288,
+          "n": 1
+        },
+        "T17": {
+          "mean": 47.0,
+          "min": 47,
+          "max": 47,
+          "total": 50,
+          "n": 1
+        }
+      },
+      "reps": 1,
+      "complete_reps": 1,
+      "total_mean": 677.0,
+      "total_cells": 710,
+      "total_min": 677,
+      "total_max": 677,
+      "errors_per_rep": {
+        "unknown": 25.0,
+        "col_shift": 6.0,
+        "row_shift": 2.0
+      },
+      "input_tokens_per_rep": 183111.0
+    },
+    "mineru_standard": {
+      "tables": {
+        "T06": {
+          "mean": 70.0,
+          "min": 70,
+          "max": 70,
+          "total": 75,
+          "n": 1
+        },
+        "T08": {
+          "mean": 10.0,
+          "min": 10,
+          "max": 10,
+          "total": 10,
+          "n": 1
+        },
+        "T09": {
+          "mean": 110.0,
+          "min": 110,
+          "max": 110,
+          "total": 110,
+          "n": 1
+        },
+        "T10": {
+          "mean": 15.0,
+          "min": 15,
+          "max": 15,
+          "total": 15,
+          "n": 1
+        },
+        "T11": {
+          "mean": 25.0,
+          "min": 25,
+          "max": 25,
+          "total": 45,
+          "n": 1
+        },
+        "T13": {
+          "mean": 80.0,
+          "min": 80,
+          "max": 80,
+          "total": 85,
+          "n": 1
+        },
+        "T14": {
+          "mean": 7.0,
+          "min": 7,
+          "max": 7,
+          "total": 7,
+          "n": 1
+        },
+        "T15": {
+          "mean": 23.0,
+          "min": 23,
+          "max": 23,
+          "total": 25,
+          "n": 1
+        },
+        "T16": {
+          "mean": 288.0,
+          "min": 288,
+          "max": 288,
+          "total": 288,
+          "n": 1
+        },
+        "T17": {
+          "mean": 50.0,
+          "min": 50,
+          "max": 50,
+          "total": 50,
+          "n": 1
+        }
+      },
+      "reps": 1,
+      "complete_reps": 1,
+      "total_mean": 678.0,
+      "total_cells": 710,
+      "total_min": 678,
+      "total_max": 678,
+      "errors_per_rep": {
+        "wrong": 5.0,
+        "unknown": 27.0
+      },
+      "input_tokens_per_rep": 168767.0
+    },
+    "mineru_standard__md_expanded": {
+      "tables": {
+        "T06": {
+          "mean": 75.0,
+          "min": 75,
+          "max": 75,
+          "total": 75,
+          "n": 1
+        },
+        "T08": {
+          "mean": 10.0,
+          "min": 10,
+          "max": 10,
+          "total": 10,
+          "n": 1
+        },
+        "T09": {
+          "mean": 110.0,
+          "min": 110,
+          "max": 110,
+          "total": 110,
+          "n": 1
+        },
+        "T10": {
+          "mean": 15.0,
+          "min": 15,
+          "max": 15,
+          "total": 15,
+          "n": 1
+        },
+        "T11": {
+          "mean": 45.0,
+          "min": 45,
+          "max": 45,
+          "total": 45,
+          "n": 1
+        },
+        "T13": {
+          "mean": 80.0,
+          "min": 80,
+          "max": 80,
+          "total": 85,
+          "n": 1
+        },
+        "T14": {
+          "mean": 7.0,
+          "min": 7,
+          "max": 7,
+          "total": 7,
+          "n": 1
+        },
+        "T15": {
+          "mean": 23.0,
+          "min": 23,
+          "max": 23,
+          "total": 25,
+          "n": 1
+        },
+        "T16": {
+          "mean": 288.0,
+          "min": 288,
+          "max": 288,
+          "total": 288,
+          "n": 1
+        },
+        "T17": {
+          "mean": 50.0,
+          "min": 50,
+          "max": 50,
+          "total": 50,
+          "n": 1
+        }
+      },
+      "reps": 1,
+      "complete_reps": 1,
+      "total_mean": 703.0,
+      "total_cells": 710,
+      "total_min": 703,
+      "total_max": 703,
+      "errors_per_rep": {
+        "unknown": 7.0
+      },
+      "input_tokens_per_rep": 173021.0
+    },
+    "paddle_html": {
+      "tables": {
+        "T06": {
+          "mean": 39.0,
+          "min": 39,
+          "max": 39,
+          "total": 75,
+          "n": 1
+        },
+        "T08": {
+          "mean": 10.0,
+          "min": 10,
+          "max": 10,
+          "total": 10,
+          "n": 1
+        },
+        "T09": {
+          "mean": 110.0,
+          "min": 110,
+          "max": 110,
+          "total": 110,
+          "n": 1
+        },
+        "T10": {
+          "mean": 8.0,
+          "min": 8,
+          "max": 8,
+          "total": 15,
+          "n": 1
+        },
+        "T11": {
+          "mean": 39.0,
+          "min": 39,
+          "max": 39,
+          "total": 45,
+          "n": 1
+        },
+        "T13": {
+          "mean": 34.0,
+          "min": 34,
+          "max": 34,
+          "total": 85,
+          "n": 1
+        },
+        "T14": {
+          "mean": 5.0,
+          "min": 5,
+          "max": 5,
+          "total": 7,
+          "n": 1
+        },
+        "T15": {
+          "mean": 20.0,
+          "min": 20,
+          "max": 20,
+          "total": 25,
+          "n": 1
+        },
+        "T16": {
+          "mean": 128.0,
+          "min": 128,
+          "max": 128,
+          "total": 288,
+          "n": 1
+        },
+        "T17": {
+          "mean": 35.0,
+          "min": 35,
+          "max": 35,
+          "total": 50,
+          "n": 1
+        }
+      },
+      "reps": 1,
+      "complete_reps": 1,
+      "total_mean": 428.0,
+      "total_cells": 710,
+      "total_min": 428,
+      "total_max": 428,
+      "errors_per_rep": {
+        "col_shift": 27.0,
+        "unknown": 246.0,
+        "wrong": 9.0
+      },
+      "input_tokens_per_rep": 182614.0
+    },
+    "paddle_html__md_expanded": {
+      "tables": {
+        "T06": {
+          "mean": 40.0,
+          "min": 40,
+          "max": 40,
+          "total": 75,
+          "n": 1
+        },
+        "T08": {
+          "mean": 10.0,
+          "min": 10,
+          "max": 10,
+          "total": 10,
+          "n": 1
+        },
+        "T09": {
+          "mean": 110.0,
+          "min": 110,
+          "max": 110,
+          "total": 110,
+          "n": 1
+        },
+        "T10": {
+          "mean": 8.0,
+          "min": 8,
+          "max": 8,
+          "total": 15,
+          "n": 1
+        },
+        "T11": {
+          "mean": 41.0,
+          "min": 41,
+          "max": 41,
+          "total": 45,
+          "n": 1
+        },
+        "T13": {
+          "mean": 34.0,
+          "min": 34,
+          "max": 34,
+          "total": 85,
+          "n": 1
+        },
+        "T14": {
+          "mean": 5.0,
+          "min": 5,
+          "max": 5,
+          "total": 7,
+          "n": 1
+        },
+        "T15": {
+          "mean": 10.0,
+          "min": 10,
+          "max": 10,
+          "total": 25,
+          "n": 1
+        },
+        "T16": {
+          "mean": 203.0,
+          "min": 203,
+          "max": 203,
+          "total": 288,
+          "n": 1
+        },
+        "T17": {
+          "mean": 35.0,
+          "min": 35,
+          "max": 35,
+          "total": 50,
+          "n": 1
+        }
+      },
+      "reps": 1,
+      "complete_reps": 1,
+      "total_mean": 496.0,
+      "total_cells": 710,
+      "total_min": 496,
+      "total_max": 496,
+      "errors_per_rep": {
+        "col_shift": 29.0,
+        "unknown": 166.0,
+        "wrong": 19.0
+      },
+      "input_tokens_per_rep": 184026.0
+    },
+    "paddlevl_html": {
+      "tables": {
+        "T06": {
+          "mean": 13.0,
+          "min": 13,
+          "max": 13,
+          "total": 75,
+          "n": 1
+        },
+        "T08": {
+          "mean": 10.0,
+          "min": 10,
+          "max": 10,
+          "total": 10,
+          "n": 1
+        },
+        "T09": {
+          "mean": 81.0,
+          "min": 81,
+          "max": 81,
+          "total": 110,
+          "n": 1
+        },
+        "T10": {
+          "mean": 2.0,
+          "min": 2,
+          "max": 2,
+          "total": 15,
+          "n": 1
+        },
+        "T11": {
+          "mean": 0.0,
+          "min": 0,
+          "max": 0,
+          "total": 45,
+          "n": 1
+        },
+        "T13": {
+          "mean": 32.0,
+          "min": 32,
+          "max": 32,
+          "total": 85,
+          "n": 1
+        },
+        "T14": {
+          "mean": 6.0,
+          "min": 6,
+          "max": 6,
+          "total": 7,
+          "n": 1
+        },
+        "T15": {
+          "mean": 25.0,
+          "min": 25,
+          "max": 25,
+          "total": 25,
+          "n": 1
+        },
+        "T16": {
+          "mean": 87.0,
+          "min": 87,
+          "max": 87,
+          "total": 288,
+          "n": 1
+        },
+        "T17": {
+          "mean": 12.0,
+          "min": 12,
+          "max": 12,
+          "total": 50,
+          "n": 1
+        }
+      },
+      "reps": 1,
+      "complete_reps": 1,
+      "total_mean": 268.0,
+      "total_cells": 710,
+      "total_min": 268,
+      "total_max": 268,
+      "errors_per_rep": {
+        "wrong": 313.0,
+        "unknown": 115.0,
+        "col_shift": 13.0,
+        "row_shift": 1.0
+      },
+      "input_tokens_per_rep": 178675.0
+    },
+    "paddlevl_html__md_expanded": {
+      "tables": {
+        "T06": {
+          "mean": 13.0,
+          "min": 13,
+          "max": 13,
+          "total": 75,
+          "n": 1
+        },
+        "T08": {
+          "mean": 10.0,
+          "min": 10,
+          "max": 10,
+          "total": 10,
+          "n": 1
+        },
+        "T09": {
+          "mean": 88.0,
+          "min": 88,
+          "max": 88,
+          "total": 110,
+          "n": 1
+        },
+        "T10": {
+          "mean": 5.0,
+          "min": 5,
+          "max": 5,
+          "total": 15,
+          "n": 1
+        },
+        "T11": {
+          "mean": 0.0,
+          "min": 0,
+          "max": 0,
+          "total": 45,
+          "n": 1
+        },
+        "T13": {
+          "mean": 32.0,
+          "min": 32,
+          "max": 32,
+          "total": 85,
+          "n": 1
+        },
+        "T14": {
+          "mean": 6.0,
+          "min": 6,
+          "max": 6,
+          "total": 7,
+          "n": 1
+        },
+        "T15": {
+          "mean": 25.0,
+          "min": 25,
+          "max": 25,
+          "total": 25,
+          "n": 1
+        },
+        "T16": {
+          "mean": 86.0,
+          "min": 86,
+          "max": 86,
+          "total": 288,
+          "n": 1
+        },
+        "T17": {
+          "mean": 12.0,
+          "min": 12,
+          "max": 12,
+          "total": 50,
+          "n": 1
+        }
+      },
+      "reps": 1,
+      "complete_reps": 1,
+      "total_mean": 277.0,
+      "total_cells": 710,
+      "total_min": 277,
+      "total_max": 277,
+      "errors_per_rep": {
+        "wrong": 315.0,
+        "unknown": 104.0,
+        "col_shift": 13.0,
+        "row_shift": 1.0
+      },
+      "input_tokens_per_rep": 228126.0
+    },
+    "plumber_tables": {
+      "tables": {
+        "T06": {
+          "mean": 67.0,
+          "min": 67,
+          "max": 67,
+          "total": 75,
+          "n": 1
+        },
+        "T08": {
+          "mean": 7.0,
+          "min": 7,
+          "max": 7,
+          "total": 10,
+          "n": 1
+        },
+        "T09": {
+          "mean": 105.0,
+          "min": 105,
+          "max": 105,
+          "total": 110,
+          "n": 1
+        },
+        "T10": {
+          "mean": 15.0,
+          "min": 15,
+          "max": 15,
+          "total": 15,
+          "n": 1
+        },
+        "T11": {
+          "mean": 39.0,
+          "min": 39,
+          "max": 39,
+          "total": 45,
+          "n": 1
+        },
+        "T13": {
+          "mean": 58.0,
+          "min": 58,
+          "max": 58,
+          "total": 85,
+          "n": 1
+        },
+        "T14": {
+          "mean": 7.0,
+          "min": 7,
+          "max": 7,
+          "total": 7,
+          "n": 1
+        },
+        "T15": {
+          "mean": 25.0,
+          "min": 25,
+          "max": 25,
+          "total": 25,
+          "n": 1
+        },
+        "T16": {
+          "mean": 260.0,
+          "min": 260,
+          "max": 260,
+          "total": 288,
+          "n": 1
+        },
+        "T17": {
+          "mean": 48.0,
+          "min": 48,
+          "max": 48,
+          "total": 50,
+          "n": 1
+        }
+      },
+      "reps": 1,
+      "complete_reps": 1,
+      "total_mean": 631.0,
+      "total_cells": 710,
+      "total_min": 631,
+      "total_max": 631,
+      "errors_per_rep": {
+        "col_shift": 11.0,
+        "unknown": 68.0
+      },
+      "input_tokens_per_rep": 255762.0
+    },
+    "plumber_text": {
+      "tables": {
+        "T06": {
+          "mean": 75.0,
+          "min": 75,
+          "max": 75,
+          "total": 75,
+          "n": 1
+        },
+        "T08": {
+          "mean": 9.0,
+          "min": 9,
+          "max": 9,
+          "total": 10,
+          "n": 1
+        },
+        "T09": {
+          "mean": 110.0,
+          "min": 110,
+          "max": 110,
+          "total": 110,
+          "n": 1
+        },
+        "T10": {
+          "mean": 15.0,
+          "min": 15,
+          "max": 15,
+          "total": 15,
+          "n": 1
+        },
+        "T11": {
+          "mean": 43.0,
+          "min": 43,
+          "max": 43,
+          "total": 45,
+          "n": 1
+        },
+        "T13": {
+          "mean": 75.0,
+          "min": 75,
+          "max": 75,
+          "total": 85,
+          "n": 1
+        },
+        "T14": {
+          "mean": 7.0,
+          "min": 7,
+          "max": 7,
+          "total": 7,
+          "n": 1
+        },
+        "T15": {
+          "mean": 25.0,
+          "min": 25,
+          "max": 25,
+          "total": 25,
+          "n": 1
+        },
+        "T16": {
+          "mean": 270.0,
+          "min": 270,
+          "max": 270,
+          "total": 288,
+          "n": 1
+        },
+        "T17": {
+          "mean": 50.0,
+          "min": 50,
+          "max": 50,
+          "total": 50,
+          "n": 1
+        }
+      },
+      "reps": 1,
+      "complete_reps": 1,
+      "total_mean": 679.0,
+      "total_cells": 710,
+      "total_min": 679,
+      "total_max": 679,
+      "errors_per_rep": {
+        "col_shift": 13.0,
+        "wrong": 6.0,
+        "unknown": 12.0
+      },
+      "input_tokens_per_rep": 167268.0
+    },
+    "pymupdf4llm": {
+      "tables": {
+        "T06": {
+          "mean": 75.0,
+          "min": 75,
+          "max": 75,
+          "total": 75,
+          "n": 1
+        },
+        "T08": {
+          "mean": 10.0,
+          "min": 10,
+          "max": 10,
+          "total": 10,
+          "n": 1
+        },
+        "T09": {
+          "mean": 110.0,
+          "min": 110,
+          "max": 110,
+          "total": 110,
+          "n": 1
+        },
+        "T10": {
+          "mean": 15.0,
+          "min": 15,
+          "max": 15,
+          "total": 15,
+          "n": 1
+        },
+        "T11": {
+          "mean": 44.0,
+          "min": 44,
+          "max": 44,
+          "total": 45,
+          "n": 1
+        },
+        "T13": {
+          "mean": 85.0,
+          "min": 85,
+          "max": 85,
+          "total": 85,
+          "n": 1
+        },
+        "T14": {
+          "mean": 7.0,
+          "min": 7,
+          "max": 7,
+          "total": 7,
+          "n": 1
+        },
+        "T15": {
+          "mean": 25.0,
+          "min": 25,
+          "max": 25,
+          "total": 25,
+          "n": 1
+        },
+        "T16": {
+          "mean": 288.0,
+          "min": 288,
+          "max": 288,
+          "total": 288,
+          "n": 1
+        },
+        "T17": {
+          "mean": 50.0,
+          "min": 50,
+          "max": 50,
+          "total": 50,
+          "n": 1
+        }
+      },
+      "reps": 1,
+      "complete_reps": 1,
+      "total_mean": 709.0,
+      "total_cells": 710,
+      "total_min": 709,
+      "total_max": 709,
+      "errors_per_rep": {
+        "col_shift": 1.0
+      },
+      "input_tokens_per_rep": 167286.0
+    },
+    "pymupdf_tables": {
+      "tables": {
+        "T06": {
+          "mean": 75.0,
+          "min": 75,
+          "max": 75,
+          "total": 75,
+          "n": 1
+        },
+        "T08": {
+          "mean": 10.0,
+          "min": 10,
+          "max": 10,
+          "total": 10,
+          "n": 1
+        },
+        "T09": {
+          "mean": 110.0,
+          "min": 110,
+          "max": 110,
+          "total": 110,
+          "n": 1
+        },
+        "T10": {
+          "mean": 15.0,
+          "min": 15,
+          "max": 15,
+          "total": 15,
+          "n": 1
+        },
+        "T11": {
+          "mean": 45.0,
+          "min": 45,
+          "max": 45,
+          "total": 45,
+          "n": 1
+        },
+        "T13": {
+          "mean": 85.0,
+          "min": 85,
+          "max": 85,
+          "total": 85,
+          "n": 1
+        },
+        "T14": {
+          "mean": 7.0,
+          "min": 7,
+          "max": 7,
+          "total": 7,
+          "n": 1
+        },
+        "T15": {
+          "mean": 25.0,
+          "min": 25,
+          "max": 25,
+          "total": 25,
+          "n": 1
+        },
+        "T16": {
+          "mean": 288.0,
+          "min": 288,
+          "max": 288,
+          "total": 288,
+          "n": 1
+        },
+        "T17": {
+          "mean": 50.0,
+          "min": 50,
+          "max": 50,
+          "total": 50,
+          "n": 1
+        }
+      },
+      "reps": 1,
+      "complete_reps": 1,
+      "total_mean": 710.0,
+      "total_cells": 710,
+      "total_min": 710,
+      "total_max": 710,
+      "errors_per_rep": {},
+      "input_tokens_per_rep": 166370.0
+    },
+    "vlm_strong_html": {
+      "tables": {
+        "T06": {
+          "mean": 75.0,
+          "min": 75,
+          "max": 75,
+          "total": 75,
+          "n": 1
+        },
+        "T08": {
+          "mean": 10.0,
+          "min": 10,
+          "max": 10,
+          "total": 10,
+          "n": 1
+        },
+        "T09": {
+          "mean": 110.0,
+          "min": 110,
+          "max": 110,
+          "total": 110,
+          "n": 1
+        },
+        "T10": {
+          "mean": 15.0,
+          "min": 15,
+          "max": 15,
+          "total": 15,
+          "n": 1
+        },
+        "T11": {
+          "mean": 45.0,
+          "min": 45,
+          "max": 45,
+          "total": 45,
+          "n": 1
+        },
+        "T13": {
+          "mean": 85.0,
+          "min": 85,
+          "max": 85,
+          "total": 85,
+          "n": 1
+        },
+        "T14": {
+          "mean": 7.0,
+          "min": 7,
+          "max": 7,
+          "total": 7,
+          "n": 1
+        },
+        "T15": {
+          "mean": 25.0,
+          "min": 25,
+          "max": 25,
+          "total": 25,
+          "n": 1
+        },
+        "T16": {
+          "mean": 288.0,
+          "min": 288,
+          "max": 288,
+          "total": 288,
+          "n": 1
+        },
+        "T17": {
+          "mean": 50.0,
+          "min": 50,
+          "max": 50,
+          "total": 50,
+          "n": 1
+        }
+      },
+      "reps": 1,
+      "complete_reps": 1,
+      "total_mean": 710.0,
+      "total_cells": 710,
+      "total_min": 710,
+      "total_max": 710,
+      "errors_per_rep": {},
+      "input_tokens_per_rep": 170433.0
+    },
+    "vlm_strong_html__md_expanded": {
+      "tables": {
+        "T06": {
+          "mean": 75.0,
+          "min": 75,
+          "max": 75,
+          "total": 75,
+          "n": 1
+        },
+        "T08": {
+          "mean": 10.0,
+          "min": 10,
+          "max": 10,
+          "total": 10,
+          "n": 1
+        },
+        "T09": {
+          "mean": 110.0,
+          "min": 110,
+          "max": 110,
+          "total": 110,
+          "n": 1
+        },
+        "T10": {
+          "mean": 15.0,
+          "min": 15,
+          "max": 15,
+          "total": 15,
+          "n": 1
+        },
+        "T11": {
+          "mean": 45.0,
+          "min": 45,
+          "max": 45,
+          "total": 45,
+          "n": 1
+        },
+        "T13": {
+          "mean": 85.0,
+          "min": 85,
+          "max": 85,
+          "total": 85,
+          "n": 1
+        },
+        "T14": {
+          "mean": 7.0,
+          "min": 7,
+          "max": 7,
+          "total": 7,
+          "n": 1
+        },
+        "T15": {
+          "mean": 25.0,
+          "min": 25,
+          "max": 25,
+          "total": 25,
+          "n": 1
+        },
+        "T16": {
+          "mean": 288.0,
+          "min": 288,
+          "max": 288,
+          "total": 288,
+          "n": 1
+        },
+        "T17": {
+          "mean": 50.0,
+          "min": 50,
+          "max": 50,
+          "total": 50,
+          "n": 1
+        }
+      },
+      "reps": 1,
+      "complete_reps": 1,
+      "total_mean": 710.0,
+      "total_cells": 710,
+      "total_min": 710,
+      "total_max": 710,
+      "errors_per_rep": {},
+      "input_tokens_per_rep": 172427.0
+    },
+    "vlm_strong_html__md_first": {
+      "tables": {
+        "T06": {
+          "mean": 75.0,
+          "min": 75,
+          "max": 75,
+          "total": 75,
+          "n": 1
+        },
+        "T08": {
+          "mean": 10.0,
+          "min": 10,
+          "max": 10,
+          "total": 10,
+          "n": 1
+        },
+        "T09": {
+          "mean": 110.0,
+          "min": 110,
+          "max": 110,
+          "total": 110,
+          "n": 1
+        },
+        "T10": {
+          "mean": 15.0,
+          "min": 15,
+          "max": 15,
+          "total": 15,
+          "n": 1
+        },
+        "T11": {
+          "mean": 45.0,
+          "min": 45,
+          "max": 45,
+          "total": 45,
+          "n": 1
+        },
+        "T13": {
+          "mean": 85.0,
+          "min": 85,
+          "max": 85,
+          "total": 85,
+          "n": 1
+        },
+        "T14": {
+          "mean": 7.0,
+          "min": 7,
+          "max": 7,
+          "total": 7,
+          "n": 1
+        },
+        "T15": {
+          "mean": 25.0,
+          "min": 25,
+          "max": 25,
+          "total": 25,
+          "n": 1
+        },
+        "T16": {
+          "mean": 288.0,
+          "min": 288,
+          "max": 288,
+          "total": 288,
+          "n": 1
+        },
+        "T17": {
+          "mean": 50.0,
+          "min": 50,
+          "max": 50,
+          "total": 50,
+          "n": 1
+        }
+      },
+      "reps": 1,
+      "complete_reps": 1,
+      "total_mean": 710.0,
+      "total_cells": 710,
+      "total_min": 710,
+      "total_max": 710,
+      "errors_per_rep": {},
+      "input_tokens_per_rep": 166910.0
+    },
+    "vlm_weak_html": {
+      "tables": {
+        "T06": {
+          "mean": 75.0,
+          "min": 75,
+          "max": 75,
+          "total": 75,
+          "n": 1
+        },
+        "T08": {
+          "mean": 10.0,
+          "min": 10,
+          "max": 10,
+          "total": 10,
+          "n": 1
+        },
+        "T09": {
+          "mean": 110.0,
+          "min": 110,
+          "max": 110,
+          "total": 110,
+          "n": 1
+        },
+        "T10": {
+          "mean": 10.0,
+          "min": 10,
+          "max": 10,
+          "total": 15,
+          "n": 1
+        },
+        "T11": {
+          "mean": 31.0,
+          "min": 31,
+          "max": 31,
+          "total": 45,
+          "n": 1
+        },
+        "T13": {
+          "mean": 59.0,
+          "min": 59,
+          "max": 59,
+          "total": 85,
+          "n": 1
+        },
+        "T14": {
+          "mean": 7.0,
+          "min": 7,
+          "max": 7,
+          "total": 7,
+          "n": 1
+        },
+        "T15": {
+          "mean": 25.0,
+          "min": 25,
+          "max": 25,
+          "total": 25,
+          "n": 1
+        },
+        "T16": {
+          "mean": 250.0,
+          "min": 250,
+          "max": 250,
+          "total": 288,
+          "n": 1
+        },
+        "T17": {
+          "mean": 50.0,
+          "min": 50,
+          "max": 50,
+          "total": 50,
+          "n": 1
+        }
+      },
+      "reps": 1,
+      "complete_reps": 1,
+      "total_mean": 627.0,
+      "total_cells": 710,
+      "total_min": 627,
+      "total_max": 627,
+      "errors_per_rep": {
+        "unknown": 72.0,
+        "col_shift": 11.0
+      },
+      "input_tokens_per_rep": 171028.0
+    },
+    "vlm_weak_html__md_expanded": {
+      "tables": {
+        "T06": {
+          "mean": 75.0,
+          "min": 75,
+          "max": 75,
+          "total": 75,
+          "n": 1
+        },
+        "T08": {
+          "mean": 10.0,
+          "min": 10,
+          "max": 10,
+          "total": 10,
+          "n": 1
+        },
+        "T09": {
+          "mean": 110.0,
+          "min": 110,
+          "max": 110,
+          "total": 110,
+          "n": 1
+        },
+        "T10": {
+          "mean": 15.0,
+          "min": 15,
+          "max": 15,
+          "total": 15,
+          "n": 1
+        },
+        "T11": {
+          "mean": 45.0,
+          "min": 45,
+          "max": 45,
+          "total": 45,
+          "n": 1
+        },
+        "T13": {
+          "mean": 59.0,
+          "min": 59,
+          "max": 59,
+          "total": 85,
+          "n": 1
+        },
+        "T14": {
+          "mean": 7.0,
+          "min": 7,
+          "max": 7,
+          "total": 7,
+          "n": 1
+        },
+        "T15": {
+          "mean": 25.0,
+          "min": 25,
+          "max": 25,
+          "total": 25,
+          "n": 1
+        },
+        "T16": {
+          "mean": 288.0,
+          "min": 288,
+          "max": 288,
+          "total": 288,
+          "n": 1
+        },
+        "T17": {
+          "mean": 50.0,
+          "min": 50,
+          "max": 50,
+          "total": 50,
+          "n": 1
+        }
+      },
+      "reps": 1,
+      "complete_reps": 1,
+      "total_mean": 684.0,
+      "total_cells": 710,
+      "total_min": 684,
+      "total_max": 684,
+      "errors_per_rep": {
+        "col_shift": 10.0,
+        "unknown": 16.0
+      },
+      "input_tokens_per_rep": 174467.0
+    }
+  },
+  "weak": {
+    "camelot_stream": {
+      "tables": {
+        "T06": {
+          "mean": 50.666666666666664,
+          "min": 47,
+          "max": 53,
+          "total": 75,
+          "n": 3
+        },
+        "T08": {
+          "mean": 8.0,
+          "min": 8,
+          "max": 8,
+          "total": 10,
+          "n": 3
+        },
+        "T09": {
+          "mean": 110.0,
+          "min": 110,
+          "max": 110,
+          "total": 110,
+          "n": 3
+        },
+        "T10": {
+          "mean": 9.666666666666666,
+          "min": 4,
+          "max": 15,
+          "total": 15,
+          "n": 3
+        },
+        "T11": {
+          "mean": 40.0,
+          "min": 40,
+          "max": 40,
+          "total": 45,
+          "n": 3
+        },
+        "T13": {
+          "mean": 75.0,
+          "min": 75,
+          "max": 75,
+          "total": 85,
+          "n": 3
+        },
+        "T14": {
+          "mean": 7.0,
+          "min": 7,
+          "max": 7,
+          "total": 7,
+          "n": 3
+        },
+        "T15": {
+          "mean": 19.333333333333332,
+          "min": 15,
+          "max": 22,
+          "total": 25,
+          "n": 3
+        },
+        "T16": {
+          "mean": 249.33333333333334,
+          "min": 245,
+          "max": 255,
+          "total": 288,
+          "n": 3
+        },
+        "T17": {
+          "mean": 48.666666666666664,
+          "min": 48,
+          "max": 49,
+          "total": 50,
+          "n": 3
+        }
+      },
+      "reps": 3,
+      "complete_reps": 3,
+      "total_mean": 617.6666666666666,
+      "total_cells": 710,
+      "total_min": 615,
+      "total_max": 620,
+      "errors_per_rep": {
+        "col_shift": 40.333333333333336,
+        "wrong": 23.333333333333332,
+        "unknown": 28.666666666666668
+      },
+      "input_tokens_per_rep": 113293.33333333333
+    },
+    "docling_html": {
+      "tables": {
+        "T06": {
+          "mean": 71.66666666666667,
+          "min": 70,
+          "max": 73,
+          "total": 75,
+          "n": 3
+        },
+        "T08": {
+          "mean": 6.0,
+          "min": 6,
+          "max": 6,
+          "total": 10,
+          "n": 3
+        },
+        "T09": {
+          "mean": 110.0,
+          "min": 110,
+          "max": 110,
+          "total": 110,
+          "n": 3
+        },
+        "T10": {
+          "mean": 6.0,
+          "min": 6,
+          "max": 6,
+          "total": 15,
+          "n": 3
+        },
+        "T11": {
+          "mean": 18.0,
+          "min": 18,
+          "max": 18,
+          "total": 45,
+          "n": 3
+        },
+        "T13": {
+          "mean": 51.0,
+          "min": 51,
+          "max": 51,
+          "total": 85,
+          "n": 3
+        },
+        "T14": {
+          "mean": 7.0,
+          "min": 7,
+          "max": 7,
+          "total": 7,
+          "n": 3
+        },
+        "T15": {
+          "mean": 25.0,
+          "min": 25,
+          "max": 25,
+          "total": 25,
+          "n": 3
+        },
+        "T16": {
+          "mean": 171.0,
+          "min": 169,
+          "max": 172,
+          "total": 288,
+          "n": 3
+        },
+        "T17": {
+          "mean": 50.0,
+          "min": 50,
+          "max": 50,
+          "total": 50,
+          "n": 3
+        }
+      },
+      "reps": 3,
+      "complete_reps": 3,
+      "total_mean": 515.6666666666667,
+      "total_cells": 710,
+      "total_min": 514,
+      "total_max": 518,
+      "errors_per_rep": {
+        "wrong": 25.0,
+        "unknown": 159.66666666666666,
+        "row_shift": 8.333333333333334,
+        "col_shift": 1.3333333333333333
+      },
+      "input_tokens_per_rep": 116840.66666666667
+    },
+    "docling_html__md_expanded": {
+      "tables": {
+        "T06": {
+          "mean": 68.0,
+          "min": 64,
+          "max": 70,
+          "total": 75,
+          "n": 3
+        },
+        "T08": {
+          "mean": 6.0,
+          "min": 6,
+          "max": 6,
+          "total": 10,
+          "n": 3
+        },
+        "T09": {
+          "mean": 110.0,
+          "min": 110,
+          "max": 110,
+          "total": 110,
+          "n": 3
+        },
+        "T10": {
+          "mean": 6.0,
+          "min": 6,
+          "max": 6,
+          "total": 15,
+          "n": 3
+        },
+        "T11": {
+          "mean": 27.333333333333332,
+          "min": 14,
+          "max": 34,
+          "total": 45,
+          "n": 3
+        },
+        "T13": {
+          "mean": 51.0,
+          "min": 51,
+          "max": 51,
+          "total": 85,
+          "n": 3
+        },
+        "T14": {
+          "mean": 7.0,
+          "min": 7,
+          "max": 7,
+          "total": 7,
+          "n": 3
+        },
+        "T15": {
+          "mean": 25.0,
+          "min": 25,
+          "max": 25,
+          "total": 25,
+          "n": 3
+        },
+        "T16": {
+          "mean": 182.33333333333334,
+          "min": 166,
+          "max": 205,
+          "total": 288,
+          "n": 3
+        },
+        "T17": {
+          "mean": 50.0,
+          "min": 50,
+          "max": 50,
+          "total": 50,
+          "n": 3
+        }
+      },
+      "reps": 3,
+      "complete_reps": 3,
+      "total_mean": 532.6666666666667,
+      "total_cells": 710,
+      "total_min": 515,
+      "total_max": 564,
+      "errors_per_rep": {
+        "col_shift": 8.666666666666666,
+        "wrong": 24.666666666666668,
+        "unknown": 139.33333333333334,
+        "row_shift": 4.666666666666667
+      },
+      "input_tokens_per_rep": 117067.33333333333
+    },
+    "docling_html__md_first": {
+      "tables": {
+        "T06": {
+          "mean": 32.0,
+          "min": 26,
+          "max": 41,
+          "total": 75,
+          "n": 3
+        },
+        "T08": {
+          "mean": 5.333333333333333,
+          "min": 4,
+          "max": 8,
+          "total": 10,
+          "n": 3
+        },
+        "T09": {
+          "mean": 110.0,
+          "min": 110,
+          "max": 110,
+          "total": 110,
+          "n": 3
+        },
+        "T10": {
+          "mean": 9.0,
+          "min": 6,
+          "max": 15,
+          "total": 15,
+          "n": 3
+        },
+        "T11": {
+          "mean": 27.333333333333332,
+          "min": 14,
+          "max": 38,
+          "total": 45,
+          "n": 3
+        },
+        "T13": {
+          "mean": 59.0,
+          "min": 47,
+          "max": 79,
+          "total": 85,
+          "n": 3
+        },
+        "T14": {
+          "mean": 7.0,
+          "min": 7,
+          "max": 7,
+          "total": 7,
+          "n": 3
+        },
+        "T15": {
+          "mean": 20.0,
+          "min": 18,
+          "max": 24,
+          "total": 25,
+          "n": 3
+        },
+        "T16": {
+          "mean": 115.33333333333333,
+          "min": 82,
+          "max": 173,
+          "total": 288,
+          "n": 3
+        },
+        "T17": {
+          "mean": 50.0,
+          "min": 50,
+          "max": 50,
+          "total": 50,
+          "n": 3
+        }
+      },
+      "reps": 3,
+      "complete_reps": 3,
+      "total_mean": 435.0,
+      "total_cells": 710,
+      "total_min": 412,
+      "total_max": 479,
+      "errors_per_rep": {
+        "col_shift": 11.0,
+        "unknown": 241.66666666666666,
+        "wrong": 13.333333333333334,
+        "row_shift": 9.0
+      },
+      "input_tokens_per_rep": 113202.0
+    },
+    "docling_md": {
+      "tables": {
+        "T06": {
+          "mean": 68.33333333333333,
+          "min": 64,
+          "max": 71,
+          "total": 75,
+          "n": 3
+        },
+        "T08": {
+          "mean": 6.0,
+          "min": 6,
+          "max": 6,
+          "total": 10,
+          "n": 3
+        },
+        "T09": {
+          "mean": 110.0,
+          "min": 110,
+          "max": 110,
+          "total": 110,
+          "n": 3
+        },
+        "T10": {
+          "mean": 10.0,
+          "min": 6,
+          "max": 15,
+          "total": 15,
+          "n": 3
+        },
+        "T11": {
+          "mean": 23.333333333333332,
+          "min": 18,
+          "max": 34,
+          "total": 45,
+          "n": 3
+        },
+        "T13": {
+          "mean": 60.333333333333336,
+          "min": 51,
+          "max": 79,
+          "total": 85,
+          "n": 3
+        },
+        "T14": {
+          "mean": 7.0,
+          "min": 7,
+          "max": 7,
+          "total": 7,
+          "n": 3
+        },
+        "T15": {
+          "mean": 25.0,
+          "min": 25,
+          "max": 25,
+          "total": 25,
+          "n": 3
+        },
+        "T16": {
+          "mean": 195.66666666666666,
+          "min": 173,
+          "max": 211,
+          "total": 288,
+          "n": 3
+        },
+        "T17": {
+          "mean": 50.0,
+          "min": 50,
+          "max": 50,
+          "total": 50,
+          "n": 3
+        }
+      },
+      "reps": 3,
+      "complete_reps": 3,
+      "total_mean": 555.6666666666666,
+      "total_cells": 710,
+      "total_min": 526,
+      "total_max": 585,
+      "errors_per_rep": {
+        "col_shift": 4.666666666666667,
+        "wrong": 22.333333333333332,
+        "unknown": 118.33333333333333,
+        "row_shift": 9.0
+      },
+      "input_tokens_per_rep": 116082.0
+    },
+    "marker_md": {
+      "tables": {
+        "T06": {
+          "mean": 35.333333333333336,
+          "min": 34,
+          "max": 38,
+          "total": 75,
+          "n": 3
+        },
+        "T08": {
+          "mean": 4.0,
+          "min": 3,
+          "max": 5,
+          "total": 10,
+          "n": 3
+        },
+        "T09": {
+          "mean": 110.0,
+          "min": 110,
+          "max": 110,
+          "total": 110,
+          "n": 3
+        },
+        "T10": {
+          "mean": 4.666666666666667,
+          "min": 4,
+          "max": 6,
+          "total": 15,
+          "n": 3
+        },
+        "T11": {
+          "mean": 43.0,
+          "min": 41,
+          "max": 45,
+          "total": 45,
+          "n": 3
+        },
+        "T13": {
+          "mean": 75.0,
+          "min": 69,
+          "max": 78,
+          "total": 85,
+          "n": 3
+        },
+        "T14": {
+          "mean": 7.0,
+          "min": 7,
+          "max": 7,
+          "total": 7,
+          "n": 3
+        },
+        "T15": {
+          "mean": 17.0,
+          "min": 17,
+          "max": 17,
+          "total": 25,
+          "n": 3
+        },
+        "T16": {
+          "mean": 233.0,
+          "min": 217,
+          "max": 245,
+          "total": 288,
+          "n": 3
+        },
+        "T17": {
+          "mean": 49.666666666666664,
+          "min": 49,
+          "max": 50,
+          "total": 50,
+          "n": 3
+        }
+      },
+      "reps": 3,
+      "complete_reps": 3,
+      "total_mean": 578.6666666666666,
+      "total_cells": 710,
+      "total_min": 566,
+      "total_max": 594,
+      "errors_per_rep": {
+        "unknown": 80.0,
+        "wrong": 23.333333333333332,
+        "col_shift": 25.0,
+        "row_shift": 3.0
+      },
+      "input_tokens_per_rep": 112288.33333333333
+    },
+    "mineru_flash": {
+      "tables": {
+        "T06": {
+          "mean": 55.333333333333336,
+          "min": 48,
+          "max": 60,
+          "total": 75,
+          "n": 3
+        },
+        "T08": {
+          "mean": 9.0,
+          "min": 8,
+          "max": 10,
+          "total": 10,
+          "n": 3
+        },
+        "T09": {
+          "mean": 110.0,
+          "min": 110,
+          "max": 110,
+          "total": 110,
+          "n": 3
+        },
+        "T10": {
+          "mean": 4.666666666666667,
+          "min": 2,
+          "max": 6,
+          "total": 15,
+          "n": 3
+        },
+        "T11": {
+          "mean": 39.333333333333336,
+          "min": 38,
+          "max": 40,
+          "total": 45,
+          "n": 3
+        },
+        "T13": {
+          "mean": 75.0,
+          "min": 75,
+          "max": 75,
+          "total": 85,
+          "n": 3
+        },
+        "T14": {
+          "mean": 7.0,
+          "min": 7,
+          "max": 7,
+          "total": 7,
+          "n": 3
+        },
+        "T15": {
+          "mean": 12.333333333333334,
+          "min": 12,
+          "max": 13,
+          "total": 25,
+          "n": 3
+        },
+        "T16": {
+          "mean": 256.0,
+          "min": 254,
+          "max": 259,
+          "total": 288,
+          "n": 3
+        },
+        "T17": {
+          "mean": 19.666666666666668,
+          "min": 18,
+          "max": 22,
+          "total": 50,
+          "n": 3
+        }
+      },
+      "reps": 3,
+      "complete_reps": 3,
+      "total_mean": 588.3333333333334,
+      "total_cells": 710,
+      "total_min": 576,
+      "total_max": 596,
+      "errors_per_rep": {
+        "col_shift": 46.333333333333336,
+        "wrong": 19.333333333333332,
+        "row_shift": 5.0,
+        "unknown": 51.0
+      },
+      "input_tokens_per_rep": 120437.0
+    },
+    "mineru_standard": {
+      "tables": {
+        "T06": {
+          "mean": 68.33333333333333,
+          "min": 65,
+          "max": 70,
+          "total": 75,
+          "n": 3
+        },
+        "T08": {
+          "mean": 10.0,
+          "min": 10,
+          "max": 10,
+          "total": 10,
+          "n": 3
+        },
+        "T09": {
+          "mean": 110.0,
+          "min": 110,
+          "max": 110,
+          "total": 110,
+          "n": 3
+        },
+        "T10": {
+          "mean": 10.0,
+          "min": 10,
+          "max": 10,
+          "total": 15,
+          "n": 3
+        },
+        "T11": {
+          "mean": 25.0,
+          "min": 25,
+          "max": 25,
+          "total": 45,
+          "n": 3
+        },
+        "T13": {
+          "mean": 80.0,
+          "min": 80,
+          "max": 80,
+          "total": 85,
+          "n": 3
+        },
+        "T14": {
+          "mean": 7.0,
+          "min": 7,
+          "max": 7,
+          "total": 7,
+          "n": 3
+        },
+        "T15": {
+          "mean": 21.666666666666668,
+          "min": 17,
+          "max": 25,
+          "total": 25,
+          "n": 3
+        },
+        "T16": {
+          "mean": 288.0,
+          "min": 288,
+          "max": 288,
+          "total": 288,
+          "n": 3
+        },
+        "T17": {
+          "mean": 50.0,
+          "min": 50,
+          "max": 50,
+          "total": 50,
+          "n": 3
+        }
+      },
+      "reps": 3,
+      "complete_reps": 3,
+      "total_mean": 670.0,
+      "total_cells": 710,
+      "total_min": 667,
+      "total_max": 675,
+      "errors_per_rep": {
+        "wrong": 11.666666666666666,
+        "unknown": 26.333333333333332,
+        "row_shift": 0.6666666666666666,
+        "col_shift": 1.3333333333333333
+      },
+      "input_tokens_per_rep": 114444.33333333333
+    },
+    "mineru_standard__md_expanded": {
+      "tables": {
+        "T06": {
+          "mean": 70.0,
+          "min": 70,
+          "max": 70,
+          "total": 75,
+          "n": 3
+        },
+        "T08": {
+          "mean": 10.0,
+          "min": 10,
+          "max": 10,
+          "total": 10,
+          "n": 3
+        },
+        "T09": {
+          "mean": 110.0,
+          "min": 110,
+          "max": 110,
+          "total": 110,
+          "n": 3
+        },
+        "T10": {
+          "mean": 13.333333333333334,
+          "min": 10,
+          "max": 15,
+          "total": 15,
+          "n": 3
+        },
+        "T11": {
+          "mean": 25.0,
+          "min": 25,
+          "max": 25,
+          "total": 45,
+          "n": 3
+        },
+        "T13": {
+          "mean": 80.0,
+          "min": 80,
+          "max": 80,
+          "total": 85,
+          "n": 3
+        },
+        "T14": {
+          "mean": 7.0,
+          "min": 7,
+          "max": 7,
+          "total": 7,
+          "n": 3
+        },
+        "T15": {
+          "mean": 18.0,
+          "min": 16,
+          "max": 19,
+          "total": 25,
+          "n": 3
+        },
+        "T16": {
+          "mean": 288.0,
+          "min": 288,
+          "max": 288,
+          "total": 288,
+          "n": 3
+        },
+        "T17": {
+          "mean": 50.0,
+          "min": 50,
+          "max": 50,
+          "total": 50,
+          "n": 3
+        }
+      },
+      "reps": 3,
+      "complete_reps": 3,
+      "total_mean": 671.3333333333334,
+      "total_cells": 710,
+      "total_min": 669,
+      "total_max": 674,
+      "errors_per_rep": {
+        "wrong": 7.0,
+        "unknown": 28.333333333333332,
+        "row_shift": 2.0,
+        "col_shift": 1.3333333333333333
+      },
+      "input_tokens_per_rep": 118715.0
+    },
+    "paddle_html": {
+      "tables": {
+        "T06": {
+          "mean": 51.666666666666664,
+          "min": 51,
+          "max": 52,
+          "total": 75,
+          "n": 3
+        },
+        "T08": {
+          "mean": 1.0,
+          "min": 0,
+          "max": 3,
+          "total": 10,
+          "n": 3
+        },
+        "T09": {
+          "mean": 85.66666666666667,
+          "min": 85,
+          "max": 86,
+          "total": 110,
+          "n": 3
+        },
+        "T10": {
+          "mean": 9.333333333333334,
+          "min": 8,
+          "max": 12,
+          "total": 15,
+          "n": 3
+        },
+        "T11": {
+          "mean": 35.666666666666664,
+          "min": 34,
+          "max": 37,
+          "total": 45,
+          "n": 3
+        },
+        "T13": {
+          "mean": 34.666666666666664,
+          "min": 34,
+          "max": 35,
+          "total": 85,
+          "n": 3
+        },
+        "T14": {
+          "mean": 6.0,
+          "min": 6,
+          "max": 6,
+          "total": 7,
+          "n": 3
+        },
+        "T15": {
+          "mean": 14.666666666666666,
+          "min": 14,
+          "max": 15,
+          "total": 25,
+          "n": 3
+        },
+        "T16": {
+          "mean": 77.33333333333333,
+          "min": 52,
+          "max": 107,
+          "total": 288,
+          "n": 3
+        },
+        "T17": {
+          "mean": 35.0,
+          "min": 35,
+          "max": 35,
+          "total": 50,
+          "n": 3
+        }
+      },
+      "reps": 3,
+      "complete_reps": 3,
+      "total_mean": 351.0,
+      "total_cells": 710,
+      "total_min": 326,
+      "total_max": 383,
+      "errors_per_rep": {
+        "col_shift": 63.333333333333336,
+        "unknown": 232.0,
+        "wrong": 36.666666666666664,
+        "row_shift": 27.0
+      },
+      "input_tokens_per_rep": 118840.66666666667
+    },
+    "paddle_html__md_expanded": {
+      "tables": {
+        "T06": {
+          "mean": 47.333333333333336,
+          "min": 38,
+          "max": 53,
+          "total": 75,
+          "n": 3
+        },
+        "T08": {
+          "mean": 3.0,
+          "min": 3,
+          "max": 3,
+          "total": 10,
+          "n": 3
+        },
+        "T09": {
+          "mean": 89.66666666666667,
+          "min": 86,
+          "max": 94,
+          "total": 110,
+          "n": 3
+        },
+        "T10": {
+          "mean": 8.0,
+          "min": 8,
+          "max": 8,
+          "total": 15,
+          "n": 3
+        },
+        "T11": {
+          "mean": 30.666666666666668,
+          "min": 26,
+          "max": 35,
+          "total": 45,
+          "n": 3
+        },
+        "T13": {
+          "mean": 36.666666666666664,
+          "min": 36,
+          "max": 38,
+          "total": 85,
+          "n": 3
+        },
+        "T14": {
+          "mean": 6.0,
+          "min": 6,
+          "max": 6,
+          "total": 7,
+          "n": 3
+        },
+        "T15": {
+          "mean": 15.333333333333334,
+          "min": 14,
+          "max": 16,
+          "total": 25,
+          "n": 3
+        },
+        "T16": {
+          "mean": 109.0,
+          "min": 105,
+          "max": 113,
+          "total": 288,
+          "n": 3
+        },
+        "T17": {
+          "mean": 35.0,
+          "min": 35,
+          "max": 35,
+          "total": 50,
+          "n": 3
+        }
+      },
+      "reps": 3,
+      "complete_reps": 3,
+      "total_mean": 380.66666666666663,
+      "total_cells": 710,
+      "total_min": 375,
+      "total_max": 385,
+      "errors_per_rep": {
+        "col_shift": 63.333333333333336,
+        "row_shift": 70.33333333333333,
+        "unknown": 158.33333333333334,
+        "wrong": 37.333333333333336
+      },
+      "input_tokens_per_rep": 111139.33333333333
+    },
+    "paddlevl_html": {
+      "tables": {
+        "T06": {
+          "mean": 13.0,
+          "min": 13,
+          "max": 13,
+          "total": 75,
+          "n": 3
+        },
+        "T08": {
+          "mean": 10.0,
+          "min": 10,
+          "max": 10,
+          "total": 10,
+          "n": 3
+        },
+        "T09": {
+          "mean": 85.66666666666667,
+          "min": 81,
+          "max": 88,
+          "total": 110,
+          "n": 3
+        },
+        "T10": {
+          "mean": 4.666666666666667,
+          "min": 2,
+          "max": 6,
+          "total": 15,
+          "n": 3
+        },
+        "T11": {
+          "mean": 2.0,
+          "min": 2,
+          "max": 2,
+          "total": 45,
+          "n": 3
+        },
+        "T13": {
+          "mean": 32.0,
+          "min": 32,
+          "max": 32,
+          "total": 85,
+          "n": 3
+        },
+        "T14": {
+          "mean": 6.0,
+          "min": 6,
+          "max": 6,
+          "total": 7,
+          "n": 3
+        },
+        "T15": {
+          "mean": 25.0,
+          "min": 25,
+          "max": 25,
+          "total": 25,
+          "n": 3
+        },
+        "T16": {
+          "mean": 87.33333333333333,
+          "min": 87,
+          "max": 88,
+          "total": 288,
+          "n": 3
+        },
+        "T17": {
+          "mean": 12.0,
+          "min": 12,
+          "max": 12,
+          "total": 50,
+          "n": 3
+        }
+      },
+      "reps": 3,
+      "complete_reps": 3,
+      "total_mean": 277.6666666666667,
+      "total_cells": 710,
+      "total_min": 275,
+      "total_max": 281,
+      "errors_per_rep": {
+        "wrong": 330.3333333333333,
+        "unknown": 74.0,
+        "col_shift": 23.0,
+        "row_shift": 5.0
+      },
+      "input_tokens_per_rep": 124368.33333333333
+    },
+    "paddlevl_html__md_expanded": {
+      "tables": {
+        "T06": {
+          "mean": 13.0,
+          "min": 13,
+          "max": 13,
+          "total": 75,
+          "n": 3
+        },
+        "T08": {
+          "mean": 10.0,
+          "min": 10,
+          "max": 10,
+          "total": 10,
+          "n": 3
+        },
+        "T09": {
+          "mean": 86.0,
+          "min": 85,
+          "max": 88,
+          "total": 110,
+          "n": 3
+        },
+        "T10": {
+          "mean": 7.666666666666667,
+          "min": 2,
+          "max": 15,
+          "total": 15,
+          "n": 3
+        },
+        "T11": {
+          "mean": 5.333333333333333,
+          "min": 2,
+          "max": 10,
+          "total": 45,
+          "n": 3
+        },
+        "T13": {
+          "mean": 32.0,
+          "min": 32,
+          "max": 32,
+          "total": 85,
+          "n": 3
+        },
+        "T14": {
+          "mean": 6.0,
+          "min": 6,
+          "max": 6,
+          "total": 7,
+          "n": 3
+        },
+        "T15": {
+          "mean": 25.0,
+          "min": 25,
+          "max": 25,
+          "total": 25,
+          "n": 3
+        },
+        "T16": {
+          "mean": 79.0,
+          "min": 79,
+          "max": 79,
+          "total": 288,
+          "n": 3
+        },
+        "T17": {
+          "mean": 12.0,
+          "min": 12,
+          "max": 12,
+          "total": 50,
+          "n": 3
+        }
+      },
+      "reps": 3,
+      "complete_reps": 3,
+      "total_mean": 276.0,
+      "total_cells": 710,
+      "total_min": 268,
+      "total_max": 281,
+      "errors_per_rep": {
+        "wrong": 339.6666666666667,
+        "unknown": 64.66666666666667,
+        "col_shift": 25.0,
+        "row_shift": 4.666666666666667
+      },
+      "input_tokens_per_rep": 117389.0
+    },
+    "plumber_tables": {
+      "tables": {
+        "T06": {
+          "mean": 54.0,
+          "min": 38,
+          "max": 66,
+          "total": 75,
+          "n": 3
+        },
+        "T08": {
+          "mean": 8.0,
+          "min": 8,
+          "max": 8,
+          "total": 10,
+          "n": 3
+        },
+        "T09": {
+          "mean": 105.66666666666667,
+          "min": 105,
+          "max": 107,
+          "total": 110,
+          "n": 3
+        },
+        "T10": {
+          "mean": 6.333333333333333,
+          "min": 4,
+          "max": 9,
+          "total": 15,
+          "n": 3
+        },
+        "T11": {
+          "mean": 40.333333333333336,
+          "min": 39,
+          "max": 41,
+          "total": 45,
+          "n": 3
+        },
+        "T13": {
+          "mean": 63.666666666666664,
+          "min": 59,
+          "max": 69,
+          "total": 85,
+          "n": 3
+        },
+        "T14": {
+          "mean": 7.0,
+          "min": 7,
+          "max": 7,
+          "total": 7,
+          "n": 3
+        },
+        "T15": {
+          "mean": 23.333333333333332,
+          "min": 22,
+          "max": 24,
+          "total": 25,
+          "n": 3
+        },
+        "T16": {
+          "mean": 205.0,
+          "min": 173,
+          "max": 236,
+          "total": 288,
+          "n": 3
+        },
+        "T17": {
+          "mean": 48.0,
+          "min": 48,
+          "max": 48,
+          "total": 50,
+          "n": 3
+        }
+      },
+      "reps": 3,
+      "complete_reps": 3,
+      "total_mean": 561.3333333333334,
+      "total_cells": 710,
+      "total_min": 535,
+      "total_max": 580,
+      "errors_per_rep": {
+        "col_shift": 45.666666666666664,
+        "unknown": 48.666666666666664,
+        "wrong": 10.0,
+        "row_shift": 44.333333333333336
+      },
+      "input_tokens_per_rep": 110871.0
+    },
+    "plumber_text": {
+      "tables": {
+        "T06": {
+          "mean": 54.666666666666664,
+          "min": 46,
+          "max": 63,
+          "total": 75,
+          "n": 3
+        },
+        "T08": {
+          "mean": 8.666666666666666,
+          "min": 8,
+          "max": 9,
+          "total": 10,
+          "n": 3
+        },
+        "T09": {
+          "mean": 110.0,
+          "min": 110,
+          "max": 110,
+          "total": 110,
+          "n": 3
+        },
+        "T10": {
+          "mean": 13.333333333333334,
+          "min": 10,
+          "max": 15,
+          "total": 15,
+          "n": 3
+        },
+        "T11": {
+          "mean": 36.0,
+          "min": 34,
+          "max": 38,
+          "total": 45,
+          "n": 3
+        },
+        "T13": {
+          "mean": 71.66666666666667,
+          "min": 65,
+          "max": 75,
+          "total": 85,
+          "n": 3
+        },
+        "T14": {
+          "mean": 7.0,
+          "min": 7,
+          "max": 7,
+          "total": 7,
+          "n": 3
+        },
+        "T15": {
+          "mean": 21.0,
+          "min": 19,
+          "max": 23,
+          "total": 25,
+          "n": 3
+        },
+        "T16": {
+          "mean": 272.6666666666667,
+          "min": 269,
+          "max": 276,
+          "total": 288,
+          "n": 3
+        },
+        "T17": {
+          "mean": 50.0,
+          "min": 50,
+          "max": 50,
+          "total": 50,
+          "n": 3
+        }
+      },
+      "reps": 3,
+      "complete_reps": 3,
+      "total_mean": 645.0,
+      "total_cells": 710,
+      "total_min": 628,
+      "total_max": 658,
+      "errors_per_rep": {
+        "col_shift": 26.666666666666668,
+        "wrong": 10.333333333333334,
+        "unknown": 27.666666666666668,
+        "row_shift": 0.3333333333333333
+      },
+      "input_tokens_per_rep": 112964.0
+    },
+    "pymupdf4llm": {
+      "tables": {
+        "T06": {
+          "mean": 53.333333333333336,
+          "min": 51,
+          "max": 55,
+          "total": 75,
+          "n": 3
+        },
+        "T08": {
+          "mean": 4.0,
+          "min": 2,
+          "max": 5,
+          "total": 10,
+          "n": 3
+        },
+        "T09": {
+          "mean": 110.0,
+          "min": 110,
+          "max": 110,
+          "total": 110,
+          "n": 3
+        },
+        "T10": {
+          "mean": 9.0,
+          "min": 6,
+          "max": 15,
+          "total": 15,
+          "n": 3
+        },
+        "T11": {
+          "mean": 41.333333333333336,
+          "min": 40,
+          "max": 42,
+          "total": 45,
+          "n": 3
+        },
+        "T13": {
+          "mean": 61.0,
+          "min": 60,
+          "max": 62,
+          "total": 85,
+          "n": 3
+        },
+        "T14": {
+          "mean": 7.0,
+          "min": 7,
+          "max": 7,
+          "total": 7,
+          "n": 3
+        },
+        "T15": {
+          "mean": 23.0,
+          "min": 23,
+          "max": 23,
+          "total": 25,
+          "n": 3
+        },
+        "T16": {
+          "mean": 228.33333333333334,
+          "min": 207,
+          "max": 256,
+          "total": 288,
+          "n": 3
+        },
+        "T17": {
+          "mean": 50.0,
+          "min": 50,
+          "max": 50,
+          "total": 50,
+          "n": 3
+        }
+      },
+      "reps": 3,
+      "complete_reps": 3,
+      "total_mean": 587.0,
+      "total_cells": 710,
+      "total_min": 558,
+      "total_max": 623,
+      "errors_per_rep": {
+        "unknown": 95.33333333333333,
+        "col_shift": 10.666666666666666,
+        "wrong": 16.0,
+        "row_shift": 1.0
+      },
+      "input_tokens_per_rep": 112976.0
+    },
+    "pymupdf_tables": {
+      "tables": {
+        "T06": {
+          "mean": 66.66666666666667,
+          "min": 53,
+          "max": 75,
+          "total": 75,
+          "n": 3
+        },
+        "T08": {
+          "mean": 10.0,
+          "min": 10,
+          "max": 10,
+          "total": 10,
+          "n": 3
+        },
+        "T09": {
+          "mean": 110.0,
+          "min": 110,
+          "max": 110,
+          "total": 110,
+          "n": 3
+        },
+        "T10": {
+          "mean": 5.333333333333333,
+          "min": 4,
+          "max": 6,
+          "total": 15,
+          "n": 3
+        },
+        "T11": {
+          "mean": 40.0,
+          "min": 32,
+          "max": 44,
+          "total": 45,
+          "n": 3
+        },
+        "T13": {
+          "mean": 49.666666666666664,
+          "min": 47,
+          "max": 51,
+          "total": 85,
+          "n": 3
+        },
+        "T14": {
+          "mean": 7.0,
+          "min": 7,
+          "max": 7,
+          "total": 7,
+          "n": 3
+        },
+        "T15": {
+          "mean": 21.0,
+          "min": 19,
+          "max": 25,
+          "total": 25,
+          "n": 3
+        },
+        "T16": {
+          "mean": 282.0,
+          "min": 272,
+          "max": 288,
+          "total": 288,
+          "n": 3
+        },
+        "T17": {
+          "mean": 50.0,
+          "min": 50,
+          "max": 50,
+          "total": 50,
+          "n": 3
+        }
+      },
+      "reps": 3,
+      "complete_reps": 3,
+      "total_mean": 641.6666666666667,
+      "total_cells": 710,
+      "total_min": 604,
+      "total_max": 663,
+      "errors_per_rep": {
+        "unknown": 64.33333333333333,
+        "wrong": 2.0,
+        "row_shift": 2.0
+      },
+      "input_tokens_per_rep": 112064.66666666667
+    },
+    "vlm_strong_html": {
+      "tables": {
+        "T06": {
+          "mean": 75.0,
+          "min": 75,
+          "max": 75,
+          "total": 75,
+          "n": 3
+        },
+        "T08": {
+          "mean": 10.0,
+          "min": 10,
+          "max": 10,
+          "total": 10,
+          "n": 3
+        },
+        "T09": {
+          "mean": 110.0,
+          "min": 110,
+          "max": 110,
+          "total": 110,
+          "n": 3
+        },
+        "T10": {
+          "mean": 15.0,
+          "min": 15,
+          "max": 15,
+          "total": 15,
+          "n": 3
+        },
+        "T11": {
+          "mean": 45.0,
+          "min": 45,
+          "max": 45,
+          "total": 45,
+          "n": 3
+        },
+        "T13": {
+          "mean": 85.0,
+          "min": 85,
+          "max": 85,
+          "total": 85,
+          "n": 3
+        },
+        "T14": {
+          "mean": 7.0,
+          "min": 7,
+          "max": 7,
+          "total": 7,
+          "n": 3
+        },
+        "T15": {
+          "mean": 25.0,
+          "min": 25,
+          "max": 25,
+          "total": 25,
+          "n": 3
+        },
+        "T16": {
+          "mean": 288.0,
+          "min": 288,
+          "max": 288,
+          "total": 288,
+          "n": 3
+        },
+        "T17": {
+          "mean": 50.0,
+          "min": 50,
+          "max": 50,
+          "total": 50,
+          "n": 3
+        }
+      },
+      "reps": 3,
+      "complete_reps": 3,
+      "total_mean": 710.0,
+      "total_cells": 710,
+      "total_min": 710,
+      "total_max": 710,
+      "errors_per_rep": {},
+      "input_tokens_per_rep": 116122.33333333333
+    },
+    "vlm_strong_html__md_expanded": {
+      "tables": {
+        "T06": {
+          "mean": 75.0,
+          "min": 75,
+          "max": 75,
+          "total": 75,
+          "n": 3
+        },
+        "T08": {
+          "mean": 10.0,
+          "min": 10,
+          "max": 10,
+          "total": 10,
+          "n": 3
+        },
+        "T09": {
+          "mean": 110.0,
+          "min": 110,
+          "max": 110,
+          "total": 110,
+          "n": 3
+        },
+        "T10": {
+          "mean": 15.0,
+          "min": 15,
+          "max": 15,
+          "total": 15,
+          "n": 3
+        },
+        "T11": {
+          "mean": 45.0,
+          "min": 45,
+          "max": 45,
+          "total": 45,
+          "n": 3
+        },
+        "T13": {
+          "mean": 85.0,
+          "min": 85,
+          "max": 85,
+          "total": 85,
+          "n": 3
+        },
+        "T14": {
+          "mean": 7.0,
+          "min": 7,
+          "max": 7,
+          "total": 7,
+          "n": 3
+        },
+        "T15": {
+          "mean": 25.0,
+          "min": 25,
+          "max": 25,
+          "total": 25,
+          "n": 3
+        },
+        "T16": {
+          "mean": 288.0,
+          "min": 288,
+          "max": 288,
+          "total": 288,
+          "n": 3
+        },
+        "T17": {
+          "mean": 50.0,
+          "min": 50,
+          "max": 50,
+          "total": 50,
+          "n": 3
+        }
+      },
+      "reps": 3,
+      "complete_reps": 3,
+      "total_mean": 710.0,
+      "total_cells": 710,
+      "total_min": 710,
+      "total_max": 710,
+      "errors_per_rep": {},
+      "input_tokens_per_rep": 118109.0
+    },
+    "vlm_strong_html__md_first": {
+      "tables": {
+        "T06": {
+          "mean": 64.0,
+          "min": 54,
+          "max": 74,
+          "total": 75,
+          "n": 3
+        },
+        "T08": {
+          "mean": 10.0,
+          "min": 10,
+          "max": 10,
+          "total": 10,
+          "n": 3
+        },
+        "T09": {
+          "mean": 110.0,
+          "min": 110,
+          "max": 110,
+          "total": 110,
+          "n": 3
+        },
+        "T10": {
+          "mean": 15.0,
+          "min": 15,
+          "max": 15,
+          "total": 15,
+          "n": 3
+        },
+        "T11": {
+          "mean": 43.666666666666664,
+          "min": 42,
+          "max": 45,
+          "total": 45,
+          "n": 3
+        },
+        "T13": {
+          "mean": 81.66666666666667,
+          "min": 80,
+          "max": 85,
+          "total": 85,
+          "n": 3
+        },
+        "T14": {
+          "mean": 7.0,
+          "min": 7,
+          "max": 7,
+          "total": 7,
+          "n": 3
+        },
+        "T15": {
+          "mean": 20.0,
+          "min": 18,
+          "max": 24,
+          "total": 25,
+          "n": 3
+        },
+        "T16": {
+          "mean": 273.6666666666667,
+          "min": 251,
+          "max": 288,
+          "total": 288,
+          "n": 3
+        },
+        "T17": {
+          "mean": 50.0,
+          "min": 50,
+          "max": 50,
+          "total": 50,
+          "n": 3
+        }
+      },
+      "reps": 3,
+      "complete_reps": 3,
+      "total_mean": 675.0,
+      "total_cells": 710,
+      "total_min": 654,
+      "total_max": 694,
+      "errors_per_rep": {
+        "unknown": 35.0
+      },
+      "input_tokens_per_rep": 112610.66666666667
+    },
+    "vlm_weak_html": {
+      "tables": {
+        "T06": {
+          "mean": 75.0,
+          "min": 75,
+          "max": 75,
+          "total": 75,
+          "n": 3
+        },
+        "T08": {
+          "mean": 10.0,
+          "min": 10,
+          "max": 10,
+          "total": 10,
+          "n": 3
+        },
+        "T09": {
+          "mean": 110.0,
+          "min": 110,
+          "max": 110,
+          "total": 110,
+          "n": 3
+        },
+        "T10": {
+          "mean": 10.0,
+          "min": 10,
+          "max": 10,
+          "total": 15,
+          "n": 3
+        },
+        "T11": {
+          "mean": 31.0,
+          "min": 31,
+          "max": 31,
+          "total": 45,
+          "n": 3
+        },
+        "T13": {
+          "mean": 64.33333333333333,
+          "min": 59,
+          "max": 75,
+          "total": 85,
+          "n": 3
+        },
+        "T14": {
+          "mean": 7.0,
+          "min": 7,
+          "max": 7,
+          "total": 7,
+          "n": 3
+        },
+        "T15": {
+          "mean": 25.0,
+          "min": 25,
+          "max": 25,
+          "total": 25,
+          "n": 3
+        },
+        "T16": {
+          "mean": 263.3333333333333,
+          "min": 262,
+          "max": 264,
+          "total": 288,
+          "n": 3
+        },
+        "T17": {
+          "mean": 50.0,
+          "min": 50,
+          "max": 50,
+          "total": 50,
+          "n": 3
+        }
+      },
+      "reps": 3,
+      "complete_reps": 3,
+      "total_mean": 645.6666666666666,
+      "total_cells": 710,
+      "total_min": 641,
+      "total_max": 655,
+      "errors_per_rep": {
+        "unknown": 42.0,
+        "col_shift": 10.333333333333334,
+        "wrong": 12.0
+      },
+      "input_tokens_per_rep": 116722.66666666667
+    },
+    "vlm_weak_html__md_expanded": {
+      "tables": {
+        "T06": {
+          "mean": 75.0,
+          "min": 75,
+          "max": 75,
+          "total": 75,
+          "n": 3
+        },
+        "T08": {
+          "mean": 10.0,
+          "min": 10,
+          "max": 10,
+          "total": 10,
+          "n": 3
+        },
+        "T09": {
+          "mean": 110.0,
+          "min": 110,
+          "max": 110,
+          "total": 110,
+          "n": 3
+        },
+        "T10": {
+          "mean": 11.666666666666666,
+          "min": 10,
+          "max": 15,
+          "total": 15,
+          "n": 3
+        },
+        "T11": {
+          "mean": 32.333333333333336,
+          "min": 32,
+          "max": 33,
+          "total": 45,
+          "n": 3
+        },
+        "T13": {
+          "mean": 59.0,
+          "min": 59,
+          "max": 59,
+          "total": 85,
+          "n": 3
+        },
+        "T14": {
+          "mean": 7.0,
+          "min": 7,
+          "max": 7,
+          "total": 7,
+          "n": 3
+        },
+        "T15": {
+          "mean": 25.0,
+          "min": 25,
+          "max": 25,
+          "total": 25,
+          "n": 3
+        },
+        "T16": {
+          "mean": 262.6666666666667,
+          "min": 262,
+          "max": 264,
+          "total": 288,
+          "n": 3
+        },
+        "T17": {
+          "mean": 50.0,
+          "min": 50,
+          "max": 50,
+          "total": 50,
+          "n": 3
+        }
+      },
+      "reps": 3,
+      "complete_reps": 3,
+      "total_mean": 642.6666666666667,
+      "total_cells": 710,
+      "total_min": 640,
+      "total_max": 645,
+      "errors_per_rep": {
+        "unknown": 44.666666666666664,
+        "col_shift": 10.666666666666666,
+        "wrong": 12.0
+      },
+      "input_tokens_per_rep": 120155.66666666667
+    }
+  }
+}

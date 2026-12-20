@@ -1,0 +1,539 @@
+[
+  {
+    "id": "p003_matrix_1",
+    "pdf_page": 3,
+    "name": "服务渠道勾选表",
+    "kind": "multi_column",
+    "coverage": "geometry_and_text_checks",
+    "bbox": [
+      461.05500000000006,
+      320.31499999999994,
+      802.629995652174,
+      487.296
+    ],
+    "reasons": [
+      "corrupted_symbols"
+    ],
+    "image_candidate": true,
+    "confirmed_character_corruption": 56,
+    "cross_column_segments": 0,
+    "unresolved_segments": 0,
+    "header_word_presence": 1.0
+  },
+  {
+    "id": "p006_matrix_1",
+    "pdf_page": 6,
+    "name": "一般服务（一）",
+    "kind": "multi_column",
+    "coverage": "geometry_and_text_checks",
+    "bbox": [
+      40.049,
+      84.93199999999997,
+      801.4031333333334,
+      391.07269999999994
+    ],
+    "reasons": [
+      "cross_column_cells"
+    ],
+    "image_candidate": true,
+    "confirmed_character_corruption": 0,
+    "cross_column_segments": 30,
+    "unresolved_segments": 0,
+    "header_word_presence": 1.0
+  },
+  {
+    "id": "p007_matrix_1",
+    "pdf_page": 7,
+    "name": "一般服务（二）",
+    "kind": "multi_column",
+    "coverage": "geometry_and_text_checks",
+    "bbox": [
+      39.7,
+      66.5928333333333,
+      801.0530588235295,
+      322.3887
+    ],
+    "reasons": [
+      "cross_column_cells"
+    ],
+    "image_candidate": true,
+    "confirmed_character_corruption": 0,
+    "cross_column_segments": 30,
+    "unresolved_segments": 0,
+    "header_word_presence": 1.0
+  },
+  {
+    "id": "p008_simple_16",
+    "pdf_page": 8,
+    "name": "未经授权透支",
+    "kind": "two_column",
+    "bbox": [
+      39,
+      56,
+      804,
+      280
+    ],
+    "coverage": "character_check_only_row_mapping_not_certified",
+    "reasons": [],
+    "image_candidate": false,
+    "confirmed_character_corruption": 0
+  },
+  {
+    "id": "p008_matrix_1",
+    "pdf_page": 8,
+    "name": "紧急兑现",
+    "kind": "multi_column",
+    "coverage": "geometry_and_text_checks",
+    "bbox": [
+      39.624,
+      293.33199999999994,
+      803.055076923077,
+      343.17999999999995
+    ],
+    "reasons": [
+      "cross_column_cells"
+    ],
+    "image_candidate": true,
+    "confirmed_character_corruption": 0,
+    "cross_column_segments": 2,
+    "unresolved_segments": 0,
+    "header_word_presence": 1.0
+  },
+  {
+    "id": "p008_matrix_2",
+    "pdf_page": 8,
+    "name": "海外开户",
+    "kind": "multi_column",
+    "coverage": "geometry_and_text_checks",
+    "bbox": [
+      39.624,
+      355.18399999999997,
+      803.055076923077,
+      394.44989999999996
+    ],
+    "reasons": [
+      "cross_column_cells"
+    ],
+    "image_candidate": true,
+    "confirmed_character_corruption": 0,
+    "cross_column_segments": 3,
+    "unresolved_segments": 0,
+    "header_word_presence": 1.0
+  },
+  {
+    "id": "p009_matrix_1",
+    "pdf_page": 9,
+    "name": "存款账户服务",
+    "kind": "multi_column",
+    "coverage": "geometry_and_text_checks",
+    "bbox": [
+      39.685,
+      72.26799999999996,
+      802.914,
+      311.19309999999996
+    ],
+    "reasons": [],
+    "image_candidate": false,
+    "confirmed_character_corruption": 0,
+    "cross_column_segments": 0,
+    "unresolved_segments": 0,
+    "header_word_presence": 1.0
+  },
+  {
+    "id": "p010_matrix_1",
+    "pdf_page": 10,
+    "name": "自动转账",
+    "kind": "multi_column",
+    "coverage": "geometry_and_text_checks",
+    "bbox": [
+      39.682,
+      88.16799999999995,
+      801.9184666666666,
+      163.93599999999998
+    ],
+    "reasons": [
+      "cross_column_cells"
+    ],
+    "image_candidate": true,
+    "confirmed_character_corruption": 0,
+    "cross_column_segments": 6,
+    "unresolved_segments": 0,
+    "header_word_presence": 1.0
+  },
+  {
+    "id": "p010_matrix_2",
+    "pdf_page": 10,
+    "name": "汇入汇款",
+    "kind": "multi_column",
+    "coverage": "geometry_and_text_checks",
+    "bbox": [
+      39.682,
+      178.20799999999997,
+      801.9184666666666,
+      321.17229999999995
+    ],
+    "reasons": [
+      "cross_column_cells"
+    ],
+    "image_candidate": true,
+    "confirmed_character_corruption": 0,
+    "cross_column_segments": 12,
+    "unresolved_segments": 0,
+    "header_word_presence": 1.0
+  },
+  {
+    "id": "p011_matrix_1",
+    "pdf_page": 11,
+    "name": "汇出汇款",
+    "kind": "multi_column",
+    "coverage": "geometry_and_text_checks",
+    "bbox": [
+      39.779666666666664,
+      68.75799999999992,
+      802.8561636363636,
+      370.99199999999996
+    ],
+    "reasons": [
+      "cross_column_cells"
+    ],
+    "image_candidate": true,
+    "confirmed_character_corruption": 0,
+    "cross_column_segments": 7,
+    "unresolved_segments": 0,
+    "header_word_presence": 1.0
+  },
+  {
+    "id": "p011_matrix_2",
+    "pdf_page": 11,
+    "name": "Global Transfers",
+    "kind": "multi_column",
+    "coverage": "geometry_and_text_checks",
+    "bbox": [
+      39.779666666666664,
+      385.32706249999995,
+      802.8561636363636,
+      428.332
+    ],
+    "reasons": [
+      "cross_column_cells"
+    ],
+    "image_candidate": true,
+    "confirmed_character_corruption": 0,
+    "cross_column_segments": 2,
+    "unresolved_segments": 0,
+    "header_word_presence": 1.0
+  },
+  {
+    "id": "p012_matrix_1",
+    "pdf_page": 12,
+    "name": "银行间转账 RTGS / FPS",
+    "kind": "multi_column",
+    "coverage": "geometry_and_text_checks",
+    "bbox": [
+      39.61125,
+      64.6632857142856,
+      802.1199499999999,
+      391.3159999999999
+    ],
+    "reasons": [
+      "cross_column_cells",
+      "unresolved_geometry"
+    ],
+    "image_candidate": true,
+    "confirmed_character_corruption": 0,
+    "cross_column_segments": 19,
+    "unresolved_segments": 1,
+    "header_word_presence": 1.0
+  },
+  {
+    "id": "p012_simple_17",
+    "pdf_page": 12,
+    "name": "PayMe",
+    "kind": "two_column",
+    "bbox": [
+      39,
+      275,
+      804,
+      392
+    ],
+    "coverage": "character_check_only_row_mapping_not_certified",
+    "reasons": [],
+    "image_candidate": false,
+    "confirmed_character_corruption": 0
+  },
+  {
+    "id": "p013_matrix_1",
+    "pdf_page": 13,
+    "name": "按揭服务",
+    "kind": "multi_column",
+    "coverage": "geometry_and_text_checks",
+    "bbox": [
+      39.624,
+      72.41999999999996,
+      801.4359375,
+      301.11689999999993
+    ],
+    "reasons": [
+      "cross_column_cells"
+    ],
+    "image_candidate": true,
+    "confirmed_character_corruption": 0,
+    "cross_column_segments": 17,
+    "unresolved_segments": 0,
+    "header_word_presence": 1.0
+  },
+  {
+    "id": "p014_simple_18",
+    "pdf_page": 14,
+    "name": "综合账户低结余费",
+    "kind": "two_column",
+    "bbox": [
+      39,
+      57,
+      804,
+      189
+    ],
+    "coverage": "character_check_only_row_mapping_not_certified",
+    "reasons": [],
+    "image_candidate": false,
+    "confirmed_character_corruption": 0
+  },
+  {
+    "id": "p015_simple_19",
+    "pdf_page": 15,
+    "name": "个人分期贷款",
+    "kind": "two_column",
+    "bbox": [
+      39,
+      73,
+      804,
+      145
+    ],
+    "coverage": "character_check_only_row_mapping_not_certified",
+    "reasons": [],
+    "image_candidate": false,
+    "confirmed_character_corruption": 0
+  },
+  {
+    "id": "p015_simple_20",
+    "pdf_page": 15,
+    "name": "循环贷款",
+    "kind": "two_column",
+    "bbox": [
+      39,
+      159,
+      804,
+      211
+    ],
+    "coverage": "character_check_only_row_mapping_not_certified",
+    "reasons": [],
+    "image_candidate": false,
+    "confirmed_character_corruption": 0
+  },
+  {
+    "id": "p015_matrix_1",
+    "pdf_page": 15,
+    "name": "透支",
+    "kind": "multi_column",
+    "coverage": "geometry_and_text_checks",
+    "bbox": [
+      39.874,
+      254.28999999999996,
+      802.2687,
+      352.64609999999993
+    ],
+    "reasons": [
+      "cross_column_cells",
+      "unresolved_geometry"
+    ],
+    "image_candidate": true,
+    "confirmed_character_corruption": 0,
+    "cross_column_segments": 3,
+    "unresolved_segments": 2,
+    "header_word_presence": 1.0
+  },
+  {
+    "id": "p016_matrix_1",
+    "pdf_page": 16,
+    "name": "信用卡",
+    "kind": "multi_column",
+    "coverage": "geometry_and_text_checks",
+    "bbox": [
+      39.685,
+      44.233999999999924,
+      796.4749999999999,
+      516.9136
+    ],
+    "reasons": [
+      "cross_column_cells"
+    ],
+    "image_candidate": true,
+    "confirmed_character_corruption": 0,
+    "cross_column_segments": 37,
+    "unresolved_segments": 0,
+    "header_word_presence": 1.0
+  },
+  {
+    "id": "p017_matrix_1",
+    "pdf_page": 17,
+    "name": "ATM 卡",
+    "kind": "multi_column",
+    "coverage": "geometry_and_text_checks",
+    "bbox": [
+      39.827,
+      66.50899999999993,
+      802.3470000000001,
+      299.1808
+    ],
+    "reasons": [
+      "cross_column_cells"
+    ],
+    "image_candidate": true,
+    "confirmed_character_corruption": 0,
+    "cross_column_segments": 20,
+    "unresolved_segments": 0,
+    "header_word_presence": 1.0
+  },
+  {
+    "id": "p018_matrix_1",
+    "pdf_page": 18,
+    "name": "借记卡",
+    "kind": "multi_column",
+    "coverage": "geometry_and_text_checks",
+    "bbox": [
+      40.157,
+      66.50899999999993,
+      801.0576666666666,
+      258.9942
+    ],
+    "reasons": [
+      "cross_column_cells",
+      "unresolved_geometry"
+    ],
+    "image_candidate": true,
+    "confirmed_character_corruption": 0,
+    "cross_column_segments": 17,
+    "unresolved_segments": 1,
+    "header_word_presence": 1.0
+  },
+  {
+    "id": "p019_left",
+    "pdf_page": 19,
+    "name": "Jade 特惠 left",
+    "kind": "continuation",
+    "bbox": [
+      35,
+      0,
+      420.945,
+      595.276
+    ],
+    "coverage": "context_linked_row_mapping_not_certified",
+    "reasons": [],
+    "image_candidate": false,
+    "confirmed_character_corruption": 0,
+    "linked_from": null,
+    "notes_source_blocks": [
+      "p020_left"
+    ]
+  },
+  {
+    "id": "p019_right",
+    "pdf_page": 19,
+    "name": "Jade 特惠 right",
+    "kind": "continuation",
+    "bbox": [
+      420.945,
+      0,
+      810,
+      595.276
+    ],
+    "coverage": "context_linked_row_mapping_not_certified",
+    "reasons": [],
+    "image_candidate": false,
+    "confirmed_character_corruption": 0,
+    "linked_from": "p019_left",
+    "notes_source_blocks": [
+      "p020_left"
+    ]
+  },
+  {
+    "id": "p020_left",
+    "pdf_page": 20,
+    "name": "Jade 特惠 left",
+    "kind": "continuation",
+    "bbox": [
+      35,
+      0,
+      420.945,
+      595.276
+    ],
+    "coverage": "context_linked_row_mapping_not_certified",
+    "reasons": [],
+    "image_candidate": false,
+    "confirmed_character_corruption": 0,
+    "linked_from": "p019_right",
+    "notes_source_blocks": [
+      "p020_left"
+    ]
+  },
+  {
+    "id": "p020_right",
+    "pdf_page": 20,
+    "name": "Premier 特惠 right",
+    "kind": "continuation",
+    "bbox": [
+      420.945,
+      0,
+      810,
+      595.276
+    ],
+    "coverage": "context_linked_row_mapping_not_certified",
+    "reasons": [],
+    "image_candidate": false,
+    "confirmed_character_corruption": 0,
+    "linked_from": null,
+    "notes_source_blocks": [
+      "p021_right"
+    ]
+  },
+  {
+    "id": "p021_left",
+    "pdf_page": 21,
+    "name": "Premier 特惠 left",
+    "kind": "continuation",
+    "bbox": [
+      35,
+      0,
+      420.945,
+      595.276
+    ],
+    "coverage": "context_linked_row_mapping_not_certified",
+    "reasons": [],
+    "image_candidate": false,
+    "confirmed_character_corruption": 0,
+    "linked_from": "p020_right",
+    "notes_source_blocks": [
+      "p021_right"
+    ]
+  },
+  {
+    "id": "p021_right",
+    "pdf_page": 21,
+    "name": "Premier 特惠 right",
+    "kind": "continuation",
+    "bbox": [
+      420.945,
+      0,
+      810,
+      595.276
+    ],
+    "coverage": "context_linked_row_mapping_not_certified",
+    "reasons": [],
+    "image_candidate": false,
+    "confirmed_character_corruption": 0,
+    "linked_from": "p021_left",
+    "notes_source_blocks": [
+      "p021_right"
+    ]
+  }
+]

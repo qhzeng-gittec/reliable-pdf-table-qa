@@ -1,0 +1,2010 @@
+{
+  "H03": {
+    "page": 3,
+    "name": "Self-service channels",
+    "kind": "checkmark matrix, symbol font corruption in PDF text layer",
+    "columns": [
+      "HSBC Internet Banking",
+      "HSBC Mobile Banking",
+      "Phonebanking / Automated",
+      "Phonebanking / Personal",
+      "Self-service banking"
+    ],
+    "rows": [
+      "Check balance",
+      "Deposit",
+      "Withdrawal",
+      "Transfer",
+      "Pay bills",
+      "Trade securities",
+      "Trade unit trusts",
+      "Place Time Deposits",
+      "Place Deposit Plus",
+      "Buy insurance",
+      "Outward telegraphic transfer",
+      "Global Transfers",
+      "Other global payments",
+      "Hong Kong dollar interbank transfer",
+      "Foreign Currency Exchange Services",
+      "Passbook update",
+      "Personal information update",
+      "Cheque-book request",
+      "Check credit card transactions",
+      "Set up Standing Instructions"
+    ],
+    "cells": [
+      {
+        "row": "Check balance",
+        "column": "HSBC Internet Banking",
+        "value": "✓",
+        "reviewed": true
+      },
+      {
+        "row": "Check balance",
+        "column": "HSBC Mobile Banking",
+        "value": "✓",
+        "reviewed": true
+      },
+      {
+        "row": "Check balance",
+        "column": "Phonebanking / Automated",
+        "value": "✓",
+        "reviewed": true
+      },
+      {
+        "row": "Check balance",
+        "column": "Phonebanking / Personal",
+        "value": "✓",
+        "reviewed": true
+      },
+      {
+        "row": "Check balance",
+        "column": "Self-service banking",
+        "value": "✓",
+        "reviewed": true
+      },
+      {
+        "row": "Deposit",
+        "column": "HSBC Internet Banking",
+        "value": "(blank)",
+        "reviewed": true
+      },
+      {
+        "row": "Deposit",
+        "column": "HSBC Mobile Banking",
+        "value": "(blank)",
+        "reviewed": true
+      },
+      {
+        "row": "Deposit",
+        "column": "Phonebanking / Automated",
+        "value": "(blank)",
+        "reviewed": true
+      },
+      {
+        "row": "Deposit",
+        "column": "Phonebanking / Personal",
+        "value": "(blank)",
+        "reviewed": true
+      },
+      {
+        "row": "Deposit",
+        "column": "Self-service banking",
+        "value": "✓",
+        "reviewed": true
+      },
+      {
+        "row": "Withdrawal",
+        "column": "HSBC Internet Banking",
+        "value": "(blank)",
+        "reviewed": true
+      },
+      {
+        "row": "Withdrawal",
+        "column": "HSBC Mobile Banking",
+        "value": "(blank)",
+        "reviewed": true
+      },
+      {
+        "row": "Withdrawal",
+        "column": "Phonebanking / Automated",
+        "value": "(blank)",
+        "reviewed": true
+      },
+      {
+        "row": "Withdrawal",
+        "column": "Phonebanking / Personal",
+        "value": "(blank)",
+        "reviewed": true
+      },
+      {
+        "row": "Withdrawal",
+        "column": "Self-service banking",
+        "value": "✓",
+        "reviewed": true
+      },
+      {
+        "row": "Transfer",
+        "column": "HSBC Internet Banking",
+        "value": "✓",
+        "reviewed": true
+      },
+      {
+        "row": "Transfer",
+        "column": "HSBC Mobile Banking",
+        "value": "✓",
+        "reviewed": true
+      },
+      {
+        "row": "Transfer",
+        "column": "Phonebanking / Automated",
+        "value": "✓",
+        "reviewed": true
+      },
+      {
+        "row": "Transfer",
+        "column": "Phonebanking / Personal",
+        "value": "✓",
+        "reviewed": true
+      },
+      {
+        "row": "Transfer",
+        "column": "Self-service banking",
+        "value": "✓",
+        "reviewed": true
+      },
+      {
+        "row": "Pay bills",
+        "column": "HSBC Internet Banking",
+        "value": "✓",
+        "reviewed": true
+      },
+      {
+        "row": "Pay bills",
+        "column": "HSBC Mobile Banking",
+        "value": "✓",
+        "reviewed": true
+      },
+      {
+        "row": "Pay bills",
+        "column": "Phonebanking / Automated",
+        "value": "✓",
+        "reviewed": true
+      },
+      {
+        "row": "Pay bills",
+        "column": "Phonebanking / Personal",
+        "value": "(blank)",
+        "reviewed": true
+      },
+      {
+        "row": "Pay bills",
+        "column": "Self-service banking",
+        "value": "✓",
+        "reviewed": true
+      },
+      {
+        "row": "Trade securities",
+        "column": "HSBC Internet Banking",
+        "value": "✓",
+        "reviewed": true
+      },
+      {
+        "row": "Trade securities",
+        "column": "HSBC Mobile Banking",
+        "value": "✓",
+        "reviewed": true
+      },
+      {
+        "row": "Trade securities",
+        "column": "Phonebanking / Automated",
+        "value": "✓",
+        "reviewed": true
+      },
+      {
+        "row": "Trade securities",
+        "column": "Phonebanking / Personal",
+        "value": "✓",
+        "reviewed": true
+      },
+      {
+        "row": "Trade securities",
+        "column": "Self-service banking",
+        "value": "(blank)",
+        "reviewed": true
+      },
+      {
+        "row": "Trade unit trusts",
+        "column": "HSBC Internet Banking",
+        "value": "✓",
+        "reviewed": true
+      },
+      {
+        "row": "Trade unit trusts",
+        "column": "HSBC Mobile Banking",
+        "value": "(blank)",
+        "reviewed": true
+      },
+      {
+        "row": "Trade unit trusts",
+        "column": "Phonebanking / Automated",
+        "value": "✓",
+        "reviewed": true
+      },
+      {
+        "row": "Trade unit trusts",
+        "column": "Phonebanking / Personal",
+        "value": "✓",
+        "reviewed": true
+      },
+      {
+        "row": "Trade unit trusts",
+        "column": "Self-service banking",
+        "value": "(blank)",
+        "reviewed": true
+      },
+      {
+        "row": "Place Time Deposits",
+        "column": "HSBC Internet Banking",
+        "value": "✓",
+        "reviewed": true
+      },
+      {
+        "row": "Place Time Deposits",
+        "column": "HSBC Mobile Banking",
+        "value": "✓",
+        "reviewed": true
+      },
+      {
+        "row": "Place Time Deposits",
+        "column": "Phonebanking / Automated",
+        "value": "(blank)",
+        "reviewed": true
+      },
+      {
+        "row": "Place Time Deposits",
+        "column": "Phonebanking / Personal",
+        "value": "✓",
+        "reviewed": true
+      },
+      {
+        "row": "Place Time Deposits",
+        "column": "Self-service banking",
+        "value": "(blank)",
+        "reviewed": true
+      },
+      {
+        "row": "Place Deposit Plus",
+        "column": "HSBC Internet Banking",
+        "value": "✓",
+        "reviewed": true
+      },
+      {
+        "row": "Place Deposit Plus",
+        "column": "HSBC Mobile Banking",
+        "value": "✓",
+        "reviewed": true
+      },
+      {
+        "row": "Place Deposit Plus",
+        "column": "Phonebanking / Automated",
+        "value": "(blank)",
+        "reviewed": true
+      },
+      {
+        "row": "Place Deposit Plus",
+        "column": "Phonebanking / Personal",
+        "value": "✓",
+        "reviewed": true
+      },
+      {
+        "row": "Place Deposit Plus",
+        "column": "Self-service banking",
+        "value": "(blank)",
+        "reviewed": true
+      },
+      {
+        "row": "Buy insurance",
+        "column": "HSBC Internet Banking",
+        "value": "✓",
+        "reviewed": true
+      },
+      {
+        "row": "Buy insurance",
+        "column": "HSBC Mobile Banking",
+        "value": "✓",
+        "reviewed": true
+      },
+      {
+        "row": "Buy insurance",
+        "column": "Phonebanking / Automated",
+        "value": "(blank)",
+        "reviewed": true
+      },
+      {
+        "row": "Buy insurance",
+        "column": "Phonebanking / Personal",
+        "value": "✓",
+        "reviewed": true
+      },
+      {
+        "row": "Buy insurance",
+        "column": "Self-service banking",
+        "value": "✓",
+        "reviewed": true
+      },
+      {
+        "row": "Outward telegraphic transfer",
+        "column": "HSBC Internet Banking",
+        "value": "✓",
+        "reviewed": true
+      },
+      {
+        "row": "Outward telegraphic transfer",
+        "column": "HSBC Mobile Banking",
+        "value": "✓",
+        "reviewed": true
+      },
+      {
+        "row": "Outward telegraphic transfer",
+        "column": "Phonebanking / Automated",
+        "value": "✓",
+        "reviewed": true
+      },
+      {
+        "row": "Outward telegraphic transfer",
+        "column": "Phonebanking / Personal",
+        "value": "✓",
+        "reviewed": true
+      },
+      {
+        "row": "Outward telegraphic transfer",
+        "column": "Self-service banking",
+        "value": "(blank)",
+        "reviewed": true
+      },
+      {
+        "row": "Global Transfers",
+        "column": "HSBC Internet Banking",
+        "value": "✓",
+        "reviewed": true
+      },
+      {
+        "row": "Global Transfers",
+        "column": "HSBC Mobile Banking",
+        "value": "✓",
+        "reviewed": true
+      },
+      {
+        "row": "Global Transfers",
+        "column": "Phonebanking / Automated",
+        "value": "(blank)",
+        "reviewed": true
+      },
+      {
+        "row": "Global Transfers",
+        "column": "Phonebanking / Personal",
+        "value": "(blank)",
+        "reviewed": true
+      },
+      {
+        "row": "Global Transfers",
+        "column": "Self-service banking",
+        "value": "(blank)",
+        "reviewed": true
+      },
+      {
+        "row": "Other global payments",
+        "column": "HSBC Internet Banking",
+        "value": "(blank)",
+        "reviewed": true
+      },
+      {
+        "row": "Other global payments",
+        "column": "HSBC Mobile Banking",
+        "value": "✓",
+        "reviewed": true
+      },
+      {
+        "row": "Other global payments",
+        "column": "Phonebanking / Automated",
+        "value": "(blank)",
+        "reviewed": true
+      },
+      {
+        "row": "Other global payments",
+        "column": "Phonebanking / Personal",
+        "value": "(blank)",
+        "reviewed": true
+      },
+      {
+        "row": "Other global payments",
+        "column": "Self-service banking",
+        "value": "(blank)",
+        "reviewed": true
+      },
+      {
+        "row": "Hong Kong dollar interbank transfer",
+        "column": "HSBC Internet Banking",
+        "value": "✓",
+        "reviewed": true
+      },
+      {
+        "row": "Hong Kong dollar interbank transfer",
+        "column": "HSBC Mobile Banking",
+        "value": "✓",
+        "reviewed": true
+      },
+      {
+        "row": "Hong Kong dollar interbank transfer",
+        "column": "Phonebanking / Automated",
+        "value": "(blank)",
+        "reviewed": true
+      },
+      {
+        "row": "Hong Kong dollar interbank transfer",
+        "column": "Phonebanking / Personal",
+        "value": "(blank)",
+        "reviewed": true
+      },
+      {
+        "row": "Hong Kong dollar interbank transfer",
+        "column": "Self-service banking",
+        "value": "(blank)",
+        "reviewed": true
+      },
+      {
+        "row": "Foreign Currency Exchange Services",
+        "column": "HSBC Internet Banking",
+        "value": "✓",
+        "reviewed": true
+      },
+      {
+        "row": "Foreign Currency Exchange Services",
+        "column": "HSBC Mobile Banking",
+        "value": "✓",
+        "reviewed": true
+      },
+      {
+        "row": "Foreign Currency Exchange Services",
+        "column": "Phonebanking / Automated",
+        "value": "(blank)",
+        "reviewed": true
+      },
+      {
+        "row": "Foreign Currency Exchange Services",
+        "column": "Phonebanking / Personal",
+        "value": "(blank)",
+        "reviewed": true
+      },
+      {
+        "row": "Foreign Currency Exchange Services",
+        "column": "Self-service banking",
+        "value": "✓",
+        "reviewed": true
+      },
+      {
+        "row": "Passbook update",
+        "column": "HSBC Internet Banking",
+        "value": "(blank)",
+        "reviewed": true
+      },
+      {
+        "row": "Passbook update",
+        "column": "HSBC Mobile Banking",
+        "value": "(blank)",
+        "reviewed": true
+      },
+      {
+        "row": "Passbook update",
+        "column": "Phonebanking / Automated",
+        "value": "(blank)",
+        "reviewed": true
+      },
+      {
+        "row": "Passbook update",
+        "column": "Phonebanking / Personal",
+        "value": "(blank)",
+        "reviewed": true
+      },
+      {
+        "row": "Passbook update",
+        "column": "Self-service banking",
+        "value": "✓",
+        "reviewed": true
+      },
+      {
+        "row": "Personal information update",
+        "column": "HSBC Internet Banking",
+        "value": "✓",
+        "reviewed": true
+      },
+      {
+        "row": "Personal information update",
+        "column": "HSBC Mobile Banking",
+        "value": "(blank)",
+        "reviewed": true
+      },
+      {
+        "row": "Personal information update",
+        "column": "Phonebanking / Automated",
+        "value": "(blank)",
+        "reviewed": true
+      },
+      {
+        "row": "Personal information update",
+        "column": "Phonebanking / Personal",
+        "value": "✓",
+        "reviewed": true
+      },
+      {
+        "row": "Personal information update",
+        "column": "Self-service banking",
+        "value": "(blank)",
+        "reviewed": true
+      },
+      {
+        "row": "Cheque-book request",
+        "column": "HSBC Internet Banking",
+        "value": "(blank)",
+        "reviewed": true
+      },
+      {
+        "row": "Cheque-book request",
+        "column": "HSBC Mobile Banking",
+        "value": "(blank)",
+        "reviewed": true
+      },
+      {
+        "row": "Cheque-book request",
+        "column": "Phonebanking / Automated",
+        "value": "✓",
+        "reviewed": true
+      },
+      {
+        "row": "Cheque-book request",
+        "column": "Phonebanking / Personal",
+        "value": "✓",
+        "reviewed": true
+      },
+      {
+        "row": "Cheque-book request",
+        "column": "Self-service banking",
+        "value": "✓",
+        "reviewed": true
+      },
+      {
+        "row": "Check credit card transactions",
+        "column": "HSBC Internet Banking",
+        "value": "✓",
+        "reviewed": true
+      },
+      {
+        "row": "Check credit card transactions",
+        "column": "HSBC Mobile Banking",
+        "value": "✓",
+        "reviewed": true
+      },
+      {
+        "row": "Check credit card transactions",
+        "column": "Phonebanking / Automated",
+        "value": "(blank)",
+        "reviewed": true
+      },
+      {
+        "row": "Check credit card transactions",
+        "column": "Phonebanking / Personal",
+        "value": "✓",
+        "reviewed": true
+      },
+      {
+        "row": "Check credit card transactions",
+        "column": "Self-service banking",
+        "value": "(blank)",
+        "reviewed": true
+      },
+      {
+        "row": "Set up Standing Instructions",
+        "column": "HSBC Internet Banking",
+        "value": "✓",
+        "reviewed": true
+      },
+      {
+        "row": "Set up Standing Instructions",
+        "column": "HSBC Mobile Banking",
+        "value": "✓",
+        "reviewed": true
+      },
+      {
+        "row": "Set up Standing Instructions",
+        "column": "Phonebanking / Automated",
+        "value": "(blank)",
+        "reviewed": true
+      },
+      {
+        "row": "Set up Standing Instructions",
+        "column": "Phonebanking / Personal",
+        "value": "(blank)",
+        "reviewed": true
+      },
+      {
+        "row": "Set up Standing Instructions",
+        "column": "Self-service banking",
+        "value": "(blank)",
+        "reviewed": true
+      }
+    ]
+  },
+  "H07": {
+    "page": 7,
+    "name": "General services (2)",
+    "kind": "merged cells across customer columns",
+    "columns": [
+      "Charge / Personal Customer",
+      "Charge / Personal Integrated Account",
+      "Charge / HSBC One",
+      "Charge / HSBC Premier",
+      "Charge / HSBC Jade"
+    ],
+    "rows": [
+      "Special clearing arrangement (mark good) > To issue a special clearing memo to general customers for delivery to the cheque’s/draft’s issuing bank",
+      "Special clearing arrangement (mark good) > Direct delivery of a cheque, draft, etc to the drawee bank for clearing",
+      "Request for Banker’s report > Account address confirmation",
+      "Request for Banker’s report > Bank reference letter",
+      "Banker’s guarantee > To issue a standard utility guarantee on behalf of a customer",
+      "Certificate of balance > To certify the balance of each account",
+      "Certificate of balance > To certify the deposit interest earned on each account",
+      "Personal data access request (including application for copy of voice call record and 'Chat with us' / 'HSBC HK RM CHAT' Transcript)",
+      "Request for document copies > Account history report (for Passbook Savings and Time Deposit only up to seven calendar years)",
+      "Request for document copies > Copies of statement/interim statement/historical consolidated statement/voucher/paid cheque/duplicate advice slip/transaction summary > Each copy (not page)",
+      "Other services > Local and overseas courier service",
+      "Standing instructions > To set up, amend or suppress payment(s) upon each instruction > Via HSBC Internet Banking /HSBC Mobile Banking",
+      "Standing instructions > To set up, amend or suppress payment(s) upon each instruction > Via HSBC Branches",
+      "Special payment requests > To any account with HSBC not using Bank’s standard form (where accepted by the Bank)",
+      "Special payment requests > To a third party account with HSBC using Bank’s standard form not submitted at branch"
+    ],
+    "cells": [
+      {
+        "row": "Special clearing arrangement (mark good) > To issue a special clearing memo to general customers for delivery to the cheque’s/draft’s issuing bank",
+        "column": "Charge / Personal Customer",
+        "value": "HK$60 plus other bank charges",
+        "reviewed": true
+      },
+      {
+        "row": "Special clearing arrangement (mark good) > To issue a special clearing memo to general customers for delivery to the cheque’s/draft’s issuing bank",
+        "column": "Charge / Personal Integrated Account",
+        "value": "HK$60 plus other bank charges",
+        "reviewed": true
+      },
+      {
+        "row": "Special clearing arrangement (mark good) > To issue a special clearing memo to general customers for delivery to the cheque’s/draft’s issuing bank",
+        "column": "Charge / HSBC One",
+        "value": "HK$60 plus other bank charges",
+        "reviewed": true
+      },
+      {
+        "row": "Special clearing arrangement (mark good) > To issue a special clearing memo to general customers for delivery to the cheque’s/draft’s issuing bank",
+        "column": "Charge / HSBC Premier",
+        "value": "HK$60 plus other bank charges",
+        "reviewed": true
+      },
+      {
+        "row": "Special clearing arrangement (mark good) > To issue a special clearing memo to general customers for delivery to the cheque’s/draft’s issuing bank",
+        "column": "Charge / HSBC Jade",
+        "value": "HK$60 plus other bank charges",
+        "reviewed": true
+      },
+      {
+        "row": "Special clearing arrangement (mark good) > Direct delivery of a cheque, draft, etc to the drawee bank for clearing",
+        "column": "Charge / Personal Customer",
+        "value": "Minimum HK$200 plus other bank charges",
+        "reviewed": true
+      },
+      {
+        "row": "Special clearing arrangement (mark good) > Direct delivery of a cheque, draft, etc to the drawee bank for clearing",
+        "column": "Charge / Personal Integrated Account",
+        "value": "Minimum HK$200 plus other bank charges",
+        "reviewed": true
+      },
+      {
+        "row": "Special clearing arrangement (mark good) > Direct delivery of a cheque, draft, etc to the drawee bank for clearing",
+        "column": "Charge / HSBC One",
+        "value": "Minimum HK$200 plus other bank charges",
+        "reviewed": true
+      },
+      {
+        "row": "Special clearing arrangement (mark good) > Direct delivery of a cheque, draft, etc to the drawee bank for clearing",
+        "column": "Charge / HSBC Premier",
+        "value": "Minimum HK$200 plus other bank charges",
+        "reviewed": true
+      },
+      {
+        "row": "Special clearing arrangement (mark good) > Direct delivery of a cheque, draft, etc to the drawee bank for clearing",
+        "column": "Charge / HSBC Jade",
+        "value": "Minimum HK$200 plus other bank charges",
+        "reviewed": true
+      },
+      {
+        "row": "Request for Banker’s report > Account address confirmation",
+        "column": "Charge / Personal Customer",
+        "value": "Waived",
+        "reviewed": true
+      },
+      {
+        "row": "Request for Banker’s report > Account address confirmation",
+        "column": "Charge / Personal Integrated Account",
+        "value": "Waived",
+        "reviewed": true
+      },
+      {
+        "row": "Request for Banker’s report > Account address confirmation",
+        "column": "Charge / HSBC One",
+        "value": "Waived",
+        "reviewed": true
+      },
+      {
+        "row": "Request for Banker’s report > Account address confirmation",
+        "column": "Charge / HSBC Premier",
+        "value": "Waived",
+        "reviewed": true
+      },
+      {
+        "row": "Request for Banker’s report > Account address confirmation",
+        "column": "Charge / HSBC Jade",
+        "value": "Waived",
+        "reviewed": true
+      },
+      {
+        "row": "Request for Banker’s report > Bank reference letter",
+        "column": "Charge / Personal Customer",
+        "value": "Waived",
+        "reviewed": true
+      },
+      {
+        "row": "Request for Banker’s report > Bank reference letter",
+        "column": "Charge / Personal Integrated Account",
+        "value": "Waived",
+        "reviewed": true
+      },
+      {
+        "row": "Request for Banker’s report > Bank reference letter",
+        "column": "Charge / HSBC One",
+        "value": "Waived",
+        "reviewed": true
+      },
+      {
+        "row": "Request for Banker’s report > Bank reference letter",
+        "column": "Charge / HSBC Premier",
+        "value": "Waived",
+        "reviewed": true
+      },
+      {
+        "row": "Request for Banker’s report > Bank reference letter",
+        "column": "Charge / HSBC Jade",
+        "value": "Waived",
+        "reviewed": true
+      },
+      {
+        "row": "Banker’s guarantee > To issue a standard utility guarantee on behalf of a customer",
+        "column": "Charge / Personal Customer",
+        "value": "2% p.a. (minimum HK$1,000)",
+        "reviewed": true
+      },
+      {
+        "row": "Banker’s guarantee > To issue a standard utility guarantee on behalf of a customer",
+        "column": "Charge / Personal Integrated Account",
+        "value": "2% p.a. (minimum HK$1,000)",
+        "reviewed": true
+      },
+      {
+        "row": "Banker’s guarantee > To issue a standard utility guarantee on behalf of a customer",
+        "column": "Charge / HSBC One",
+        "value": "2% p.a. (minimum HK$1,000)",
+        "reviewed": true
+      },
+      {
+        "row": "Banker’s guarantee > To issue a standard utility guarantee on behalf of a customer",
+        "column": "Charge / HSBC Premier",
+        "value": "2% p.a. (minimum HK$1,000)",
+        "reviewed": true
+      },
+      {
+        "row": "Banker’s guarantee > To issue a standard utility guarantee on behalf of a customer",
+        "column": "Charge / HSBC Jade",
+        "value": "Waived",
+        "reviewed": true
+      },
+      {
+        "row": "Certificate of balance > To certify the balance of each account",
+        "column": "Charge / Personal Customer",
+        "value": "Waived",
+        "reviewed": true
+      },
+      {
+        "row": "Certificate of balance > To certify the balance of each account",
+        "column": "Charge / Personal Integrated Account",
+        "value": "Waived",
+        "reviewed": true
+      },
+      {
+        "row": "Certificate of balance > To certify the balance of each account",
+        "column": "Charge / HSBC One",
+        "value": "Waived",
+        "reviewed": true
+      },
+      {
+        "row": "Certificate of balance > To certify the balance of each account",
+        "column": "Charge / HSBC Premier",
+        "value": "Waived",
+        "reviewed": true
+      },
+      {
+        "row": "Certificate of balance > To certify the balance of each account",
+        "column": "Charge / HSBC Jade",
+        "value": "Waived",
+        "reviewed": true
+      },
+      {
+        "row": "Certificate of balance > To certify the deposit interest earned on each account",
+        "column": "Charge / Personal Customer",
+        "value": "Waived",
+        "reviewed": true
+      },
+      {
+        "row": "Certificate of balance > To certify the deposit interest earned on each account",
+        "column": "Charge / Personal Integrated Account",
+        "value": "Waived",
+        "reviewed": true
+      },
+      {
+        "row": "Certificate of balance > To certify the deposit interest earned on each account",
+        "column": "Charge / HSBC One",
+        "value": "Waived",
+        "reviewed": true
+      },
+      {
+        "row": "Certificate of balance > To certify the deposit interest earned on each account",
+        "column": "Charge / HSBC Premier",
+        "value": "Waived",
+        "reviewed": true
+      },
+      {
+        "row": "Certificate of balance > To certify the deposit interest earned on each account",
+        "column": "Charge / HSBC Jade",
+        "value": "Waived",
+        "reviewed": true
+      },
+      {
+        "row": "Personal data access request (including application for copy of voice call record and 'Chat with us' / 'HSBC HK RM CHAT' Transcript)",
+        "column": "Charge / Personal Customer",
+        "value": "Circumstantial (HK$500 per request)",
+        "reviewed": true
+      },
+      {
+        "row": "Personal data access request (including application for copy of voice call record and 'Chat with us' / 'HSBC HK RM CHAT' Transcript)",
+        "column": "Charge / Personal Integrated Account",
+        "value": "Circumstantial (HK$500 per request)",
+        "reviewed": true
+      },
+      {
+        "row": "Personal data access request (including application for copy of voice call record and 'Chat with us' / 'HSBC HK RM CHAT' Transcript)",
+        "column": "Charge / HSBC One",
+        "value": "Circumstantial (HK$500 per request)",
+        "reviewed": true
+      },
+      {
+        "row": "Personal data access request (including application for copy of voice call record and 'Chat with us' / 'HSBC HK RM CHAT' Transcript)",
+        "column": "Charge / HSBC Premier",
+        "value": "Circumstantial (HK$500 per request)",
+        "reviewed": true
+      },
+      {
+        "row": "Personal data access request (including application for copy of voice call record and 'Chat with us' / 'HSBC HK RM CHAT' Transcript)",
+        "column": "Charge / HSBC Jade",
+        "value": "Waived",
+        "reviewed": true
+      },
+      {
+        "row": "Request for document copies > Account history report (for Passbook Savings and Time Deposit only up to seven calendar years)",
+        "column": "Charge / Personal Customer",
+        "value": "Waived",
+        "reviewed": true
+      },
+      {
+        "row": "Request for document copies > Account history report (for Passbook Savings and Time Deposit only up to seven calendar years)",
+        "column": "Charge / Personal Integrated Account",
+        "value": "Waived",
+        "reviewed": true
+      },
+      {
+        "row": "Request for document copies > Account history report (for Passbook Savings and Time Deposit only up to seven calendar years)",
+        "column": "Charge / HSBC One",
+        "value": "Waived",
+        "reviewed": true
+      },
+      {
+        "row": "Request for document copies > Account history report (for Passbook Savings and Time Deposit only up to seven calendar years)",
+        "column": "Charge / HSBC Premier",
+        "value": "Waived",
+        "reviewed": true
+      },
+      {
+        "row": "Request for document copies > Account history report (for Passbook Savings and Time Deposit only up to seven calendar years)",
+        "column": "Charge / HSBC Jade",
+        "value": "Waived",
+        "reviewed": true
+      },
+      {
+        "row": "Request for document copies > Copies of statement/interim statement/historical consolidated statement/voucher/paid cheque/duplicate advice slip/transaction summary > Each copy (not page)",
+        "column": "Charge / Personal Customer",
+        "value": "Waived",
+        "reviewed": true
+      },
+      {
+        "row": "Request for document copies > Copies of statement/interim statement/historical consolidated statement/voucher/paid cheque/duplicate advice slip/transaction summary > Each copy (not page)",
+        "column": "Charge / Personal Integrated Account",
+        "value": "Waived",
+        "reviewed": true
+      },
+      {
+        "row": "Request for document copies > Copies of statement/interim statement/historical consolidated statement/voucher/paid cheque/duplicate advice slip/transaction summary > Each copy (not page)",
+        "column": "Charge / HSBC One",
+        "value": "Waived",
+        "reviewed": true
+      },
+      {
+        "row": "Request for document copies > Copies of statement/interim statement/historical consolidated statement/voucher/paid cheque/duplicate advice slip/transaction summary > Each copy (not page)",
+        "column": "Charge / HSBC Premier",
+        "value": "Waived",
+        "reviewed": true
+      },
+      {
+        "row": "Request for document copies > Copies of statement/interim statement/historical consolidated statement/voucher/paid cheque/duplicate advice slip/transaction summary > Each copy (not page)",
+        "column": "Charge / HSBC Jade",
+        "value": "Waived",
+        "reviewed": true
+      },
+      {
+        "row": "Other services > Local and overseas courier service",
+        "column": "Charge / Personal Customer",
+        "value": "HK$100",
+        "reviewed": true
+      },
+      {
+        "row": "Other services > Local and overseas courier service",
+        "column": "Charge / Personal Integrated Account",
+        "value": "HK$100",
+        "reviewed": true
+      },
+      {
+        "row": "Other services > Local and overseas courier service",
+        "column": "Charge / HSBC One",
+        "value": "HK$100",
+        "reviewed": true
+      },
+      {
+        "row": "Other services > Local and overseas courier service",
+        "column": "Charge / HSBC Premier",
+        "value": "HK$100",
+        "reviewed": true
+      },
+      {
+        "row": "Other services > Local and overseas courier service",
+        "column": "Charge / HSBC Jade",
+        "value": "HK$100",
+        "reviewed": true
+      },
+      {
+        "row": "Standing instructions > To set up, amend or suppress payment(s) upon each instruction > Via HSBC Internet Banking /HSBC Mobile Banking",
+        "column": "Charge / Personal Customer",
+        "value": "Waived",
+        "reviewed": true
+      },
+      {
+        "row": "Standing instructions > To set up, amend or suppress payment(s) upon each instruction > Via HSBC Internet Banking /HSBC Mobile Banking",
+        "column": "Charge / Personal Integrated Account",
+        "value": "Waived",
+        "reviewed": true
+      },
+      {
+        "row": "Standing instructions > To set up, amend or suppress payment(s) upon each instruction > Via HSBC Internet Banking /HSBC Mobile Banking",
+        "column": "Charge / HSBC One",
+        "value": "Waived",
+        "reviewed": true
+      },
+      {
+        "row": "Standing instructions > To set up, amend or suppress payment(s) upon each instruction > Via HSBC Internet Banking /HSBC Mobile Banking",
+        "column": "Charge / HSBC Premier",
+        "value": "Waived",
+        "reviewed": true
+      },
+      {
+        "row": "Standing instructions > To set up, amend or suppress payment(s) upon each instruction > Via HSBC Internet Banking /HSBC Mobile Banking",
+        "column": "Charge / HSBC Jade",
+        "value": "Waived",
+        "reviewed": true
+      },
+      {
+        "row": "Standing instructions > To set up, amend or suppress payment(s) upon each instruction > Via HSBC Branches",
+        "column": "Charge / Personal Customer",
+        "value": "HK$70",
+        "reviewed": true
+      },
+      {
+        "row": "Standing instructions > To set up, amend or suppress payment(s) upon each instruction > Via HSBC Branches",
+        "column": "Charge / Personal Integrated Account",
+        "value": "HK$70",
+        "reviewed": true
+      },
+      {
+        "row": "Standing instructions > To set up, amend or suppress payment(s) upon each instruction > Via HSBC Branches",
+        "column": "Charge / HSBC One",
+        "value": "HK$70",
+        "reviewed": true
+      },
+      {
+        "row": "Standing instructions > To set up, amend or suppress payment(s) upon each instruction > Via HSBC Branches",
+        "column": "Charge / HSBC Premier",
+        "value": "Waived",
+        "reviewed": true
+      },
+      {
+        "row": "Standing instructions > To set up, amend or suppress payment(s) upon each instruction > Via HSBC Branches",
+        "column": "Charge / HSBC Jade",
+        "value": "Waived",
+        "reviewed": true
+      },
+      {
+        "row": "Special payment requests > To any account with HSBC not using Bank’s standard form (where accepted by the Bank)",
+        "column": "Charge / Personal Customer",
+        "value": "HK$150 per transaction",
+        "reviewed": true
+      },
+      {
+        "row": "Special payment requests > To any account with HSBC not using Bank’s standard form (where accepted by the Bank)",
+        "column": "Charge / Personal Integrated Account",
+        "value": "HK$150 per transaction",
+        "reviewed": true
+      },
+      {
+        "row": "Special payment requests > To any account with HSBC not using Bank’s standard form (where accepted by the Bank)",
+        "column": "Charge / HSBC One",
+        "value": "HK$150 per transaction",
+        "reviewed": true
+      },
+      {
+        "row": "Special payment requests > To any account with HSBC not using Bank’s standard form (where accepted by the Bank)",
+        "column": "Charge / HSBC Premier",
+        "value": "HK$150 per transaction",
+        "reviewed": true
+      },
+      {
+        "row": "Special payment requests > To any account with HSBC not using Bank’s standard form (where accepted by the Bank)",
+        "column": "Charge / HSBC Jade",
+        "value": "HK$150 per transaction",
+        "reviewed": true
+      },
+      {
+        "row": "Special payment requests > To a third party account with HSBC using Bank’s standard form not submitted at branch",
+        "column": "Charge / Personal Customer",
+        "value": "HK$150 per transaction",
+        "reviewed": true
+      },
+      {
+        "row": "Special payment requests > To a third party account with HSBC using Bank’s standard form not submitted at branch",
+        "column": "Charge / Personal Integrated Account",
+        "value": "HK$150 per transaction",
+        "reviewed": true
+      },
+      {
+        "row": "Special payment requests > To a third party account with HSBC using Bank’s standard form not submitted at branch",
+        "column": "Charge / HSBC One",
+        "value": "HK$150 per transaction",
+        "reviewed": true
+      },
+      {
+        "row": "Special payment requests > To a third party account with HSBC using Bank’s standard form not submitted at branch",
+        "column": "Charge / HSBC Premier",
+        "value": "HK$150 per transaction",
+        "reviewed": true
+      },
+      {
+        "row": "Special payment requests > To a third party account with HSBC using Bank’s standard form not submitted at branch",
+        "column": "Charge / HSBC Jade",
+        "value": "HK$150 per transaction",
+        "reviewed": true
+      }
+    ]
+  },
+  "H08a": {
+    "page": 8,
+    "name": "Emergency encashment services",
+    "kind": "merged cells, small table",
+    "columns": [
+      "Charge / Personal Customer",
+      "Charge / Personal Integrated Account",
+      "Charge / HSBC One",
+      "Charge / HSBC Premier",
+      "Charge / HSBC Jade"
+    ],
+    "rows": [
+      "Emergency encashment services > Each request"
+    ],
+    "cells": [
+      {
+        "row": "Emergency encashment services > Each request",
+        "column": "Charge / Personal Customer",
+        "value": "US$20",
+        "reviewed": true
+      },
+      {
+        "row": "Emergency encashment services > Each request",
+        "column": "Charge / Personal Integrated Account",
+        "value": "US$20",
+        "reviewed": true
+      },
+      {
+        "row": "Emergency encashment services > Each request",
+        "column": "Charge / HSBC One",
+        "value": "Waived",
+        "reviewed": true
+      },
+      {
+        "row": "Emergency encashment services > Each request",
+        "column": "Charge / HSBC Premier",
+        "value": "Waived",
+        "reviewed": true
+      },
+      {
+        "row": "Emergency encashment services > Each request",
+        "column": "Charge / HSBC Jade",
+        "value": "Waived",
+        "reviewed": true
+      }
+    ]
+  },
+  "H10b": {
+    "page": 10,
+    "name": "Inward payments",
+    "kind": "merged cells + footnotes",
+    "columns": [
+      "Charge / Personal Customer",
+      "Charge / Personal Integrated Account",
+      "Charge / HSBC One",
+      "Charge / HSBC Premier",
+      "Charge / HSBC Jade"
+    ],
+    "rows": [
+      "Telegraphic transfer > Proceeds credited to an account with HSBC",
+      "Payment of demand draft drawn on HSBC in Hong Kong > Proceeds credited to an account with HSBC",
+      "Payment of demand draft drawn on other local banks > Proceeds credited to an account with HSBC of the same currency or with exchange rate quoted from the local drawee bank over the telephone",
+      "Purchase of clean bills (demand draft/ clean cheque) drawn on overseas banks credit to an HSBC account > Each demand draft issued by HSBC Group member/ by non-HSBC bank or each cheque issued by companies/ personal entities",
+      "Payment of clean bills (demand draft/ clean cheque) drawn on overseas banks sent for collection > Each demand draft/cheque",
+      "Each clean bill (demand draft/ clean cheque) returned unpaid for any reason"
+    ],
+    "cells": [
+      {
+        "row": "Telegraphic transfer > Proceeds credited to an account with HSBC",
+        "column": "Charge / Personal Customer",
+        "value": "Waived",
+        "reviewed": true
+      },
+      {
+        "row": "Telegraphic transfer > Proceeds credited to an account with HSBC",
+        "column": "Charge / Personal Integrated Account",
+        "value": "Waived",
+        "reviewed": true
+      },
+      {
+        "row": "Telegraphic transfer > Proceeds credited to an account with HSBC",
+        "column": "Charge / HSBC One",
+        "value": "Waived",
+        "reviewed": true
+      },
+      {
+        "row": "Telegraphic transfer > Proceeds credited to an account with HSBC",
+        "column": "Charge / HSBC Premier",
+        "value": "Waived",
+        "reviewed": true
+      },
+      {
+        "row": "Telegraphic transfer > Proceeds credited to an account with HSBC",
+        "column": "Charge / HSBC Jade",
+        "value": "Waived",
+        "reviewed": true
+      },
+      {
+        "row": "Payment of demand draft drawn on HSBC in Hong Kong > Proceeds credited to an account with HSBC",
+        "column": "Charge / Personal Customer",
+        "value": "Waived",
+        "reviewed": true
+      },
+      {
+        "row": "Payment of demand draft drawn on HSBC in Hong Kong > Proceeds credited to an account with HSBC",
+        "column": "Charge / Personal Integrated Account",
+        "value": "Waived",
+        "reviewed": true
+      },
+      {
+        "row": "Payment of demand draft drawn on HSBC in Hong Kong > Proceeds credited to an account with HSBC",
+        "column": "Charge / HSBC One",
+        "value": "Waived",
+        "reviewed": true
+      },
+      {
+        "row": "Payment of demand draft drawn on HSBC in Hong Kong > Proceeds credited to an account with HSBC",
+        "column": "Charge / HSBC Premier",
+        "value": "Waived",
+        "reviewed": true
+      },
+      {
+        "row": "Payment of demand draft drawn on HSBC in Hong Kong > Proceeds credited to an account with HSBC",
+        "column": "Charge / HSBC Jade",
+        "value": "Waived",
+        "reviewed": true
+      },
+      {
+        "row": "Payment of demand draft drawn on other local banks > Proceeds credited to an account with HSBC of the same currency or with exchange rate quoted from the local drawee bank over the telephone",
+        "column": "Charge / Personal Customer",
+        "value": "Waived",
+        "reviewed": true
+      },
+      {
+        "row": "Payment of demand draft drawn on other local banks > Proceeds credited to an account with HSBC of the same currency or with exchange rate quoted from the local drawee bank over the telephone",
+        "column": "Charge / Personal Integrated Account",
+        "value": "Waived",
+        "reviewed": true
+      },
+      {
+        "row": "Payment of demand draft drawn on other local banks > Proceeds credited to an account with HSBC of the same currency or with exchange rate quoted from the local drawee bank over the telephone",
+        "column": "Charge / HSBC One",
+        "value": "Waived",
+        "reviewed": true
+      },
+      {
+        "row": "Payment of demand draft drawn on other local banks > Proceeds credited to an account with HSBC of the same currency or with exchange rate quoted from the local drawee bank over the telephone",
+        "column": "Charge / HSBC Premier",
+        "value": "Waived",
+        "reviewed": true
+      },
+      {
+        "row": "Payment of demand draft drawn on other local banks > Proceeds credited to an account with HSBC of the same currency or with exchange rate quoted from the local drawee bank over the telephone",
+        "column": "Charge / HSBC Jade",
+        "value": "Waived",
+        "reviewed": true
+      },
+      {
+        "row": "Purchase of clean bills (demand draft/ clean cheque) drawn on overseas banks credit to an HSBC account > Each demand draft issued by HSBC Group member/ by non-HSBC bank or each cheque issued by companies/ personal entities",
+        "column": "Charge / Personal Customer",
+        "value": "Waived",
+        "reviewed": true
+      },
+      {
+        "row": "Purchase of clean bills (demand draft/ clean cheque) drawn on overseas banks credit to an HSBC account > Each demand draft issued by HSBC Group member/ by non-HSBC bank or each cheque issued by companies/ personal entities",
+        "column": "Charge / Personal Integrated Account",
+        "value": "Waived",
+        "reviewed": true
+      },
+      {
+        "row": "Purchase of clean bills (demand draft/ clean cheque) drawn on overseas banks credit to an HSBC account > Each demand draft issued by HSBC Group member/ by non-HSBC bank or each cheque issued by companies/ personal entities",
+        "column": "Charge / HSBC One",
+        "value": "Waived",
+        "reviewed": true
+      },
+      {
+        "row": "Purchase of clean bills (demand draft/ clean cheque) drawn on overseas banks credit to an HSBC account > Each demand draft issued by HSBC Group member/ by non-HSBC bank or each cheque issued by companies/ personal entities",
+        "column": "Charge / HSBC Premier",
+        "value": "Waived",
+        "reviewed": true
+      },
+      {
+        "row": "Purchase of clean bills (demand draft/ clean cheque) drawn on overseas banks credit to an HSBC account > Each demand draft issued by HSBC Group member/ by non-HSBC bank or each cheque issued by companies/ personal entities",
+        "column": "Charge / HSBC Jade",
+        "value": "Waived",
+        "reviewed": true
+      },
+      {
+        "row": "Payment of clean bills (demand draft/ clean cheque) drawn on overseas banks sent for collection > Each demand draft/cheque",
+        "column": "Charge / Personal Customer",
+        "value": "Waived",
+        "reviewed": true
+      },
+      {
+        "row": "Payment of clean bills (demand draft/ clean cheque) drawn on overseas banks sent for collection > Each demand draft/cheque",
+        "column": "Charge / Personal Integrated Account",
+        "value": "Waived",
+        "reviewed": true
+      },
+      {
+        "row": "Payment of clean bills (demand draft/ clean cheque) drawn on overseas banks sent for collection > Each demand draft/cheque",
+        "column": "Charge / HSBC One",
+        "value": "Waived",
+        "reviewed": true
+      },
+      {
+        "row": "Payment of clean bills (demand draft/ clean cheque) drawn on overseas banks sent for collection > Each demand draft/cheque",
+        "column": "Charge / HSBC Premier",
+        "value": "Waived",
+        "reviewed": true
+      },
+      {
+        "row": "Payment of clean bills (demand draft/ clean cheque) drawn on overseas banks sent for collection > Each demand draft/cheque",
+        "column": "Charge / HSBC Jade",
+        "value": "Waived",
+        "reviewed": true
+      },
+      {
+        "row": "Each clean bill (demand draft/ clean cheque) returned unpaid for any reason",
+        "column": "Charge / Personal Customer",
+        "value": "HK$150",
+        "reviewed": true
+      },
+      {
+        "row": "Each clean bill (demand draft/ clean cheque) returned unpaid for any reason",
+        "column": "Charge / Personal Integrated Account",
+        "value": "HK$150",
+        "reviewed": true
+      },
+      {
+        "row": "Each clean bill (demand draft/ clean cheque) returned unpaid for any reason",
+        "column": "Charge / HSBC One",
+        "value": "HK$150",
+        "reviewed": true
+      },
+      {
+        "row": "Each clean bill (demand draft/ clean cheque) returned unpaid for any reason",
+        "column": "Charge / HSBC Premier",
+        "value": "HK$150",
+        "reviewed": true
+      },
+      {
+        "row": "Each clean bill (demand draft/ clean cheque) returned unpaid for any reason",
+        "column": "Charge / HSBC Jade",
+        "value": "HK$150",
+        "reviewed": true
+      }
+    ]
+  },
+  "H11b": {
+    "page": 11,
+    "name": "Global Transfers",
+    "kind": "merged cells, small table",
+    "columns": [
+      "Charge / Personal Customer",
+      "Charge / Personal Integrated Account",
+      "Charge / HSBC One",
+      "Charge / HSBC Premier",
+      "Charge / HSBC Jade"
+    ],
+    "rows": [
+      "Global Transfers > Each Transfer"
+    ],
+    "cells": [
+      {
+        "row": "Global Transfers > Each Transfer",
+        "column": "Charge / Personal Customer",
+        "value": "N/A",
+        "reviewed": true
+      },
+      {
+        "row": "Global Transfers > Each Transfer",
+        "column": "Charge / Personal Integrated Account",
+        "value": "N/A",
+        "reviewed": true
+      },
+      {
+        "row": "Global Transfers > Each Transfer",
+        "column": "Charge / HSBC One",
+        "value": "Waived",
+        "reviewed": true
+      },
+      {
+        "row": "Global Transfers > Each Transfer",
+        "column": "Charge / HSBC Premier",
+        "value": "Waived",
+        "reviewed": true
+      },
+      {
+        "row": "Global Transfers > Each Transfer",
+        "column": "Charge / HSBC Jade",
+        "value": "Waived",
+        "reviewed": true
+      }
+    ]
+  },
+  "H12": {
+    "page": 12,
+    "name": "Interbank fund transfers (RTGS / FPS)",
+    "kind": "merged cells + symbol footnotes + unlined multi-entry",
+    "columns": [
+      "Charge / Personal Customer",
+      "Charge / Personal Integrated Account",
+      "Charge / HSBC One",
+      "Charge / HSBC Premier",
+      "Charge / HSBC Jade"
+    ],
+    "rows": [
+      "Payment through Real Time Gross Settlement (RTGS) > Each real time outward RTGS payment to the credit of an account held with other local banks > Via HSBC Internet Banking",
+      "Payment through Real Time Gross Settlement (RTGS) > Each real time outward RTGS payment to the credit of an account held with other local banks > Via HSBC Mobile Banking",
+      "Payment through Real Time Gross Settlement (RTGS) > Each real time outward RTGS payment to the credit of an account held with other local banks > Via HSBC branches",
+      "Payment through Real Time Gross Settlement (RTGS) > Additional fee for handling instructions not using Bank’s standard form or instructions submitted by facsimile (where accepted by the Bank)",
+      "Payment through Real Time Gross Settlement (RTGS) > Each real time outward RTGS payment amendment/enquiry/cancellation/returned",
+      "Payment through Real Time Gross Settlement (RTGS) > Each inward payment credited to an account with HSBC",
+      "Payment through Faster Payment System (FPS) > Each Hong Kong dollar/Renminbi outward payment to the credit of an account held with other Participants > Via HSBC Internet Banking",
+      "Payment through Faster Payment System (FPS) > Each Hong Kong dollar/Renminbi outward payment to the credit of an account held with other Participants > Via HSBC Mobile Banking",
+      "Payment through Faster Payment System (FPS) > Each outward FPS payment cancellation request to other Participants",
+      "Payment through Faster Payment System (FPS) > Each inward payment from other Participants and credited to an account with HSBC"
+    ],
+    "cells": [
+      {
+        "row": "Payment through Real Time Gross Settlement (RTGS) > Each real time outward RTGS payment to the credit of an account held with other local banks > Via HSBC Internet Banking",
+        "column": "Charge / Personal Customer",
+        "value": "Waived",
+        "reviewed": true
+      },
+      {
+        "row": "Payment through Real Time Gross Settlement (RTGS) > Each real time outward RTGS payment to the credit of an account held with other local banks > Via HSBC Internet Banking",
+        "column": "Charge / Personal Integrated Account",
+        "value": "Waived",
+        "reviewed": true
+      },
+      {
+        "row": "Payment through Real Time Gross Settlement (RTGS) > Each real time outward RTGS payment to the credit of an account held with other local banks > Via HSBC Internet Banking",
+        "column": "Charge / HSBC One",
+        "value": "Waived",
+        "reviewed": true
+      },
+      {
+        "row": "Payment through Real Time Gross Settlement (RTGS) > Each real time outward RTGS payment to the credit of an account held with other local banks > Via HSBC Internet Banking",
+        "column": "Charge / HSBC Premier",
+        "value": "Waived",
+        "reviewed": true
+      },
+      {
+        "row": "Payment through Real Time Gross Settlement (RTGS) > Each real time outward RTGS payment to the credit of an account held with other local banks > Via HSBC Internet Banking",
+        "column": "Charge / HSBC Jade",
+        "value": "Waived",
+        "reviewed": true
+      },
+      {
+        "row": "Payment through Real Time Gross Settlement (RTGS) > Each real time outward RTGS payment to the credit of an account held with other local banks > Via HSBC Mobile Banking",
+        "column": "Charge / Personal Customer",
+        "value": "Waived",
+        "reviewed": true
+      },
+      {
+        "row": "Payment through Real Time Gross Settlement (RTGS) > Each real time outward RTGS payment to the credit of an account held with other local banks > Via HSBC Mobile Banking",
+        "column": "Charge / Personal Integrated Account",
+        "value": "Waived",
+        "reviewed": true
+      },
+      {
+        "row": "Payment through Real Time Gross Settlement (RTGS) > Each real time outward RTGS payment to the credit of an account held with other local banks > Via HSBC Mobile Banking",
+        "column": "Charge / HSBC One",
+        "value": "Waived",
+        "reviewed": true
+      },
+      {
+        "row": "Payment through Real Time Gross Settlement (RTGS) > Each real time outward RTGS payment to the credit of an account held with other local banks > Via HSBC Mobile Banking",
+        "column": "Charge / HSBC Premier",
+        "value": "Waived",
+        "reviewed": true
+      },
+      {
+        "row": "Payment through Real Time Gross Settlement (RTGS) > Each real time outward RTGS payment to the credit of an account held with other local banks > Via HSBC Mobile Banking",
+        "column": "Charge / HSBC Jade",
+        "value": "Waived",
+        "reviewed": true
+      },
+      {
+        "row": "Payment through Real Time Gross Settlement (RTGS) > Each real time outward RTGS payment to the credit of an account held with other local banks > Via HSBC branches",
+        "column": "Charge / Personal Customer",
+        "value": "HK$200",
+        "reviewed": true
+      },
+      {
+        "row": "Payment through Real Time Gross Settlement (RTGS) > Each real time outward RTGS payment to the credit of an account held with other local banks > Via HSBC branches",
+        "column": "Charge / Personal Integrated Account",
+        "value": "HK$200",
+        "reviewed": true
+      },
+      {
+        "row": "Payment through Real Time Gross Settlement (RTGS) > Each real time outward RTGS payment to the credit of an account held with other local banks > Via HSBC branches",
+        "column": "Charge / HSBC One",
+        "value": "HK$180",
+        "reviewed": true
+      },
+      {
+        "row": "Payment through Real Time Gross Settlement (RTGS) > Each real time outward RTGS payment to the credit of an account held with other local banks > Via HSBC branches",
+        "column": "Charge / HSBC Premier",
+        "value": "HK$160",
+        "reviewed": true
+      },
+      {
+        "row": "Payment through Real Time Gross Settlement (RTGS) > Each real time outward RTGS payment to the credit of an account held with other local banks > Via HSBC branches",
+        "column": "Charge / HSBC Jade",
+        "value": "HK$100",
+        "reviewed": true
+      },
+      {
+        "row": "Payment through Real Time Gross Settlement (RTGS) > Additional fee for handling instructions not using Bank’s standard form or instructions submitted by facsimile (where accepted by the Bank)",
+        "column": "Charge / Personal Customer",
+        "value": "HK$150",
+        "reviewed": true
+      },
+      {
+        "row": "Payment through Real Time Gross Settlement (RTGS) > Additional fee for handling instructions not using Bank’s standard form or instructions submitted by facsimile (where accepted by the Bank)",
+        "column": "Charge / Personal Integrated Account",
+        "value": "HK$150",
+        "reviewed": true
+      },
+      {
+        "row": "Payment through Real Time Gross Settlement (RTGS) > Additional fee for handling instructions not using Bank’s standard form or instructions submitted by facsimile (where accepted by the Bank)",
+        "column": "Charge / HSBC One",
+        "value": "HK$150",
+        "reviewed": true
+      },
+      {
+        "row": "Payment through Real Time Gross Settlement (RTGS) > Additional fee for handling instructions not using Bank’s standard form or instructions submitted by facsimile (where accepted by the Bank)",
+        "column": "Charge / HSBC Premier",
+        "value": "HK$150",
+        "reviewed": true
+      },
+      {
+        "row": "Payment through Real Time Gross Settlement (RTGS) > Additional fee for handling instructions not using Bank’s standard form or instructions submitted by facsimile (where accepted by the Bank)",
+        "column": "Charge / HSBC Jade",
+        "value": "HK$150",
+        "reviewed": true
+      },
+      {
+        "row": "Payment through Real Time Gross Settlement (RTGS) > Each real time outward RTGS payment amendment/enquiry/cancellation/returned",
+        "column": "Charge / Personal Customer",
+        "value": "HK$250 plus any additional charges levied by the beneficiary bank",
+        "reviewed": true
+      },
+      {
+        "row": "Payment through Real Time Gross Settlement (RTGS) > Each real time outward RTGS payment amendment/enquiry/cancellation/returned",
+        "column": "Charge / Personal Integrated Account",
+        "value": "HK$250 plus any additional charges levied by the beneficiary bank",
+        "reviewed": true
+      },
+      {
+        "row": "Payment through Real Time Gross Settlement (RTGS) > Each real time outward RTGS payment amendment/enquiry/cancellation/returned",
+        "column": "Charge / HSBC One",
+        "value": "HK$250 plus any additional charges levied by the beneficiary bank",
+        "reviewed": true
+      },
+      {
+        "row": "Payment through Real Time Gross Settlement (RTGS) > Each real time outward RTGS payment amendment/enquiry/cancellation/returned",
+        "column": "Charge / HSBC Premier",
+        "value": "HK$250 plus any additional charges levied by the beneficiary bank",
+        "reviewed": true
+      },
+      {
+        "row": "Payment through Real Time Gross Settlement (RTGS) > Each real time outward RTGS payment amendment/enquiry/cancellation/returned",
+        "column": "Charge / HSBC Jade",
+        "value": "HK$250 plus any additional charges levied by the beneficiary bank",
+        "reviewed": true
+      },
+      {
+        "row": "Payment through Real Time Gross Settlement (RTGS) > Each inward payment credited to an account with HSBC",
+        "column": "Charge / Personal Customer",
+        "value": "Waived",
+        "reviewed": true
+      },
+      {
+        "row": "Payment through Real Time Gross Settlement (RTGS) > Each inward payment credited to an account with HSBC",
+        "column": "Charge / Personal Integrated Account",
+        "value": "Waived",
+        "reviewed": true
+      },
+      {
+        "row": "Payment through Real Time Gross Settlement (RTGS) > Each inward payment credited to an account with HSBC",
+        "column": "Charge / HSBC One",
+        "value": "Waived",
+        "reviewed": true
+      },
+      {
+        "row": "Payment through Real Time Gross Settlement (RTGS) > Each inward payment credited to an account with HSBC",
+        "column": "Charge / HSBC Premier",
+        "value": "Waived",
+        "reviewed": true
+      },
+      {
+        "row": "Payment through Real Time Gross Settlement (RTGS) > Each inward payment credited to an account with HSBC",
+        "column": "Charge / HSBC Jade",
+        "value": "Waived",
+        "reviewed": true
+      },
+      {
+        "row": "Payment through Faster Payment System (FPS) > Each Hong Kong dollar/Renminbi outward payment to the credit of an account held with other Participants > Via HSBC Internet Banking",
+        "column": "Charge / Personal Customer",
+        "value": "Waived",
+        "reviewed": true
+      },
+      {
+        "row": "Payment through Faster Payment System (FPS) > Each Hong Kong dollar/Renminbi outward payment to the credit of an account held with other Participants > Via HSBC Internet Banking",
+        "column": "Charge / Personal Integrated Account",
+        "value": "Waived",
+        "reviewed": true
+      },
+      {
+        "row": "Payment through Faster Payment System (FPS) > Each Hong Kong dollar/Renminbi outward payment to the credit of an account held with other Participants > Via HSBC Internet Banking",
+        "column": "Charge / HSBC One",
+        "value": "Waived",
+        "reviewed": true
+      },
+      {
+        "row": "Payment through Faster Payment System (FPS) > Each Hong Kong dollar/Renminbi outward payment to the credit of an account held with other Participants > Via HSBC Internet Banking",
+        "column": "Charge / HSBC Premier",
+        "value": "Waived",
+        "reviewed": true
+      },
+      {
+        "row": "Payment through Faster Payment System (FPS) > Each Hong Kong dollar/Renminbi outward payment to the credit of an account held with other Participants > Via HSBC Internet Banking",
+        "column": "Charge / HSBC Jade",
+        "value": "Waived",
+        "reviewed": true
+      },
+      {
+        "row": "Payment through Faster Payment System (FPS) > Each Hong Kong dollar/Renminbi outward payment to the credit of an account held with other Participants > Via HSBC Mobile Banking",
+        "column": "Charge / Personal Customer",
+        "value": "Waived",
+        "reviewed": true
+      },
+      {
+        "row": "Payment through Faster Payment System (FPS) > Each Hong Kong dollar/Renminbi outward payment to the credit of an account held with other Participants > Via HSBC Mobile Banking",
+        "column": "Charge / Personal Integrated Account",
+        "value": "Waived",
+        "reviewed": true
+      },
+      {
+        "row": "Payment through Faster Payment System (FPS) > Each Hong Kong dollar/Renminbi outward payment to the credit of an account held with other Participants > Via HSBC Mobile Banking",
+        "column": "Charge / HSBC One",
+        "value": "Waived",
+        "reviewed": true
+      },
+      {
+        "row": "Payment through Faster Payment System (FPS) > Each Hong Kong dollar/Renminbi outward payment to the credit of an account held with other Participants > Via HSBC Mobile Banking",
+        "column": "Charge / HSBC Premier",
+        "value": "Waived",
+        "reviewed": true
+      },
+      {
+        "row": "Payment through Faster Payment System (FPS) > Each Hong Kong dollar/Renminbi outward payment to the credit of an account held with other Participants > Via HSBC Mobile Banking",
+        "column": "Charge / HSBC Jade",
+        "value": "Waived",
+        "reviewed": true
+      },
+      {
+        "row": "Payment through Faster Payment System (FPS) > Each outward FPS payment cancellation request to other Participants",
+        "column": "Charge / Personal Customer",
+        "value": "Our handling charge will be waived plus any additional charges levied by other Participants",
+        "reviewed": true
+      },
+      {
+        "row": "Payment through Faster Payment System (FPS) > Each outward FPS payment cancellation request to other Participants",
+        "column": "Charge / Personal Integrated Account",
+        "value": "Our handling charge will be waived plus any additional charges levied by other Participants",
+        "reviewed": true
+      },
+      {
+        "row": "Payment through Faster Payment System (FPS) > Each outward FPS payment cancellation request to other Participants",
+        "column": "Charge / HSBC One",
+        "value": "Our handling charge will be waived plus any additional charges levied by other Participants",
+        "reviewed": true
+      },
+      {
+        "row": "Payment through Faster Payment System (FPS) > Each outward FPS payment cancellation request to other Participants",
+        "column": "Charge / HSBC Premier",
+        "value": "Our handling charge will be waived plus any additional charges levied by other Participants",
+        "reviewed": true
+      },
+      {
+        "row": "Payment through Faster Payment System (FPS) > Each outward FPS payment cancellation request to other Participants",
+        "column": "Charge / HSBC Jade",
+        "value": "Our handling charge will be waived plus any additional charges levied by other Participants",
+        "reviewed": true
+      },
+      {
+        "row": "Payment through Faster Payment System (FPS) > Each inward payment from other Participants and credited to an account with HSBC",
+        "column": "Charge / Personal Customer",
+        "value": "Waived",
+        "reviewed": true
+      },
+      {
+        "row": "Payment through Faster Payment System (FPS) > Each inward payment from other Participants and credited to an account with HSBC",
+        "column": "Charge / Personal Integrated Account",
+        "value": "Waived",
+        "reviewed": true
+      },
+      {
+        "row": "Payment through Faster Payment System (FPS) > Each inward payment from other Participants and credited to an account with HSBC",
+        "column": "Charge / HSBC One",
+        "value": "Waived",
+        "reviewed": true
+      },
+      {
+        "row": "Payment through Faster Payment System (FPS) > Each inward payment from other Participants and credited to an account with HSBC",
+        "column": "Charge / HSBC Premier",
+        "value": "Waived",
+        "reviewed": true
+      },
+      {
+        "row": "Payment through Faster Payment System (FPS) > Each inward payment from other Participants and credited to an account with HSBC",
+        "column": "Charge / HSBC Jade",
+        "value": "Waived",
+        "reviewed": true
+      }
+    ]
+  },
+  "H12p": {
+    "page": 12,
+    "name": "PayMe from HSBC",
+    "kind": "simple two-column (control)",
+    "columns": [
+      "Charge"
+    ],
+    "rows": [
+      "Credit Card/ Bank Account Top-Up > HSBC Credit Card/ Bank Account",
+      "Credit Card/ Bank Account Top-Up > Non-HSBC Credit Card/ Bank Account",
+      "P2P Payment",
+      "Bank Account Fund out > HSBC bank account",
+      "Bank Account Fund out > Non-HSBC bank account",
+      "Payments to Businesses using PayMe for Business > PayMe Account"
+    ],
+    "cells": [
+      {
+        "row": "Credit Card/ Bank Account Top-Up > HSBC Credit Card/ Bank Account",
+        "column": "Charge",
+        "value": "Free",
+        "reviewed": true
+      },
+      {
+        "row": "Credit Card/ Bank Account Top-Up > Non-HSBC Credit Card/ Bank Account",
+        "column": "Charge",
+        "value": "Free",
+        "reviewed": true
+      },
+      {
+        "row": "P2P Payment",
+        "column": "Charge",
+        "value": "Free",
+        "reviewed": true
+      },
+      {
+        "row": "Bank Account Fund out > HSBC bank account",
+        "column": "Charge",
+        "value": "Free",
+        "reviewed": true
+      },
+      {
+        "row": "Bank Account Fund out > Non-HSBC bank account",
+        "column": "Charge",
+        "value": "Free",
+        "reviewed": true
+      },
+      {
+        "row": "Payments to Businesses using PayMe for Business > PayMe Account",
+        "column": "Charge",
+        "value": "Free",
+        "reviewed": true
+      }
+    ]
+  },
+  "H18": {
+    "page": 18,
+    "name": "Mastercard Debit Card",
+    "kind": "4-tier columns, merged cells + multi-line conditions",
+    "columns": [
+      "Charge / Personal Integrated Account",
+      "Charge / HSBC One",
+      "Charge / HSBC Premier",
+      "Charge / HSBC Jade"
+    ],
+    "rows": [
+      "Annual fee",
+      "Overseas ATM cash withdrawal > From the HSBC Group’s ATM network outside of HK",
+      "Overseas ATM cash withdrawal > From non-HSBC Group’s ATM network outside of HK (Mastercard/ Cirrus network)",
+      "Local ATM cash withdrawal > From the HSBC Group’s ATM network in HK",
+      "Local ATM cash withdrawal > From non-HSBC Group’s ATM network in HK (Mastercard/ Cirrus network)",
+      "Foreign currency transaction fee > For cash withdrawal transactions",
+      "Foreign currency transaction fee > For purchase or online transactions",
+      "Card replacement fee"
+    ],
+    "cells": [
+      {
+        "row": "Annual fee",
+        "column": "Charge / Personal Integrated Account",
+        "value": "Waived",
+        "reviewed": true
+      },
+      {
+        "row": "Annual fee",
+        "column": "Charge / HSBC One",
+        "value": "Waived",
+        "reviewed": true
+      },
+      {
+        "row": "Annual fee",
+        "column": "Charge / HSBC Premier",
+        "value": "Waived",
+        "reviewed": true
+      },
+      {
+        "row": "Annual fee",
+        "column": "Charge / HSBC Jade",
+        "value": "Waived",
+        "reviewed": true
+      },
+      {
+        "row": "Overseas ATM cash withdrawal > From the HSBC Group’s ATM network outside of HK",
+        "column": "Charge / Personal Integrated Account",
+        "value": "Waived",
+        "reviewed": true
+      },
+      {
+        "row": "Overseas ATM cash withdrawal > From the HSBC Group’s ATM network outside of HK",
+        "column": "Charge / HSBC One",
+        "value": "Waived",
+        "reviewed": true
+      },
+      {
+        "row": "Overseas ATM cash withdrawal > From the HSBC Group’s ATM network outside of HK",
+        "column": "Charge / HSBC Premier",
+        "value": "Waived",
+        "reviewed": true
+      },
+      {
+        "row": "Overseas ATM cash withdrawal > From the HSBC Group’s ATM network outside of HK",
+        "column": "Charge / HSBC Jade",
+        "value": "Waived",
+        "reviewed": true
+      },
+      {
+        "row": "Overseas ATM cash withdrawal > From non-HSBC Group’s ATM network outside of HK (Mastercard/ Cirrus network)",
+        "column": "Charge / Personal Integrated Account",
+        "value": "HK$40 per transaction",
+        "reviewed": true
+      },
+      {
+        "row": "Overseas ATM cash withdrawal > From non-HSBC Group’s ATM network outside of HK (Mastercard/ Cirrus network)",
+        "column": "Charge / HSBC One",
+        "value": "HK$40 per transaction",
+        "reviewed": true
+      },
+      {
+        "row": "Overseas ATM cash withdrawal > From non-HSBC Group’s ATM network outside of HK (Mastercard/ Cirrus network)",
+        "column": "Charge / HSBC Premier",
+        "value": "Waived",
+        "reviewed": true
+      },
+      {
+        "row": "Overseas ATM cash withdrawal > From non-HSBC Group’s ATM network outside of HK (Mastercard/ Cirrus network)",
+        "column": "Charge / HSBC Jade",
+        "value": "Waived",
+        "reviewed": true
+      },
+      {
+        "row": "Local ATM cash withdrawal > From the HSBC Group’s ATM network in HK",
+        "column": "Charge / Personal Integrated Account",
+        "value": "No charge",
+        "reviewed": true
+      },
+      {
+        "row": "Local ATM cash withdrawal > From the HSBC Group’s ATM network in HK",
+        "column": "Charge / HSBC One",
+        "value": "No charge",
+        "reviewed": true
+      },
+      {
+        "row": "Local ATM cash withdrawal > From the HSBC Group’s ATM network in HK",
+        "column": "Charge / HSBC Premier",
+        "value": "No charge",
+        "reviewed": true
+      },
+      {
+        "row": "Local ATM cash withdrawal > From the HSBC Group’s ATM network in HK",
+        "column": "Charge / HSBC Jade",
+        "value": "No charge",
+        "reviewed": true
+      },
+      {
+        "row": "Local ATM cash withdrawal > From non-HSBC Group’s ATM network in HK (Mastercard/ Cirrus network)",
+        "column": "Charge / Personal Integrated Account",
+        "value": "HK$25 per transaction",
+        "reviewed": true
+      },
+      {
+        "row": "Local ATM cash withdrawal > From non-HSBC Group’s ATM network in HK (Mastercard/ Cirrus network)",
+        "column": "Charge / HSBC One",
+        "value": "HK$25 per transaction",
+        "reviewed": true
+      },
+      {
+        "row": "Local ATM cash withdrawal > From non-HSBC Group’s ATM network in HK (Mastercard/ Cirrus network)",
+        "column": "Charge / HSBC Premier",
+        "value": "HK$25 per transaction",
+        "reviewed": true
+      },
+      {
+        "row": "Local ATM cash withdrawal > From non-HSBC Group’s ATM network in HK (Mastercard/ Cirrus network)",
+        "column": "Charge / HSBC Jade",
+        "value": "Waived",
+        "reviewed": true
+      },
+      {
+        "row": "Foreign currency transaction fee > For cash withdrawal transactions",
+        "column": "Charge / Personal Integrated Account",
+        "value": "Waived",
+        "reviewed": true
+      },
+      {
+        "row": "Foreign currency transaction fee > For cash withdrawal transactions",
+        "column": "Charge / HSBC One",
+        "value": "Waived",
+        "reviewed": true
+      },
+      {
+        "row": "Foreign currency transaction fee > For cash withdrawal transactions",
+        "column": "Charge / HSBC Premier",
+        "value": "Waived",
+        "reviewed": true
+      },
+      {
+        "row": "Foreign currency transaction fee > For cash withdrawal transactions",
+        "column": "Charge / HSBC Jade",
+        "value": "Waived",
+        "reviewed": true
+      },
+      {
+        "row": "Foreign currency transaction fee > For purchase or online transactions",
+        "column": "Charge / Personal Integrated Account",
+        "value": "Waived",
+        "reviewed": true
+      },
+      {
+        "row": "Foreign currency transaction fee > For purchase or online transactions",
+        "column": "Charge / HSBC One",
+        "value": "Waived",
+        "reviewed": true
+      },
+      {
+        "row": "Foreign currency transaction fee > For purchase or online transactions",
+        "column": "Charge / HSBC Premier",
+        "value": "Waived",
+        "reviewed": true
+      },
+      {
+        "row": "Foreign currency transaction fee > For purchase or online transactions",
+        "column": "Charge / HSBC Jade",
+        "value": "Waived",
+        "reviewed": true
+      },
+      {
+        "row": "Card replacement fee",
+        "column": "Charge / Personal Integrated Account",
+        "value": "HK$50 (for replacement of a lost or damaged card that has been held by the customer for more than three months but less than two years)",
+        "reviewed": true
+      },
+      {
+        "row": "Card replacement fee",
+        "column": "Charge / HSBC One",
+        "value": "HK$50 (for replacement of a lost or damaged card that has been held by the customer for more than three months but less than two years)",
+        "reviewed": true
+      },
+      {
+        "row": "Card replacement fee",
+        "column": "Charge / HSBC Premier",
+        "value": "HK$50 (for replacement of a lost or damaged card that has been held by the customer for more than three months but less than two years)",
+        "reviewed": true
+      },
+      {
+        "row": "Card replacement fee",
+        "column": "Charge / HSBC Jade",
+        "value": "Waived",
+        "reviewed": true
+      }
+    ]
+  }
+}
