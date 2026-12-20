@@ -69,11 +69,11 @@ All signals are computed automatically at PDF ingestion time solely from the raw
 - **Reader Models**: To test robustness across model families, Section 3 uses a separate pair of Gemini readers—weak reader `gemini-3.5-flash-lite` (3 runs = 3,039 cell readings) and strong reader `gemini-4-carbon-high` (1 run = 1,013 cell readings).
 - **Metrics**:
   - **Coverage**: Percentage of cells answered automatically (not abstained).
-  - **Selective Accuracy**: Accuracy computed over the automatically answered cells. *"Adjusted Acc."* treats a 5-cell whitespace/newline-only formatting difference on table `T06` (*General services / Safe Deposit Boxes*) as correct.
+  - **Selective Accuracy**: Content accuracy computed over the automatically answered cells after whitespace/newline normalization (treating 5 whitespace-only formatting differences on `T06` as correct; strict raw-string selective accuracy for our proposed detector is 99.44%).
   - **False Reject**: Percentage of *all* cells that the reader would have answered correctly but the detector abstained on (note that `Coverage + False Reject + True Reject = 100%`).
 - **Four Compared Schemes**:
   1. **Always Answer (Baseline)**: Answer every cell with no abstention.
-  2. **LLM Self-Abstention (`unknown`)**: Prompt the reader LLM to output `(unknown)` whenever the parsed table looks ambiguous or incomplete.
+  2. **Prompted LLM Self-Abstention**: Prompt the reader LLM to abstain (output `(unknown)`) whenever the parsed table looks ambiguous or incomplete.
   3. **Coarse Text-Layer Few-Values (Baseline)**: A simple heuristic that abstains on any row where the raw PDF text layer prints fewer value tokens than table columns (signaling a merged cell, but over-triggering on well-parsed merges).
   4. **Proposed Structural Detector**:
      - **4a. Cell-Hole Detector (Frozen)**: Abstains only on cells directly flagged by the four structural signals above.
@@ -81,28 +81,28 @@ All signals are computed automatically at PDF ingestion time solely from the raw
 
 ### 3.3 Four-Scheme Comparison Results
 
-| Dataset Split | Selective Answering Scheme | Coverage | Weak Selective Acc. (Adjusted) | Weak Missed Real Errors | Weak False Reject | Strong Selective Acc. | Strong Missed Errors |
+| Dataset Split | Selective Answering Scheme | Coverage | Weak Selective Acc. | Weak Missed Errors | Weak False Reject | Strong Selective Acc. | Strong Missed Errors |
 |---|---|---:|---:|---:|---:|---:|---:|
-| **Development Set**<br>(10 tables, 710 cells;<br>Weak $N=2130$, Strong $N=710$) | 1. Always Answer (Baseline) | 100.0% | 95.54% (96.24%) | 80 | 0.0% | 99.30% | 5 |
-| | 2. LLM Self-Abstention (`unknown`) | 99.4% | 96.08% (96.79%) | 68 | 0.0% | 100.00% | 0 |
-| | 3. Coarse Text-Layer Few-Values | 26.1% | 98.56% (98.56%) | 8 | 73.1% | 100.00% | 0 |
-| | 4a. Cell-Hole Detector (Frozen) | 89.9% | 99.22% (**100.00%**) | **0** | 6.7% | **100.00%** | **0** |
-| | 4b. Row-Propagated Detector | **89.2%** | 99.21% (**100.00%**) | **0** | 7.4% | **100.00%** | **0** |
-| **Held-out Blind Set**<br>(8 unseen tables, 303 cells;<br>Weak $N=909$, Strong $N=303$) | 1. Always Answer (Baseline) | 100.0% | 95.05% (95.05%) | 45 | 0.0% | 99.01% | 3 |
-| | 2. LLM Self-Abstention (`unknown`) | 100.0% | 95.05% (95.05%) | **45 (0% caught)** | 0.0% | 99.01% | **3 (0% caught)** |
-| | 3. Coarse Text-Layer Few-Values | 11.6% | 100.00% (100.00%) | 0 | 87.8% | 100.00% | 0 |
-| | 4a. Cell-Hole Detector (Frozen) | 85.8% | 96.92% (96.92%) | 24 | 12.5% | 98.85% | 3 |
-| | 4b. Row-Propagated Detector | **83.2%** | **100.00% (100.00%)** | **0** | 12.5% | **100.00%** | **0** |
-| **Combined Total**<br>(All 18 tables, 1,013 cells;<br>Weak $N=3039$, Strong $N=1013$) | 1. Always Answer (Baseline) | 100.0% | 95.39% (95.89%) | 125 | 0.0% | 99.21% | 8 |
-| | 2. LLM Self-Abstention (`unknown`) | 99.6% | 95.77% (96.27%) | 113 | 0.0% | 99.70% | 3 |
-| | 3. Coarse Text-Layer Few-Values | 21.7% | 98.79% (98.79%) | 8 | 77.5% | 100.00% | 0 |
-| | **4b. Row-Propagated Detector (Proposed)** | **87.4%** | **99.44% (100.00%)** | **0** | **8.9%** | **100.00%** | **0** |
+| **Development Set**<br>(10 tables, 710 cells;<br>Weak $N=2130$, Strong $N=710$) | 1. Always Answer (Baseline) | 100.0% | 96.24% | 80 | 0.0% | 99.30% | 5 |
+| | 2. Prompted LLM Self-Abstention | 99.4% | 96.79% | 68 | 0.0% | 100.00% | 0 |
+| | 3. Coarse Text-Layer Few-Values | 26.1% | 98.56% | 8 | 73.1% | 100.00% | 0 |
+| | 4a. Cell-Hole Detector (Frozen) | 89.9% | **100.00%** | **0** | 6.7% | **100.00%** | **0** |
+| | 4b. Row-Propagated Detector | **89.2%** | **100.00%** | **0** | 7.4% | **100.00%** | **0** |
+| **Held-out Blind Set**<br>(8 unseen tables, 303 cells;<br>Weak $N=909$, Strong $N=303$) | 1. Always Answer (Baseline) | 100.0% | 95.05% | 45 | 0.0% | 99.01% | 3 |
+| | 2. Prompted LLM Self-Abstention | 100.0% | 95.05% | **45 (0% caught)** | 0.0% | 99.01% | **3 (0% caught)** |
+| | 3. Coarse Text-Layer Few-Values | 11.6% | 100.00% | 0 | 87.8% | 100.00% | 0 |
+| | 4a. Cell-Hole Detector (Frozen) | 85.8% | 96.92% | 24 | 12.5% | 98.85% | 3 |
+| | 4b. Row-Propagated Detector | **83.2%** | **100.00%** | **0** | 12.5% | **100.00%** | **0** |
+| **Combined Total**<br>(All 18 tables, 1,013 cells;<br>Weak $N=3039$, Strong $N=1013$) | 1. Always Answer (Baseline) | 100.0% | 95.89% | 125 | 0.0% | 99.21% | 8 |
+| | 2. Prompted LLM Self-Abstention | 99.6% | 96.27% | 113 | 0.0% | 99.70% | 3 |
+| | 3. Coarse Text-Layer Few-Values | 21.7% | 98.79% | 8 | 77.5% | 100.00% | 0 |
+| | **4b. Row-Propagated Detector (Proposed)** | **87.4%** | **100.00%** | **0** | **8.9%** | **100.00%** | **0** |
 
 ### 3.4 Per-Table Breakdown on All 18 Tables (Row-Propagated Detector, Weak Reader × 3)
 
-| Split | Table | Page | Table Name | Cells | Abstained | Always-Answer Acc. | Selective Acc. | Missed Real Errors | Triggered Signals |
+| Split | Table | Page | Table Name | Cells | Abstained | Always-Answer Acc. | Selective Acc. | Missed Errors | Triggered Signals |
 |---|---|---:|---|---:|---:|---:|---:|---:|---|
-| Dev | `T06` | p.6 | General services (1) | 75 | 0 | 93.3% (100% adj.) | **93.33% (100% adj.)** | 0 | — |
+| Dev | `T06` | p.6 | General services (1) | 75 | 0 | 100.0% | **100.00%** | 0 | — |
 | Dev | `T08` | p.8 | Overseas account opening | 10 | 0 | 100.0% | **100.00%** | 0 | — |
 | Dev | `T09` | p.9 | Deposit account services | 110 | 6 | 100.0% | **100.00%** | 0 | Header / Multi-Value Collapse |
 | Dev | `T10` | p.10 | autoPay | 15 | 5 | 66.7% | **100.00%** | 0 | Footnote-Digit Collision |
